@@ -55,7 +55,7 @@ graph LR
     B --> D[BAB 10: Hukum Iklim Sektoral]
 ```
 
-Bab ini menerapkan prinsip-prinsip kerangka internasional dari [[Buku-Ajar-Hukum-06-PerubahanIklim-13-Kerangka-Hukum-Adaptasi-Intl_BAB-13|BAB 13]] ke dalam konteks regulasi sektoral Indonesia. Pemahaman ini menjadi fondasi untuk memahami [[Buku-Ajar-Hukum-06-PerubahanIklim-15-Loss-and-Damage_BAB-15|BAB 15]] tentang kerugian dan kerusakan yang terjadi ketika adaptasi tidak memadai, dan melengkapi [[Buku-Ajar-Hukum-06-PerubahanIklim-10-Hukum-Iklim-Sektoral_BAB-10|BAB 10]] yang lebih fokus pada mitigasi sektoral.
+Bab ini menerapkan prinsip-prinsip kerangka internasional dari [[BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]] ke dalam konteks regulasi sektoral Indonesia. Pemahaman ini menjadi fondasi untuk memahami [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]] tentang kerugian dan kerusakan yang terjadi ketika adaptasi tidak memadai, dan melengkapi [[BAB 10 -- Hukum Iklim Sektoral --|BAB 10]] yang lebih fokus pada mitigasi sektoral.
 
 ### 5. Peta Konsep Bab
 
@@ -90,7 +90,7 @@ mindmap
 #### 1.1 Rencana Aksi Nasional Adaptasi Perubahan Iklim (RAN-API)
 
 > [!info] **Definisi**
-> **RAN-API** (*National Adaptation Action Plan*): Dokumen perencanaan nasional yang menetapkan strategi, target, dan program adaptasi perubahan iklim Indonesia di berbagai sektor, disusun oleh Bappenas dan ditetapkan melalui Peraturan Menteri PPN/Bappenas.[^1]
+> **RAN-API** (*National Adaptation Action Plan*): Dokumen perencanaan nasional yang menetapkan strategi, target, dan program adaptasi perubahan iklim Indonesia di berbagai sektor, disusun oleh Bappenas pada 2014 sebagai dokumen perencanaan, bukan peraturan perundang-undangan.[^1]
 
 RAN-API mengidentifikasi empat sektor prioritas dan dua lintas sektor:
 
@@ -102,6 +102,8 @@ RAN-API mengidentifikasi empat sektor prioritas dan dua lintas sektor:
 | **Ekosistem** | Hutan, Lahan Basah | Jasa ekosistem, konservasi |
 
 **Tabel 14.1.** Klaster dan sektor prioritas RAN-API
+
+RAN-API kini mempunyai penerus. Pada 13 November 2025 Indonesia menyampaikan *National Adaptation Plan 2026-2030, On the Pathway Toward 2035* kepada UNFCCC ([NAP Indonesia](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)). Seperti RAN-API, NAP berbentuk dokumen perencanaan. Kekuatannya di dalam negeri bergantung pada seberapa jauh isinya diserap ke RPJMN 2025-2029 ([Perpres 12/2025](https://peraturan.go.id/id/perpres-no-12-tahun-2025)), rencana strategis kementerian, dan anggaran daerah. Kedudukan NAP dalam rezim internasional dibahas di [[06-PerubahanIklim/BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]].
 
 #### 1.2 Hierarki Regulasi Adaptasi Sektoral
 
@@ -123,6 +125,12 @@ Tidak seperti beberapa negara yang memiliki undang-undang khusus tentang adaptas
 
 > [!warning] **Perhatian**
 > Ketiadaan undang-undang khusus tentang adaptasi perubahan iklim menyebabkan fragmentasi regulasi dan lemahnya kekuatan hukum dokumen perencanaan adaptasi.
+
+Per Desember 2026, "payung" di atas regulasi sektoral terdiri atas beberapa lapis yang tidak dirancang sebagai satu sistem. Pertama, [UU 32/2009](https://peraturan.go.id/id/uu-no-32-tahun-2009) tentang PPLH, yang menyebut adaptasi tetapi tidak mengaturnya secara rinci. Kedua, [UU 24/2007](https://peraturan.go.id/id/uu-no-24-tahun-2007) tentang Penanggulangan Bencana, yang mengatur pengurangan risiko bencana termasuk bencana hidrometeorologi. Ketiga, [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025), yang mencabut Perpres 98/2021 dan menjadi dasar penyelenggaraan instrumen nilai ekonomi karbon serta pengendalian emisi. Keempat, [Permen LH/BPLH 7/2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) tentang penyelenggaraan NDC, yang mencabut pedoman lama tentang aksi adaptasi (P.33/2016) dan kajian kerentanan (P.7/2018). Kelima, NAP 2026-2030 sebagai dokumen perencanaan. Di bawahnya terdapat sembilan sektor dengan undang-undangnya masing-masing.
+
+![Peta sembilan sektor adaptasi Indonesia dengan undang-undang sektoral masing-masing di bawah payung UU 32/2009, UU 24/2007, Perpres 110/2025, Permen LH/BPLH 7/2026, dan NAP 2026-2030](hpi-bab-14-peta-sektor-instrumen.svg)
+
+*Gambar 14.3 — Sembilan sektor adaptasi di bawah payung yang tipis: tiap sektor punya undang-undang sendiri, sementara undang-undang khusus perubahan iklim belum ada.*
 
 ---
 
@@ -187,6 +195,8 @@ Seperti dibahas dalam BAB 13, tiga model respons adaptasi diterapkan berbeda di 
 > - **Opsi Accommodate:** Polder system seperti Belanda
 >
 > Keputusan akhir—membangun IKN di Kalimantan—adalah kombinasi *retreat* (memindahkan pusat pemerintahan) dan *protect* (tetap mempertahankan Jakarta dengan infrastruktur).
+>
+> **Pembaruan 2026:** Gagasan tanggul laut kini diperluas menjadi tanggul laut di sepanjang pantai utara Jawa. Pemerintah membentuk Badan Otorita Pengelola Pantai Utara Jawa melalui [Perpres 77/2025](https://peraturan.go.id/id/perpres-no-77-tahun-2025). Dalam rapat terbatas 20 April 2026 Presiden meminta percepatan pematangan proyek ([Setkab](https://setkab.go.id/presiden-prabowo-pimpin-ratas-percepat-pematangan-giant-sea-wall-pantura/)), yang berarti proyek masih berada pada tahap perencanaan. Angka biaya dalam kotak ini adalah perkiraan lama untuk teluk Jakarta, bukan anggaran resmi proyek Pantura.
 
 #### 2.4 Adaptasi Berbasis Ekosistem: Mangrove
 
@@ -201,6 +211,11 @@ Mangrove adalah *nature-based solution* paling efektif untuk adaptasi pesisir:
 - 600.000 hektar mangrove direstorasi hingga 2030[^11]
 - Program Rehabilitasi Mangrove Nasional (RMN)
 - Integrasi dengan FOLU Net Sink 2030
+
+> [!example] Dari ruang kelas: Bakau atau beton di pantai utara Jawa
+> Pengajar memakai proyek tanggul laut di pantai utara Jawa sebagai bahan diskusi. Bayangkan Anda bekerja di instansi pelaksananya dan atasan Anda bertanya bagaimana proyek itu bisa mendapat dana iklim. Nasihat pengajar: jangan hanya mengandalkan beton, karena pembuatan semen dan beton mengeluarkan banyak CO₂. Pertimbangkan bakau di pantai, karena bakau menahan gelombang dan abrasi, menjadi tempat hidup ikan, dan menyerap karbon.
+>
+> Dari situ pengajar menunjukkan bahwa satu ekosistem bisa menjalankan dua fungsi sekaligus. Bakau dan padang lamun menyimpan karbon dalam jumlah besar (*blue carbon*), sehingga merupakan bagian dari mitigasi dan berpotensi menghasilkan kredit karbon. Sementara itu bakau juga melindungi pantai, sehingga merupakan adaptasi. Pengajar menyebut contoh pantai utara Jawa yang sudah ditanami bakau. Pelajaran hukumnya: proyek yang menggabungkan kedua fungsi lebih mudah memenuhi kriteria taksonomi hijau dan dana iklim, tetapi membutuhkan kejelasan hak atas lahan pesisir, termasuk hak tenurial masyarakat yang selama ini memanfaatkan kawasan itu. Cara proyek diklasifikasikan sebagai adaptasi menurut dana internasional dibahas di [[06-PerubahanIklim/BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]] sub-bab 5.
 
 ---
 
@@ -231,7 +246,7 @@ Mangrove adalah *nature-based solution* paling efektif untuk adaptasi pesisir:
 
 **Pasal Kunci UU 17/2019:**
 
-Pasal 3 menetapkan asas pengelolaan sumber daya air yang relevan dengan adaptasi:
+Pasal 2 menetapkan sebelas asas pengelolaan sumber daya air; yang paling relevan dengan adaptasi antara lain:
 - Kelestarian
 - Keseimbangan
 - Kemanfaatan umum
@@ -250,6 +265,11 @@ Pasal 3 menetapkan asas pengelolaan sumber daya air yang relevan dengan adaptasi
 - Izin penggunaan air
 - Izin pengusahaan air
 - Integrasi adaptasi dalam persyaratan izin
+
+> [!example] Dari ruang kelas: Sumur kering di Kabupaten Bogor dan izin air perusahaan
+> Ketika pengajar bertanya di mana mahasiswa mengalami kemarau dan kesulitan air, beberapa menyebut wilayah di Kabupaten Bogor: mata air tidak lagi mengalir, sumur harus digali lebih dalam, dan airnya keruh. Pengajar menyebut bahwa peta risiko yang ia lihat dalam sebuah rapat dengan kementerian menempatkan sebagian Kabupaten Bogor sebagai wilayah berisiko tinggi krisis air. Peta itu belum dipublikasikan, sehingga perlu dibaca sebagai gambaran dan bukan data resmi. Bentuk adaptasi yang disebut di kelas antara lain waduk di hulu, pembatasan perumahan di lereng, dan penampung air hujan di tingkat rumah.
+>
+> Pengajar lalu mengaitkannya dengan perizinan. Bila sebuah perusahaan mengambil air tanah atau mata air di wilayah yang sudah rawan kering, izin itu dapat menaikkan kerentanan warga sekitarnya. Itu contoh maladaptasi (lihat [[06-PerubahanIklim/BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5]] sub-bab 1.5). Di sinilah poin "integrasi adaptasi dalam persyaratan izin" di atas menjadi konkret: proyeksi ketersediaan air seharusnya menjadi bahan pertimbangan sebelum izin penggunaan atau pengusahaan air diberikan, dan prioritas pemenuhan kebutuhan pokok sehari-hari yang dijamin UU 17/2019 harus didahulukan. Nasihat praktis pengajar bagi mahasiswa: sebelum membeli rumah, periksa peta risiko banjir, longsor, dan kekeringan di lokasinya.
 
 **c. Konservasi dan Perlindungan:**
 - Perlindungan sumber air
@@ -357,8 +377,7 @@ Perubahan iklim mempengaruhi kesehatan melalui berbagai jalur:
 
 | Regulasi | Ketentuan Adaptasi |
 |----------|-------------------|
-| **UU 36/2009** | Kesehatan—termasuk kesehatan lingkungan[^15] |
-| **UU 6/2018** | Kekarantinaan Kesehatan |
+| **UU 17/2023** | Kesehatan—termasuk kesehatan lingkungan dan kekarantinaan kesehatan; mencabut UU 36/2009 dan UU 6/2018[^15] |
 | **Permenkes 1501/2010** | Jenis penyakit yang dapat menimbulkan wabah |
 | **Permenkes tentang Surveilans** | Sistem surveilans penyakit |
 
@@ -490,9 +509,18 @@ Hutan dan gambut berfungsi ganda sebagai:
 |----------|-----------|
 | **UU 41/1999 jo. UU 6/2023** | Kehutanan[^18] |
 | **PP 71/2014 jo. PP 57/2016** | Perlindungan dan Pengelolaan Ekosistem Gambut[^19] |
-| **Perpres 98/2021** | NEK termasuk FOLU |
+| **Perpres 110/2025** | Instrumen nilai ekonomi karbon dan pengendalian emisi, termasuk FOLU; mencabut Perpres 98/2021 |
+| **Permenhut 6/2026** | Tata cara perdagangan karbon melalui offset emisi sektor kehutanan ([teks](https://www.peraturan.go.id/files/permenhut-no-6-tahun-2026.pdf)) |
 | **Inpres Moratorium** | Penghentian izin hutan primer dan gambut |
 | **PERMENLHK** | Restorasi, rehabilitasi, moratorium |
+
+> [!example] Dari ruang kelas: Gambut harus tetap basah
+> Dalam dua pertemuan pengajar kembali ke gambut. Lahan gambut adalah rawa yang di bawahnya tersimpan sisa tumbuhan yang belum membusuk sempurna selama ribuan tahun. Selama basah, karbon itu tersimpan. Bila rawa dikeringkan, misalnya untuk ditanami sawit, lapisan itu mudah terbakar, apinya menjalar di bawah permukaan, dan sangat sulit dipadamkan. Karena itu gambut harus tetap basah. Pengajar menyebut ada ambang muka air yang diatur pemerintah tetapi ragu angkanya. Angka yang berlaku: ekosistem gambut fungsi budidaya dinyatakan rusak bila muka air tanah lebih dari 0,4 meter di bawah permukaan gambut pada titik penaatan (Pasal 23 ayat 3 [PP 57/2016](https://peraturan.go.id/id/pp-no-57-tahun-2016)).
+>
+> Usul pengajar, yang ia sampaikan sebagai pendapat pribadi: karena kebakaran gambut dapat diperkirakan dari cara perusahaan mengelola air di konsesinya, perusahaan yang lahannya terbakar semestinya bertanggung jawab tanpa perlu dibuktikan kesalahannya. Pertanggungjawaban mutlak itu akan menjadi insentif untuk menjaga gambut tetap basah. Bagi adaptasi, gambut basah juga berarti risiko asap dan kebakaran yang lebih rendah pada musim kemarau panjang.
+
+> [!question]- Pertanyaan dari kelas: Kebakaran hutan terus terjadi; bagaimana penanganannya dan mengapa sulit?
+> Pertanyaan ini muncul ketika kebakaran hutan sedang terjadi di beberapa daerah. Menurut pengajar, kesulitan terbesar bukan ketiadaan aturan, melainkan penegakan. Kawasan hutan bisa dilindungi karena ada komitmen pendanaan internasional, tetapi di lapangan ada warga yang mengambil kayu dan pihak yang ingin membuka kebun. Kebakaran gambut juga berbeda dari kebakaran hutan biasa karena api berada di bawah permukaan. Secara hukum, Pasal 88 [UU 32/2009](https://peraturan.go.id/id/uu-no-32-tahun-2009) sebagaimana diubah UU 6/2023 memuat tanggung jawab mutlak atas kerugian dari kegiatan yang menimbulkan ancaman serius terhadap lingkungan hidup, dan dasar itu sudah dipakai negara untuk menggugat perusahaan pemegang konsesi yang lahannya terbakar. Masalahnya ada pada pelaksanaan putusan dan pemulihan lahan. Litigasi semacam ini dibahas di [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
 
 #### 8.3 FOLU Net Sink 2030
 
@@ -577,6 +605,9 @@ Pulau-pulau kecil menghadapi kerentanan ekstra:
 - Perlindungan ekosistem pesisir
 - Relokasi terencana jika diperlukan
 
+> [!question]- Pertanyaan dari kelas: Apakah Indonesia nanti bisa seperti Vanuatu?
+> Pertanyaan ini muncul ketika kelas membahas siapa yang menanggung akibat efek rumah kaca. Jawaban pengajar: tidak ada bagian permukaan bumi yang luput dari dampak, tetapi bentuknya berbeda. Negara atol yang rendah seperti Tuvalu atau Kiribati menghadapi kemungkinan sebagian besar wilayahnya tidak dapat dihuni; Vanuatu sendiri sangat rentan terhadap badai dan kenaikan muka laut. Indonesia tidak akan hilang sebagai negara, tetapi sebagian wilayahnya akan berubah. Pengajar menyebut pesisir utara Jawa, tempat rob dan penurunan tanah sudah memaksa sebagian warga di beberapa desa pindah, serta panas ekstrem yang membatasi kerja di luar ruang. Pertanyaan hukum bagi Indonesia karena itu bersifat domestik: siapa menanggung biaya relokasi, apa yang terjadi dengan hak atas tanah yang tenggelam, dan bagaimana tata ruang pesisir disesuaikan. Bagi pulau-pulau kecil terluar, ada pula pertanyaan tentang titik pangkal dan batas maritim.
+
 ---
 
 ### 11. Adaptasi Berbasis Ekosistem (EbA)
@@ -654,6 +685,32 @@ Indonesia membutuhkan undang-undang khusus perubahan iklim yang mencakup:
 4. **Pendanaan** domestik untuk adaptasi
 5. **Akuntabilitas** dan penegakan
 
+Status pembentukannya per Desember 2026 tidak menggembirakan. Badan Legislasi DPR menunda harmonisasi RUU Pengelolaan Perubahan Iklim pada 4 Februari 2026 ([DPR](https://www.dpr.go.id/kegiatan-dpr/berita/Baleg+Tunda+Harmonisasi+RUU+Perubahan+Iklim-62986)), setelah Komisi XII mengusulkan agar materinya digabung ke revisi UU 32/2009 ([Hukumonline](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4)). Prolegnas Prioritas 2027 memuat revisi UU 32/2009 dan UU 24/2007, tetapi tidak memuat RUU perubahan iklim sebagai RUU tersendiri ([Kompas](https://nasional.kompas.com/read/2026/11/25/20154251/ini-daftar-62-ruu-prolegnas-prioritas-tahun-2027)). Bagi adaptasi sektoral, artinya kebutuhan pada Tabel 14.11 kemungkinan harus dijawab lewat revisi kedua undang-undang itu dan lewat regulasi sektoral, bukan lewat satu undang-undang payung dalam waktu dekat.
+
+---
+
+### 13. Perkembangan Terkini (per Desember 2026)
+
+Bagian ini mencatat perkembangan sampai awal Desember 2026 yang menyangkut pelaksanaan adaptasi sektoral di Indonesia. Perkembangan rezim internasional ada di [[06-PerubahanIklim/BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]] sub-bab 7.
+
+1. **NAP 2026-2030.** Indonesia menyampaikan NAP formal pertama ke UNFCCC pada 13 November 2025 ([NAP Indonesia](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)). Artinya: RAN-API (sub-bab 1.1) kini menjadi dokumen sejarah, dan analisis sektoral sebaiknya merujuk NAP.
+
+2. **Pedoman adaptasi kementerian diganti.** [Permen LH/BPLH 7/2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026), yang berlaku 15 Juni 2026, mencabut Permen LHK P.33/2016 dan P.7/2018 yang dulu menjadi pedoman aksi adaptasi dan kajian kerentanan daerah. Artinya: pemerintah daerah yang menyusun aksi adaptasi kini harus mengacu pada kerangka penyelenggaraan NDC yang baru.
+
+3. **Izin 28 perusahaan dicabut setelah banjir Sumatra.** Pada 20 Januari 2026 pemerintah mencabut izin 28 perusahaan di Aceh, Sumatera Utara, dan Sumatera Barat setelah audit Satgas Penertiban Kawasan Hutan atas wilayah yang dilanda banjir dan longsor akhir 2025 ([Mongabay, 22 Januari 2026](https://mongabay.co.id/2026/01/22/desakan-pemulihan-pasca-pemerintah-cabut-izin-28-perusahaan-di-sumatera/)). Artinya: pencabutan izin dipakai sebagai sanksi atas tata kelola hulu yang menaikkan risiko bencana hidrometeorologi.
+
+4. **Gugatan negara Rp4,84 triliun.** Kementerian Lingkungan Hidup menggugat enam perusahaan dengan dasar tanggung jawab mutlak atas kerusakan di DAS Garoga dan Batang Toru, Sumatera Utara ([Kompas, 15 Januari 2026](https://lestari.kompas.com/read/2026/01/15/210513286/klh-gugat-6-perusahaan-rp-48-triliun-terkait-banjir-sumatera-utara)). Artinya: kerusakan ekosistem hulu yang memperparah banjir mulai diperlakukan sebagai dasar tuntutan ganti rugi.
+
+5. **Gugatan warga terhadap kepala daerah.** Menurut pemberitaan Mongabay, PTUN Padang pada 3 Desember 2026 mengabulkan sebagian gugatan warga; gubernur dinilai melakukan perbuatan melanggar hukum karena gagal mengelola DAS secara terpadu, dan sejumlah kepala daerah dinilai lalai mengevaluasi KLHS dan meninjau RTRW ([Mongabay, 6 Desember 2026](https://mongabay.co.id/2026/12/06/pengadilan-padang-kabulkan-gugatan-warga-soal-bencana-sumatera/)). Gugatan serupa terhadap pemerintah pusat di PTUN Jakarta masih berjalan ([Mongabay, Juni 2026](https://mongabay.co.id/2026/06/04/ketika-warga-gugat-pemerintah-karena-lamban-tangani-bencana-sumatera/)). Artinya: bila putusan Padang berkekuatan tetap, kelalaian dalam tata ruang dan KLHS dapat menjadi dasar tanggung gugat pemerintah daerah atas kegagalan adaptasi. Putusan ini baru diketahui dari satu sumber media dan belum tentu final.
+
+6. **Tanggul laut Pantura masih direncanakan.** Badan Otorita Pengelola Pantai Utara Jawa dibentuk melalui [Perpres 77/2025](https://peraturan.go.id/id/perpres-no-77-tahun-2025), dan rapat terbatas 20 April 2026 membahas percepatan pematangan proyek ([Setkab](https://setkab.go.id/presiden-prabowo-pimpin-ratas-percepat-pematangan-giant-sea-wall-pantura/)). Artinya: pilihan antara beton dan solusi berbasis ekosistem (sub-bab 2.4) masih terbuka untuk diperdebatkan.
+
+7. **Perdagangan karbon kehutanan.** [Permenhut 6/2026](https://www.peraturan.go.id/files/permenhut-no-6-tahun-2026.pdf), ditetapkan 6 April 2026 sebagai turunan Perpres 110/2025, mengatur tata cara perdagangan karbon melalui offset emisi sektor kehutanan. Artinya: proyek hutan dan gambut kini punya jalur pendanaan karbon yang lebih jelas, yang dapat sekaligus membiayai fungsi adaptasinya.
+
+8. **El Niño kuat.** BMKG memperkirakan El Niño 2026 bertahan setidaknya sampai awal triwulan pertama 2027 dengan peluang mencapai kategori kuat ([Antara, 30 Juli 2026](https://megapolitan.antaranews.com/berita/542804/el-nino-diprediksi-bertahan-hingga-kuartal-i-2027)). Artinya: risiko kekeringan, gagal panen, dan kebakaran gambut pada sektor air, pertanian, dan hutan (sub-bab 3, 4, dan 8) meningkat dalam jangka pendek.
+
+9. **RUU perubahan iklim tertahan.** Lihat sub-bab 12.3. Artinya: penguatan hukum adaptasi sektoral dalam waktu dekat lebih mungkin datang dari revisi UU 32/2009 dan UU 24/2007.
+
 ---
 
 ## C. STUDI KASUS
@@ -671,7 +728,7 @@ Jakarta menghadapi tantangan adaptasi multi-sektor yang sangat kompleks: penurun
 3. Regulasi tata air mengikuti UU 17/2019 dan peraturan pelaksanaannya
 4. Regulasi pesisir mengikuti UU 27/2007 dan peraturan KKP
 5. Standar bangunan mengikuti UU 28/2002 dan PP pelaksanaannya
-6. Proyek tanggul laut raksasa (*Giant Sea Wall*) diatur Perpres tersendiri
+6. Proyek tanggul laut raksasa (*Giant Sea Wall*) kini dikelola Badan Otorita Pengelola Pantai Utara Jawa yang dibentuk dengan Perpres 77/2025; per April 2026 proyek masih dalam tahap pematangan perencanaan
 
 **Isu Hukum:**
 
@@ -734,6 +791,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Bandingkan kekuatan hukum RAN-API Indonesia dengan National Adaptation Plan negara lain (misalnya UK Climate Change Act, German Climate Protection Act). Apa yang bisa dipelajari?
 
+6. Pilih satu lokasi perumahan yang Anda kenal. Dengan memakai peta risiko yang tersedia untuk publik (misalnya peta rawan bencana dari BNPB atau pemerintah daerah), identifikasi bahaya iklim utamanya. Lalu tunjukkan peraturan mana yang semestinya mencegah perumahan dibangun di lokasi berisiko tinggi, dan apakah peraturan itu dijalankan!
+
+7. Sebuah pemerintah provinsi ingin melindungi pantainya dari abrasi dan rob. Bandingkan dua pilihan, tanggul beton dan rehabilitasi bakau, dari sisi (a) dasar hukum dan kewenangan, (b) akses ke dana iklim, (c) emisi, dan (d) hak tenurial masyarakat pesisir!
+
 ---
 
 ### 3. Tes Formatif
@@ -788,7 +849,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-c, 2-b, 3-c, 4-b, 5-c, 6-S, 7-B, 8-S, 9-B, 10-S
 
@@ -800,7 +861,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-15-Loss-and-Damage_BAB-15|BAB 15]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -828,8 +889,9 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 - Undang-Undang Nomor 27 Tahun 2007 tentang Pengelolaan Wilayah Pesisir dan Pulau-Pulau Kecil.
 - Undang-Undang Nomor 17 Tahun 2019 tentang Sumber Daya Air.
 - Undang-Undang Nomor 22 Tahun 2019 tentang Sistem Budidaya Pertanian Berkelanjutan.
-- Undang-Undang Nomor 36 Tahun 2009 tentang Kesehatan.
-- Peraturan Presiden Nomor 98 Tahun 2021 tentang Penyelenggaraan Nilai Ekonomi Karbon.
+- Undang-Undang Nomor 17 Tahun 2023 tentang Kesehatan.
+- Peraturan Presiden Nomor 110 Tahun 2025 (mencabut Peraturan Presiden Nomor 98 Tahun 2021 tentang Penyelenggaraan Nilai Ekonomi Karbon).
+- Peraturan Pemerintah Nomor 57 Tahun 2016 tentang Perubahan atas PP 71/2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut.
 
 **Sumber Sekunder:**
 
@@ -841,6 +903,13 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 - IPCC. (2022). *Climate Change 2022: Impacts, Adaptation and Vulnerability*. Chapter 10: Asia.
 - ADB. (2021). *Climate Risk Country Profile: Indonesia*. Manila: ADB.
+
+**Bacaan lanjutan pilihan pengajar**
+
+- [NAP Indonesia 2026-2030 di Climate Policy Radar](https://climate-laws.org/documents/2026-2030-national-adaptation-plan-nap-of-indonesia-on-the-pathway-toward-2035_c208). Pintu masuk ke dokumen yang kini menggantikan RAN-API; bandingkan sektor prioritasnya dengan Tabel 14.1.
+- [World Bank, Indonesia Country Climate and Development Report](https://www.worldbank.org/en/country/indonesia/publication/indonesia-country-climate-and-development-report). Analisis risiko iklim per sektor dan biaya adaptasi; berguna untuk melihat sektor mana yang paling mahal bila adaptasi terlambat.
+- [Tirto, perdebatan tanggul laut raksasa](https://tirto.id/basuki-jangan-jadikan-proyek-tanggul-laut-raksasa-septic-tank-g3z6). Liputan tentang risiko tanggul laut bila pengelolaan limbah dan sungai tidak ikut dibenahi; bahan diskusi untuk sub-bab 2.3 dan Latihan 7.
+- [Setkab, rapat terbatas tanggul laut Pantura (April 2026)](https://setkab.go.id/presiden-prabowo-pimpin-ratas-percepat-pematangan-giant-sea-wall-pantura/). Pernyataan resmi terbaru tentang status proyek; baca bersama Perpres 77/2025.
 
 ---
 
@@ -874,7 +943,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 [^14]: Peraturan Menteri Pertanian Nomor 40 Tahun 2015 tentang Fasilitasi Asuransi Pertanian sebagaimana telah diubah beberapa kali.
 
-[^15]: [Undang-Undang Nomor 36 Tahun 2009](https://peraturan.go.id/id/uu-no-36-tahun-2009) tentang Kesehatan (Lembaran Negara Republik Indonesia Tahun 2009 Nomor 144, Tambahan Lembaran Negara Republik Indonesia Nomor 5063).
+[^15]: [Undang-Undang Nomor 17 Tahun 2023](https://peraturan.go.id/id/uu-no-17-tahun-2023) tentang Kesehatan, yang mencabut antara lain Undang-Undang Nomor 36 Tahun 2009 tentang Kesehatan dan Undang-Undang Nomor 6 Tahun 2018 tentang Kekarantinaan Kesehatan.
 
 [^16]: [Undang-Undang Nomor 28 Tahun 2002](https://peraturan.go.id/id/uu-no-28-tahun-2002) tentang Bangunan Gedung (Lembaran Negara Republik Indonesia Tahun 2002 Nomor 134, Tambahan Lembaran Negara Republik Indonesia Nomor 4247).
 
@@ -891,9 +960,9 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ---
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-13-Kerangka-Hukum-Adaptasi-Intl_BAB-13|BAB 13: Kerangka Hukum Adaptasi Internasional]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-15-Loss-and-Damage_BAB-15|BAB 15: Loss and Damage dalam Hukum Iklim]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13: Kerangka Hukum Adaptasi Internasional]]
+- → [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15: Loss and Damage dalam Hukum Iklim]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 

@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 608" width="960" height="608" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">CBDR dari Rio ke Paris: satu prinsip, berganti cara membedakan</title>
+<desc id="d">Lima kotak berurutan: Deklarasi Rio 1992, UNFCCC 1992, Protokol Kyoto 1997, Persetujuan Paris 2015, dan Pendapat Penasihat ICJ 2025, masing-masing dengan cara membedakan tanggung jawab. Di bawahnya dua alasan pembedaan: kontribusi historis dan kapasitas.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="608" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">CBDR dari Rio ke Paris: satu prinsip, berganti cara membedakan</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Prinsipnya bertahan sejak 1992, tetapi alat pembedanya bergeser: dari daftar negara yang tetap, ke target hanya bagi negara maju, ke</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">kontribusi yang ditentukan sendiri oleh semua negara.</text>
+<rect x="32" y="112" width="168" height="276" rx="6" class="plain"/>
+<text x="48" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">1992</text>
+<text x="48" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Deklarasi Rio,</text>
+<text x="48" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">Prinsip 7</text>
+<text x="48" y="192" class="mut" font-size="11" font-weight="400" text-anchor="start">LAHIRNYA RUMUSAN</text>
+<text x="48" y="213" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tanggung jawab</text>
+<text x="48" y="230" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bersama tetapi</text>
+<text x="48" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berbeda, karena</text>
+<text x="48" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sumbangan tiap</text>
+<text x="48" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">negara pada</text>
+<text x="48" y="298" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kerusakan lingkungan</text>
+<text x="48" y="315" class="ink" font-size="12.5" font-weight="400" text-anchor="start">global berbeda.</text>
+<text x="48" y="336" class="mut" font-size="11" font-weight="400" text-anchor="start">Soft law; dasar</text>
+<text x="48" y="351" class="mut" font-size="11" font-weight="400" text-anchor="start">historis</text>
+<path d="M201 250.0 L213 250.0" class="ln" marker-end="url(#h)"/>
+<rect x="214" y="112" width="168" height="276" rx="6" class="box"/>
+<text x="230" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">1992</text>
+<text x="230" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">UNFCCC, Pasal</text>
+<text x="230" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">3(1) dan 4</text>
+<text x="230" y="192" class="mut" font-size="11" font-weight="400" text-anchor="start">DAFTAR TETAP</text>
+<text x="230" y="213" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Ditambah "respective</text>
+<text x="230" y="230" class="ink" font-size="12.5" font-weight="400" text-anchor="start">capabilities". Annex</text>
+<text x="230" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">I memimpin, Annex II</text>
+<text x="230" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mendanai, non-Annex</text>
+<text x="230" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">I (termasuk</text>
+<text x="230" y="298" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Indonesia)</text>
+<text x="230" y="315" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berkewajiban umum.</text>
+<text x="230" y="336" class="mut" font-size="11" font-weight="400" text-anchor="start">Kategori dalam</text>
+<text x="230" y="351" class="mut" font-size="11" font-weight="400" text-anchor="start">lampiran</text>
+<path d="M383 250.0 L395 250.0" class="ln" marker-end="url(#h)"/>
+<rect x="396" y="112" width="168" height="276" rx="6" class="box"/>
+<text x="412" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">1997</text>
+<text x="412" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Protokol Kyoto,</text>
+<text x="412" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">Pasal 3</text>
+<text x="412" y="192" class="mut" font-size="11" font-weight="400" text-anchor="start">TARGET HANYA UNTUK</text>
+<text x="412" y="207" class="mut" font-size="11" font-weight="400" text-anchor="start">ANNEX I</text>
+<text x="412" y="228" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Target kuantitatif</text>
+<text x="412" y="245" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mengikat bagi negara</text>
+<text x="412" y="262" class="ink" font-size="12.5" font-weight="400" text-anchor="start">maju (Annex B).</text>
+<text x="412" y="279" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Negara berkembang</text>
+<text x="412" y="296" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tanpa target; ikut</text>
+<text x="412" y="313" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lewat CDM.</text>
+<text x="412" y="334" class="mut" font-size="11" font-weight="400" text-anchor="start">Diferensiasi paling</text>
+<text x="412" y="349" class="mut" font-size="11" font-weight="400" text-anchor="start">tajam</text>
+<path d="M565 250.0 L577 250.0" class="ln" marker-end="url(#h)"/>
+<rect x="578" y="112" width="168" height="276" rx="6" class="acc"/>
+<text x="594" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">2015</text>
+<text x="594" y="158" class="acct" font-size="14" font-weight="600" text-anchor="start">Persetujuan</text>
+<text x="594" y="177" class="acct" font-size="14" font-weight="600" text-anchor="start">Paris, Pasal</text>
+<text x="594" y="196" class="acct" font-size="14" font-weight="600" text-anchor="start">2(2), 4</text>
+<text x="594" y="211" class="mut" font-size="11" font-weight="400" text-anchor="start">SEMUA BERKONTRIBUSI</text>
+<text x="594" y="232" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Ditambah "in the</text>
+<text x="594" y="249" class="ink" font-size="12.5" font-weight="400" text-anchor="start">light of different</text>
+<text x="594" y="266" class="ink" font-size="12.5" font-weight="400" text-anchor="start">national</text>
+<text x="594" y="283" class="ink" font-size="12.5" font-weight="400" text-anchor="start">circumstances".</text>
+<text x="594" y="300" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Semua menyampaikan</text>
+<text x="594" y="317" class="ink" font-size="12.5" font-weight="400" text-anchor="start">NDC; negara maju</text>
+<text x="594" y="334" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tetap diharapkan</text>
+<text x="594" y="351" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memimpin.</text>
+<text x="594" y="372" class="mut" font-size="11" font-weight="400" text-anchor="start">Diferensiasi-diri</text>
+<path d="M747 250.0 L759 250.0" class="ln" marker-end="url(#h)"/>
+<rect x="760" y="112" width="168" height="276" rx="6" class="plain"/>
+<text x="776" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">2025</text>
+<text x="776" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Pendapat</text>
+<text x="776" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">Penasihat ICJ</text>
+<text x="776" y="192" class="mut" font-size="11" font-weight="400" text-anchor="start">PENAFSIRAN</text>
+<text x="776" y="213" class="ink" font-size="12.5" font-weight="400" text-anchor="start">CBDR-RC menjadi</text>
+<text x="776" y="230" class="ink" font-size="12.5" font-weight="400" text-anchor="start">prinsip penuntun</text>
+<text x="776" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">penafsiran;</text>
+<text x="776" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kewajiban uji tuntas</text>
+<text x="776" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berlaku bagi semua</text>
+<text x="776" y="298" class="ink" font-size="12.5" font-weight="400" text-anchor="start">negara, tingkatnya</text>
+<text x="776" y="315" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menurut kemampuan.</text>
+<text x="776" y="336" class="mut" font-size="11" font-weight="400" text-anchor="start">Tidak mengikat,</text>
+<text x="776" y="351" class="mut" font-size="11" font-weight="400" text-anchor="start">berwibawa</text>
+<text x="32" y="420" class="mut" font-size="11.5" font-weight="600" text-anchor="start">DUA ALASAN PEMBEDAAN</text>
+<rect x="32" y="432" width="436" height="128" rx="6" class="box"/>
+<text x="48" y="463" class="ink" font-size="14" font-weight="600" text-anchor="start">Kontribusi historis</text>
+<text x="48" y="480" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Emisi bersifat kumulatif: CO2 dari revolusi industri masih</text>
+<text x="48" y="497" class="ink" font-size="12.5" font-weight="400" text-anchor="start">ada di atmosfer. Negara yang lebih dulu mencemari menanggung</text>
+<text x="48" y="514" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lebih banyak.</text>
+<text x="48" y="529" class="mut" font-size="11" font-weight="400" text-anchor="start">Catatan: termasuk emisi lahan, Indonesia urutan ke-5 emisi</text>
+<text x="48" y="544" class="mut" font-size="11" font-weight="400" text-anchor="start">CO2 kumulatif 1850-2021 (sekitar 4 persen).</text>
+<rect x="492" y="432" width="436" height="128" rx="6" class="box"/>
+<text x="508" y="463" class="ink" font-size="14" font-weight="600" text-anchor="start">Kapasitas</text>
+<text x="508" y="480" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Negara dengan sumber daya, teknologi, dan lembaga lebih kuat</text>
+<text x="508" y="497" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mampu berbuat lebih, termasuk mendanai negara lain.</text>
+<text x="508" y="512" class="mut" font-size="11" font-weight="400" text-anchor="start">Pertanyaan di kelas: antara Indonesia, Timor Leste, dan</text>
+<text x="508" y="527" class="mut" font-size="11" font-weight="400" text-anchor="start">Australia, siapa menyumbang paling besar?</text>
+<text x="32" y="588" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 2 bagian 3; Deklarasi Rio Prinsip 7; UNFCCC Pasal 3-4; Protokol Kyoto Pasal 3; Persetujuan Paris Pasal 2(2) dan 4; Carbon Brief (2021).</text>
+</svg>

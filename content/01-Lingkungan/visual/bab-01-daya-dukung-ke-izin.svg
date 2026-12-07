@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 840" width="960" height="840" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Daya dukung dan daya tampung dalam rantai keputusan</title>
+<desc id="d">Diagram alir. Perencanaan (Pasal 5) menuju dasar pemanfaatan (Pasal 12) dan penetapan status menurut PP 26/2025; keduanya masuk ke KLHS (Pasal 15 sampai 17). Simpul keputusan menanyakan apakah daya dukung dan daya tampung terlampaui. Bila ya, Pasal 17 ayat (2): rencana wajib diperbaiki dan kegiatan yang melampaui tidak diperbolehkan lagi. Bila tidak, Persetujuan Lingkungan atas dasar Amdal atau UKL-UPL, lalu perizinan berusaha. Catatan samping: Pasal 111 dan 112 tentang pidana pejabat.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.grid{stroke:#e2e6ea;stroke-width:1}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+.dot0{fill:#ffffff;stroke:#5c6675;stroke-width:1.5}
+.dot1{fill:#18202b}
+.dot1a{fill:#17704b}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.grid{stroke:#262d35}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+.dot0{fill:#12161b;stroke:#9ba5b1}
+.dot1{fill:#e7eaee}
+.dot1a{fill:#5fcf98}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="840" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Daya dukung dan daya tampung dalam rantai keputusan</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Daya dukung bukan sekadar istilah ekologi: ia menjadi dasar pemanfaatan, diuji dalam KLHS, dan bila terlampaui menghentikan rencana</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">dan kegiatan sebelum sampai ke izin.</text>
+<rect x="32" y="112" width="280" height="132" rx="6" class="box"/>
+<text x="48" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">PERENCANAAN · PASAL 5</text>
+<text x="48" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Inventarisasi, ekoregion,</text>
+<text x="48" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">RPPLH</text>
+<text x="48" y="194" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tahap perencanaan perlindungan dan</text>
+<text x="48" y="211" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengelolaan lingkungan hidup.</text>
+<rect x="340" y="112" width="280" height="132" rx="6" class="box"/>
+<text x="356" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">DASAR PEMANFAATAN · PASAL 12</text>
+<text x="356" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">RPPLH, atau daya dukung dan</text>
+<text x="356" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">daya tampung</text>
+<text x="356" y="194" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Selama RPPLH belum tersusun,</text>
+<text x="356" y="211" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pemanfaatan sumber daya alam berpijak</text>
+<text x="356" y="228" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pada daya dukung dan daya tampung.</text>
+<rect x="648" y="112" width="280" height="132" rx="6" class="plain"/>
+<text x="664" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">PENETAPAN · PP 26/2025</text>
+<text x="664" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Terlampaui atau belum</text>
+<text x="664" y="177" class="ink" font-size="14" font-weight="600" text-anchor="start">terlampaui</text>
+<text x="664" y="194" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Status daya dukung dan daya tampung</text>
+<text x="664" y="211" class="ink" font-size="12.5" font-weight="400" text-anchor="start">ditetapkan dan dievaluasi setiap</text>
+<text x="664" y="228" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tahun.</text>
+<path d="M312 178.0 L336 178.0" class="ln" marker-end="url(#h)"/>
+<path d="M620 178.0 L644 178.0" class="ln" marker-end="url(#h)"/>
+<rect x="340" y="284" width="280" height="132" rx="6" class="box"/>
+<text x="356" y="311" class="mut" font-size="11" font-weight="600" text-anchor="start">KLHS · PASAL 15 SAMPAI 17</text>
+<text x="356" y="330" class="ink" font-size="14" font-weight="600" text-anchor="start">Kajian lingkungan hidup</text>
+<text x="356" y="349" class="ink" font-size="14" font-weight="600" text-anchor="start">strategis</text>
+<text x="356" y="366" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menilai kebijakan, rencana, dan</text>
+<text x="356" y="383" class="ink" font-size="12.5" font-weight="400" text-anchor="start">program terhadap daya dukung dan daya</text>
+<text x="356" y="400" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tampung.</text>
+<path d="M480 244 L480 280" class="ln" marker-end="url(#h)"/>
+<path d="M788 244 L788 350.0 L624 350.0" class="ln dash" marker-end="url(#h)"/>
+<text x="796" y="342.0" class="mut" font-size="11.5" font-weight="400" text-anchor="start">status menjadi masukan</text>
+<path d="M480 416 L480 436" class="ln" marker-end="url(#h)"/>
+<polygon points="480,440.0 630.0,492 480,544.0 330.0,492" class="acc"/>
+<text x="480" y="478" class="acct" font-size="13" font-weight="600" text-anchor="middle">Terlampaui?</text>
+<text x="480" y="496" class="ink" font-size="13" font-weight="400" text-anchor="middle">daya dukung dan</text>
+<text x="480" y="514" class="ink" font-size="13" font-weight="400" text-anchor="middle">daya tampung</text>
+<rect x="660" y="436.0" width="268" height="112" rx="6" class="acc"/>
+<text x="676" y="463.0" class="mut" font-size="11" font-weight="600" text-anchor="start">YA · PASAL 17 AYAT (2)</text>
+<text x="676" y="482.0" class="acct" font-size="14" font-weight="600" text-anchor="start">Rencana wajib diperbaiki</text>
+<text x="676" y="499.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Usaha atau kegiatan yang telah</text>
+<text x="676" y="516.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">melampaui daya dukung dan daya</text>
+<text x="676" y="533.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tampung tidak diperbolehkan lagi.</text>
+<path d="M630 492 L656 492" class="lna" marker-end="url(#ha)"/>
+<text x="636" y="484" class="acct" font-size="11.5" font-weight="600" text-anchor="start">ya</text>
+<rect x="340" y="576" width="280" height="96" rx="6" class="box"/>
+<text x="356" y="603" class="mut" font-size="11" font-weight="600" text-anchor="start">TIDAK</text>
+<text x="356" y="622" class="ink" font-size="14" font-weight="600" text-anchor="start">Persetujuan Lingkungan</text>
+<text x="356" y="639" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Diterbitkan atas dasar Amdal atau</text>
+<text x="356" y="656" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UKL-UPL.</text>
+<path d="M480 544 L480 572" class="ln" marker-end="url(#h)"/>
+<text x="488" y="562" class="mut" font-size="11.5" font-weight="400" text-anchor="start">tidak</text>
+<rect x="340" y="704" width="280" height="80" rx="6" class="plain"/>
+<text x="356" y="735" class="ink" font-size="14" font-weight="600" text-anchor="start">Perizinan berusaha</text>
+<text x="356" y="752" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Persetujuan Lingkungan menjadi</text>
+<text x="356" y="769" class="ink" font-size="12.5" font-weight="400" text-anchor="start">prasyaratnya.</text>
+<path d="M480 672 L480 700" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="576" width="272" height="164" rx="6" class="plain"/>
+<text x="48" y="603" class="mut" font-size="11" font-weight="600" text-anchor="start">TANGGUNG JAWAB PIDANA PEJABAT</text>
+<circle cx="51" cy="619.5" r="2.2" class="mut"/>
+<text x="62" y="620" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 111: menerbitkan</text>
+<text x="62" y="637" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Persetujuan Lingkungan tanpa</text>
+<text x="62" y="654" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Amdal atau UKL-UPL.</text>
+<circle cx="51" cy="674.5" r="2.2" class="mut"/>
+<text x="62" y="675" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 112: dengan sengaja tidak</text>
+<text x="62" y="692" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mengawasi, sehingga pencemaran</text>
+<text x="62" y="709" class="ink" font-size="12.5" font-weight="400" text-anchor="start">atau kerusakan mengakibatkan</text>
+<text x="62" y="726" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hilangnya nyawa manusia.</text>
+<path d="M304 624.0 L336 624.0" class="ln dash" marker-end="url(#h)"/>
+<text x="32" y="820" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: UU 32/2009 sebagaimana diubah UU 6/2023, Pasal 5, 12, 15 sampai 17, 111, 112; PP 26/2025; BAB 1 bagian 1.1.</text>
+</svg>

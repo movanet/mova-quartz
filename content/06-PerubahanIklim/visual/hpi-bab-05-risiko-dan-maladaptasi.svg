@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 612" width="960" height="612" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Risiko iklim: tiga faktor, dua sisi kerentanan, dan jebakan maladaptasi</title>
+<desc id="d">Empat kotak: bahaya kali keterpaparan kali kerentanan sama dengan risiko. Di bawahnya dua sisi kerentanan (sosial-ekonomi dan lokasi), kotak batas adaptasi, dan tiga contoh maladaptasi.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="612" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Risiko iklim: tiga faktor, dua sisi kerentanan, dan jebakan maladaptasi</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Rumus kerja yang dipakai di kelas. Ia penyederhanaan dari kerangka risiko IPCC, yang memandang risiko sebagai hasil interaksi bahaya,</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">keterpaparan, dan kerentanan.</text>
+<text x="32" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">RUMUS KERJA RISIKO IKLIM</text>
+<rect x="32" y="124" width="188" height="116" rx="6" class="box"/>
+<text x="48" y="155" class="ink" font-size="14" font-weight="600" text-anchor="start">Bahaya</text>
+<text x="48" y="172" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kejadian iklim:</text>
+<text x="48" y="189" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kekeringan, gelombang</text>
+<text x="48" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">panas, banjir, naiknya</text>
+<text x="48" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">muka laut.</text>
+<rect x="268" y="124" width="188" height="116" rx="6" class="box"/>
+<text x="284" y="155" class="ink" font-size="14" font-weight="600" text-anchor="start">Keterpaparan</text>
+<text x="284" y="172" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Siapa dan apa yang</text>
+<text x="284" y="189" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berada di tempat bahaya</text>
+<text x="284" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">itu datang.</text>
+<rect x="504" y="124" width="188" height="116" rx="6" class="box"/>
+<text x="520" y="155" class="ink" font-size="14" font-weight="600" text-anchor="start">Kerentanan</text>
+<text x="520" y="172" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Seberapa mudah mereka</text>
+<text x="520" y="189" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dirugikan dan seberapa</text>
+<text x="520" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mampu mereka pulih.</text>
+<rect x="740" y="124" width="188" height="116" rx="6" class="acc"/>
+<text x="756" y="155" class="acct" font-size="14" font-weight="600" text-anchor="start">Risiko</text>
+<text x="756" y="172" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Hukum adaptasi bekerja</text>
+<text x="756" y="189" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dengan menurunkan salah</text>
+<text x="756" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">satu dari tiga faktor.</text>
+<text x="244" y="189.0" class="ink" font-size="22" font-weight="600" text-anchor="middle">×</text>
+<text x="480" y="189.0" class="ink" font-size="22" font-weight="600" text-anchor="middle">×</text>
+<text x="716" y="189.0" class="acct" font-size="22" font-weight="600" text-anchor="middle">=</text>
+<text x="504" y="268" class="mut" font-size="11.5" font-weight="600" text-anchor="start">DUA SISI KERENTANAN</text>
+<path d="M598 240 L598 254" class="ln" marker-end="url(#h)"/>
+<rect x="504" y="280" width="208" height="148" rx="6" class="box"/>
+<text x="520" y="311" class="ink" font-size="14" font-weight="600" text-anchor="start">Sosial-ekonomi</text>
+<text x="520" y="328" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Yang mampu membeli</text>
+<text x="520" y="345" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pendingin ruangan dan</text>
+<text x="520" y="362" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tinggal di rumah layak</text>
+<text x="520" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lebih aman dari gelombang</text>
+<text x="520" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">panas daripada pekerja di</text>
+<text x="520" y="413" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bedeng seng.</text>
+<rect x="720" y="280" width="208" height="148" rx="6" class="box"/>
+<text x="736" y="311" class="ink" font-size="14" font-weight="600" text-anchor="start">Lokasi</text>
+<text x="736" y="328" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Warga perbukitan yang</text>
+<text x="736" y="345" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bergantung pada mata air</text>
+<text x="736" y="362" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lebih rentan kekeringan</text>
+<text x="736" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">daripada warga kota yang</text>
+<text x="736" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">punya air tanah.</text>
+<rect x="32" y="280" width="440" height="148" rx="6" class="plain"/>
+<text x="48" y="307" class="mut" font-size="11" font-weight="600" text-anchor="start">BATAS ADAPTASI</text>
+<text x="48" y="326" class="ink" font-size="14" font-weight="600" text-anchor="start">Ada titik yang tak bisa dilewati</text>
+<text x="48" y="343" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pada suhu bola basah yang tinggi keringat tidak lagi menguap,</text>
+<text x="48" y="360" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sehingga tubuh tidak bisa mendinginkan diri. Di situ adaptasi</text>
+<text x="48" y="377" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berhenti dan kerugian dimulai.</text>
+<text x="32" y="456" class="acct" font-size="11.5" font-weight="600" text-anchor="start">MALADAPTASI: RISIKO DIPINDAHKAN, BUKAN DIKURANGI</text>
+<rect x="32" y="468" width="288" height="100" rx="6" class="plain"/>
+<text x="48" y="499" class="ink" font-size="14" font-weight="600" text-anchor="start">Bendungan</text>
+<text x="48" y="516" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Hulu aman dari kekurangan air, tetapi</text>
+<text x="48" y="533" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hilir kehilangan aliran.</text>
+<rect x="336" y="468" width="288" height="100" rx="6" class="plain"/>
+<text x="352" y="499" class="ink" font-size="14" font-weight="600" text-anchor="start">Pengambilan air di wilayah</text>
+<text x="352" y="518" class="ink" font-size="14" font-weight="600" text-anchor="start">rawan kering</text>
+<text x="352" y="535" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perusahaan yang tahu air langka tetap</text>
+<text x="352" y="552" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menyedot sumber air warga.</text>
+<rect x="640" y="468" width="288" height="100" rx="6" class="plain"/>
+<text x="656" y="499" class="ink" font-size="14" font-weight="600" text-anchor="start">Tanggul yang mengundang</text>
+<text x="656" y="518" class="ink" font-size="14" font-weight="600" text-anchor="start">permukiman</text>
+<text x="656" y="535" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Orang pindah ke zona rawan dan makin</text>
+<text x="656" y="552" class="ink" font-size="12.5" font-weight="400" text-anchor="start">rentan bila tanggul jebol.</text>
+<text x="32" y="592" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 5 bagian 1; kerangka risiko IPCC AR6 Kelompok Kerja II; contoh dari diskusi kelas 2026.</text>
+</svg>

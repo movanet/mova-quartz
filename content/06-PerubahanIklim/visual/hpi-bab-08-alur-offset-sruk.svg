@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 616" width="960" height="616" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Perjalanan sebuah kredit karbon</title>
+<desc id="d">Enam langkah di baris atas: rancangan DRAM atau DPP, pencatatan oleh Menteri Terkait, validasi independen, pelaksanaan, verifikasi independen, dan laporan. Baris bawah: penerbitan SPE GRK atau unit standar internasional, pencatatan di SRUK, lalu penjualan melalui Bursa Karbon atau langsung. Cabang putus-putus: penjualan untuk NDC negara lain memerlukan Otorisasi dan corresponding adjustment.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="616" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Perjalanan sebuah kredit karbon</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Jalur offset menurut Perpres 110/2025: setiap langkah meninggalkan dokumen, dan sertifikat baru dapat dijual setelah tercatat di</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">SRUK.</text>
+<text x="32" y="120" class="mut" font-size="11.5" font-weight="600" text-anchor="start">PASAL 65: DARI RANCANGAN KE SERTIFIKAT</text>
+<rect x="32" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="48" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 1</text>
+<text x="48" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Rancangan</text>
+<text x="48" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">DRAM (untuk SPE</text>
+<text x="48" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">GRK) atau DPP</text>
+<text x="48" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(standar</text>
+<text x="48" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">internasional).</text>
+<path d="M168 196.0 L180 196.0" class="ln" marker-end="url(#h)"/>
+<rect x="180" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="196" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 2</text>
+<text x="196" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Pencatatan</text>
+<text x="196" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Diajukan ke</text>
+<text x="196" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menteri Terkait</text>
+<text x="196" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">untuk dicatat.</text>
+<path d="M316 196.0 L328 196.0" class="ln" marker-end="url(#h)"/>
+<rect x="328" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="344" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 3</text>
+<text x="344" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Validasi</text>
+<text x="344" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Oleh lembaga</text>
+<text x="344" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">validasi</text>
+<text x="344" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">independen.</text>
+<path d="M464 196.0 L476 196.0" class="ln" marker-end="url(#h)"/>
+<rect x="476" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="492" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 4</text>
+<text x="492" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Pelaksanaan</text>
+<text x="492" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Aksi mitigasi</text>
+<text x="492" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dijalankan.</text>
+<path d="M612 196.0 L624 196.0" class="ln" marker-end="url(#h)"/>
+<rect x="624" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="640" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 5</text>
+<text x="640" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Verifikasi</text>
+<text x="640" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Oleh lembaga</text>
+<text x="640" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">verifikasi</text>
+<text x="640" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">independen.</text>
+<path d="M760 196.0 L772 196.0" class="ln" marker-end="url(#h)"/>
+<rect x="772" y="132" width="136" height="128" rx="6" class="box"/>
+<text x="788" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 6</text>
+<text x="788" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">Laporan</text>
+<text x="788" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Hasil</text>
+<text x="788" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">terverifikasi</text>
+<text x="788" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dilaporkan.</text>
+<path d="M840.0 260 L840.0 288 L860 288 L860 316" class="ln" marker-end="url(#h)"/>
+<text x="32" y="300" class="mut" font-size="11.5" font-weight="600" text-anchor="start">PENERBITAN, PENCATATAN, DAN PERDAGANGAN</text>
+<rect x="648" y="316" width="280" height="128" rx="6" class="box"/>
+<text x="664" y="343" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 7</text>
+<text x="664" y="362" class="ink" font-size="14" font-weight="600" text-anchor="start">Penerbitan</text>
+<text x="664" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">SPE GRK oleh Menteri atas rekomendasi</text>
+<text x="664" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menteri Terkait, atau unit standar</text>
+<text x="664" y="413" class="ink" font-size="12.5" font-weight="400" text-anchor="start">internasional dengan persetujuan</text>
+<text x="664" y="430" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menteri Terkait.</text>
+<rect x="340" y="316" width="280" height="128" rx="6" class="acc"/>
+<text x="356" y="343" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 8</text>
+<text x="356" y="362" class="acct" font-size="14" font-weight="600" text-anchor="start">Dicatat di SRUK</text>
+<text x="356" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Setiap unit dan setiap transaksi</text>
+<text x="356" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tercatat (Pasal 59 dan 65 ayat (7)).</text>
+<rect x="32" y="316" width="280" height="128" rx="6" class="box"/>
+<text x="48" y="343" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 9</text>
+<text x="48" y="362" class="ink" font-size="14" font-weight="600" text-anchor="start">Dijual</text>
+<text x="48" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Melalui Bursa Karbon (IDXCarbon) atau</text>
+<text x="48" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">langsung, kepada Instalasi yang</text>
+<text x="48" y="413" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Diatur, pelaku usaha sukarela, atau</text>
+<text x="48" y="430" class="ink" font-size="12.5" font-weight="400" text-anchor="start">masyarakat (Pasal 66).</text>
+<path d="M648 380.0 L620 380.0" class="lna" marker-end="url(#ha)"/>
+<path d="M340 380.0 L312 380.0" class="lna" marker-end="url(#ha)"/>
+<path d="M172 444 L172 524.0 L200 524.0" class="ln dash" marker-end="url(#h)"/>
+<rect x="200" y="484" width="560" height="80" rx="6" class="plain"/>
+<text x="216" y="515" class="ink" font-size="14" font-weight="600" text-anchor="start">Untuk NDC negara lain atau kewajiban internasional</text>
+<text x="216" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Wajib Otorisasi Menteri dan corresponding adjustment (Pasal 68). Tanpa</text>
+<text x="216" y="549" class="ink" font-size="12.5" font-weight="400" text-anchor="start">keduanya, pengurangan tetap dihitung untuk NDC Indonesia (Pasal 56).</text>
+<text x="32" y="596" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: Perpres 110/2025 Pasal 56, 59, 65, 66, dan 68; POJK 14/2023 jo. POJK 10/2026; BAB 8 bagian 2.3.</text>
+</svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 604" width="960" height="604" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Siapa membayar pemulihan: tiga jalur yang sering tertukar</title>
+<desc id="d">Tiga kolom: dana penjaminan, asuransi lingkungan, dan gugatan ganti rugi, masing-masing dengan siapa yang menyediakan, kapan dana bekerja, dan dasar hukumnya. Panah menunjukkan polis asuransi dapat menjadi bentuk dana penjaminan.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="604" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Siapa membayar pemulihan: tiga jalur yang sering tertukar</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Dana penjaminan disiapkan di muka oleh pemegang Persetujuan Lingkungan. Asuransi membayar menurut polis. Gugatan menagih setelah</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">kerugian terjadi.</text>
+<rect x="32" y="132" width="288" height="380" rx="6" class="acc"/>
+<text x="48" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">DANA PENJAMINAN</text>
+<text x="48" y="174" class="mut" font-size="11" font-weight="400" text-anchor="start">Pasal 55 UU 32/2009 (diubah UU</text>
+<text x="48" y="189" class="mut" font-size="11" font-weight="400" text-anchor="start">6/2023); PP 22/2021 Pasal 471 sampai</text>
+<text x="48" y="204" class="mut" font-size="11" font-weight="400" text-anchor="start">473</text>
+<text x="48" y="227" class="mut" font-size="11" font-weight="400" text-anchor="start">SIAPA</text>
+<text x="48" y="244" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemegang Persetujuan Lingkungan,</text>
+<text x="48" y="261" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sebagai kewajiban.</text>
+<text x="48" y="282" class="mut" font-size="11" font-weight="400" text-anchor="start">KAPAN</text>
+<text x="48" y="299" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Disediakan di muka, sebelum ada</text>
+<text x="48" y="316" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kerusakan.</text>
+<text x="48" y="337" class="mut" font-size="11" font-weight="400" text-anchor="start">DI MANA</text>
+<text x="48" y="354" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Bank pemerintah yang ditunjuk</text>
+<text x="48" y="371" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemerintah Pusat.</text>
+<text x="48" y="392" class="mut" font-size="11" font-weight="400" text-anchor="start">BENTUK</text>
+<text x="48" y="409" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Deposito berjangka, tabungan bersama,</text>
+<text x="48" y="426" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bank garansi, atau polis asuransi.</text>
+<text x="48" y="447" class="mut" font-size="11" font-weight="400" text-anchor="start">DIPAKAI UNTUK</text>
+<text x="48" y="464" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Penanggulangan dan pemulihan;</text>
+<text x="48" y="481" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemerintah Pusat dapat menunjuk pihak</text>
+<text x="48" y="498" class="ink" font-size="12.5" font-weight="400" text-anchor="start">ketiga yang memulihkan.</text>
+<rect x="336" y="132" width="288" height="380" rx="6" class="box"/>
+<text x="352" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">ASURANSI LINGKUNGAN</text>
+<text x="352" y="174" class="mut" font-size="11" font-weight="400" text-anchor="start">Pasal 43 ayat (3) UU 32/2009;</text>
+<text x="352" y="189" class="mut" font-size="11" font-weight="400" text-anchor="start">Penjelasan Pasal 472 PP 22/2021</text>
+<text x="352" y="212" class="mut" font-size="11" font-weight="400" text-anchor="start">SIAPA</text>
+<text x="352" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pelaku usaha dan perusahaan asuransi,</text>
+<text x="352" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berdasarkan polis.</text>
+<text x="352" y="267" class="mut" font-size="11" font-weight="400" text-anchor="start">KAPAN</text>
+<text x="352" y="284" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Membayar setelah peristiwa yang</text>
+<text x="352" y="301" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dijamin polis terjadi.</text>
+<text x="352" y="322" class="mut" font-size="11" font-weight="400" text-anchor="start">KEDUDUKAN</text>
+<text x="352" y="339" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Instrumen ekonomi yang hendak</text>
+<text x="352" y="356" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dikembangkan, bukan kewajiban umum.</text>
+<text x="352" y="377" class="mut" font-size="11" font-weight="400" text-anchor="start">TITIK TEMU</text>
+<text x="352" y="394" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Polis asuransi, termasuk asuransi</text>
+<text x="352" y="411" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengelolaan limbah B3, dapat menjadi</text>
+<text x="352" y="428" class="ink" font-size="12.5" font-weight="400" text-anchor="start">salah satu bentuk dana penjaminan.</text>
+<rect x="640" y="132" width="288" height="380" rx="6" class="plain"/>
+<text x="656" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">GUGATAN GANTI RUGI</text>
+<text x="656" y="174" class="mut" font-size="11" font-weight="400" text-anchor="start">Pasal 87 dan Pasal 88 UU 32/2009; BAB</text>
+<text x="656" y="189" class="mut" font-size="11" font-weight="400" text-anchor="start">7</text>
+<text x="656" y="212" class="mut" font-size="11" font-weight="400" text-anchor="start">SIAPA</text>
+<text x="656" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Korban, pemerintah, atau organisasi</text>
+<text x="656" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lingkungan menggugat pencemar.</text>
+<text x="656" y="267" class="mut" font-size="11" font-weight="400" text-anchor="start">KAPAN</text>
+<text x="656" y="284" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Setelah kerugian terjadi, lewat</text>
+<text x="656" y="301" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengadilan.</text>
+<text x="656" y="322" class="mut" font-size="11" font-weight="400" text-anchor="start">BEBAN</text>
+<text x="656" y="339" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pada pelaku usaha; untuk B3 berlaku</text>
+<text x="656" y="356" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tanggung jawab mutlak.</text>
+<text x="656" y="377" class="mut" font-size="11" font-weight="400" text-anchor="start">CATATAN</text>
+<text x="656" y="394" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dana penjaminan bukan jalan keluar</text>
+<text x="656" y="411" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bagi tergugat untuk menghindari</text>
+<text x="656" y="428" class="ink" font-size="12.5" font-weight="400" text-anchor="start">gugatan.</text>
+<path d="M480 512 L480 536 L176 536 L176 518" class="lna" marker-end="url(#ha)"/>
+<text x="328" y="554" class="acct" font-size="12" font-weight="600" text-anchor="middle">polis asuransi dapat dipakai sebagai bentuk dana penjaminan (Pasal 473 ayat (2) PP 22/2021)</text>
+<text x="32" y="584" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: UU 32/2009 Pasal 43, 55, 87, 88 (sebagaimana diubah UU 6/2023); PP 22/2021 Pasal 471 sampai 473 dan Penjelasan Pasal 472.</text>
+</svg>

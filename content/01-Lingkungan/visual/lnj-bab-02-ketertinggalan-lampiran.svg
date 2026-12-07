@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 688" width="960" height="688" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Ketertinggalan permanen: listing Stockholm dan penerjemahnya di Indonesia</title>
+<desc id="d">Lini masa 2001 sampai 2026. Atas: sepuluh tonggak listing Konvensi Stockholm dari 12 POPs awal sampai COP-12 2025. Bawah: PP 74/2001, UU 19/2009, NIP 2014, NIP 2021, Permenkes 2/2023. Kotak aksen menandai listing COP-10 sampai COP-12 yang belum diterjemahkan.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="688" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Ketertinggalan permanen: listing Stockholm dan penerjemahnya di Indonesia</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Di atas garis, zat yang ditambahkan Konferensi Para Pihak. Di bawah garis, instrumen nasional yang seharusnya menampungnya.</text>
+<line x1="64" y1="352" x2="896" y2="352" class="axis"/>
+<line x1="64.0" y1="348" x2="64.0" y2="356" class="ln"/>
+<text x="64.0" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2001</text>
+<line x1="230.4" y1="348" x2="230.4" y2="356" class="ln"/>
+<text x="230.4" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2006</text>
+<line x1="396.8" y1="348" x2="396.8" y2="356" class="ln"/>
+<text x="396.8" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2011</text>
+<line x1="563.2" y1="348" x2="563.2" y2="356" class="ln"/>
+<text x="563.2" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2016</text>
+<line x1="729.6" y1="348" x2="729.6" y2="356" class="ln"/>
+<text x="729.6" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2021</text>
+<line x1="896.0" y1="348" x2="896.0" y2="356" class="ln"/>
+<text x="896.0" y="372" class="mut" font-size="11" font-weight="400" text-anchor="middle">2026</text>
+<text x="32" y="116" class="acct" font-size="11" font-weight="600" text-anchor="start">KONVENSI STOCKHOLM: DAFTAR YANG BERGERAK</text>
+<text x="32" y="394" class="mut" font-size="11" font-weight="600" text-anchor="start">INDONESIA: INSTRUMEN YANG MENERJEMAHKAN</text>
+<line x1="64.0" y1="152" x2="64.0" y2="346" class="ln dash"/>
+<circle cx="64.0" cy="352" r="4" class="mk"/>
+<text x="68.0" y="134" class="ink" font-size="12" font-weight="600" text-anchor="start">12 POPs awal</text>
+<line x1="330.24" y1="236" x2="330.24" y2="346" class="ln dash"/>
+<circle cx="330.24" cy="352" r="4" class="mk"/>
+<text x="334.24" y="218" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-4</text>
+<text x="334.24" y="233" class="mut" font-size="11" font-weight="400" text-anchor="start">9 zat, termasuk PFOS</text>
+<line x1="396.8" y1="278" x2="396.8" y2="346" class="ln dash"/>
+<circle cx="396.8" cy="352" r="4" class="mk"/>
+<text x="400.8" y="260" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-5</text>
+<text x="400.8" y="275" class="mut" font-size="11" font-weight="400" text-anchor="start">endosulfan</text>
+<line x1="463.36" y1="152" x2="463.36" y2="346" class="ln dash"/>
+<circle cx="463.36" cy="352" r="4" class="mk"/>
+<text x="467.36" y="134" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-6</text>
+<text x="467.36" y="149" class="mut" font-size="11" font-weight="400" text-anchor="start">HBCDD</text>
+<line x1="529.9200000000001" y1="236" x2="529.9200000000001" y2="346" class="ln dash"/>
+<circle cx="529.9200000000001" cy="352" r="4" class="mk"/>
+<text x="533.9200000000001" y="218" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-7</text>
+<text x="533.9200000000001" y="233" class="mut" font-size="11" font-weight="400" text-anchor="start">PCP, PCN, HCBD</text>
+<line x1="596.48" y1="278" x2="596.48" y2="346" class="ln dash"/>
+<circle cx="596.48" cy="352" r="4" class="mk"/>
+<text x="600.48" y="260" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-8</text>
+<text x="600.48" y="275" class="mut" font-size="11" font-weight="400" text-anchor="start">decaBDE, SCCP</text>
+<line x1="663.04" y1="194" x2="663.04" y2="346" class="ln dash"/>
+<circle cx="663.04" cy="352" r="4" class="mk"/>
+<text x="667.04" y="176" class="ink" font-size="12" font-weight="600" text-anchor="start">COP-9</text>
+<text x="667.04" y="191" class="mut" font-size="11" font-weight="400" text-anchor="start">dikofol, PFOA</text>
+<line x1="762.88" y1="320" x2="762.88" y2="346" class="lna"/>
+<circle cx="762.88" cy="352" r="4" class="mka"/>
+<text x="758.88" y="302" class="acct" font-size="12" font-weight="600" text-anchor="end">COP-10</text>
+<text x="758.88" y="317" class="mut" font-size="11" font-weight="400" text-anchor="end">PFHxS</text>
+<line x1="796.16" y1="236" x2="796.16" y2="346" class="lna"/>
+<circle cx="796.16" cy="352" r="4" class="mka"/>
+<text x="792.16" y="218" class="acct" font-size="12" font-weight="600" text-anchor="end">COP-11</text>
+<text x="792.16" y="233" class="mut" font-size="11" font-weight="400" text-anchor="end">metoksiklor, DP, UV-328</text>
+<line x1="862.72" y1="152" x2="862.72" y2="346" class="lna"/>
+<circle cx="862.72" cy="352" r="4" class="mka"/>
+<text x="858.72" y="134" class="acct" font-size="12" font-weight="600" text-anchor="end">COP-12</text>
+<text x="858.72" y="149" class="mut" font-size="11" font-weight="400" text-anchor="end">klorpirifos, MCCP, LC-PFCA</text>
+<line x1="64.0" y1="380" x2="64.0" y2="408" class="ln"/>
+<rect x="60.0" y="348" width="8" height="8" class="mk" transform="rotate(45 64.0 352)"/>
+<text x="68.0" y="422" class="ink" font-size="12" font-weight="600" text-anchor="start">PP 74/2001</text>
+<text x="68.0" y="437" class="mut" font-size="11" font-weight="400" text-anchor="start">Pengelolaan B3</text>
+<line x1="330.24" y1="380" x2="330.24" y2="456" class="ln"/>
+<rect x="326.24" y="348" width="8" height="8" class="mk" transform="rotate(45 330.24 352)"/>
+<text x="334.24" y="470" class="ink" font-size="12" font-weight="600" text-anchor="start">UU 19/2009</text>
+<text x="334.24" y="485" class="mut" font-size="11" font-weight="400" text-anchor="start">pengesahan; ratifikasi 28 Sep 2009</text>
+<line x1="496.64" y1="380" x2="496.64" y2="408" class="ln"/>
+<rect x="492.64" y="348" width="8" height="8" class="mk" transform="rotate(45 496.64 352)"/>
+<text x="500.64" y="422" class="ink" font-size="12" font-weight="600" text-anchor="start">NIP 2014</text>
+<line x1="729.6" y1="380" x2="729.6" y2="456" class="ln"/>
+<rect x="725.6" y="348" width="8" height="8" class="mk" transform="rotate(45 729.6 352)"/>
+<text x="725.6" y="470" class="ink" font-size="12" font-weight="600" text-anchor="end">NIP 2021</text>
+<text x="725.6" y="485" class="mut" font-size="11" font-weight="400" text-anchor="end">menampung sampai COP-9</text>
+<line x1="796.16" y1="380" x2="796.16" y2="504" class="ln"/>
+<rect x="792.16" y="348" width="8" height="8" class="mk" transform="rotate(45 796.16 352)"/>
+<text x="792.16" y="518" class="ink" font-size="12" font-weight="600" text-anchor="end">Permenkes 2/2023</text>
+<text x="792.16" y="533" class="mut" font-size="11" font-weight="400" text-anchor="end">parameter organik mirip daftar 2001</text>
+<rect x="704" y="568" width="224" height="68" rx="6" class="acc"/>
+<text x="816.0" y="590" class="acct" font-size="12" font-weight="600" text-anchor="middle">Belum diterjemahkan:</text>
+<text x="816.0" y="607" class="ink" font-size="11.5" font-weight="400" text-anchor="middle">PFHxS, listing 2023,</text>
+<text x="816.0" y="622" class="ink" font-size="11.5" font-weight="400" text-anchor="middle">LC-PFCA (mengikat Des 2026)</text>
+<text x="64" y="590" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Lampiran berubah setiap dua tahun tanpa ratifikasi baru (opt-out satu tahun).</text>
+<text x="64" y="608" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Daftar nasional hanya berubah bila peraturannya diubah, dan tidak ada pemicu</text>
+<text x="64" y="624" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hukum yang memaksa perubahan itu. Jaraknya tidak menutup, ia bertambah.</text>
+<text x="32" y="668" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: Sekretariat Stockholm (All POPs; keputusan SC-4 sampai SC-12); UN Treaty Collection XXVII-15; NIP Indonesia 2021; Permenkes 2/2023; BAB 2 Lanjutan bagian 2.</text>
+</svg>

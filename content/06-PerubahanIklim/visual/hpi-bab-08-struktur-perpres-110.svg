@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 564" width="960" height="564" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Peta Perpres 110/2025</title>
+<desc id="d">Sembilan kotak untuk BAB I sampai BAB IX Perpres 110/2025. Kotak berwarna menandai Alokasi Karbon di BAB II, instrumen NEK dengan pemicu pajak karbon dan Otorisasi di BAB III, pemisahan SRN PPI dan SRUK di BAB IV, serta pencabutan Perpres 98/2021 di BAB IX.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="564" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Peta Perpres 110/2025</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Sembilan bab dalam satu siklus: tetapkan anggaran karbon, turunkan menjadi NDC dan batas, capai dengan instrumen NEK, lalu catat dan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">pantau hasilnya.</text>
+<rect x="32" y="120" width="288" height="132" rx="6" class="box"/>
+<text x="48" y="147" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB I</text>
+<text x="48" y="166" class="ink" font-size="14" font-weight="600" text-anchor="start">Ketentuan Umum</text>
+<text x="48" y="183" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Definisi (Pasal 1) dan tujuh ruang</text>
+<text x="48" y="200" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lingkup (Pasal 2 ayat (2)).</text>
+<rect x="336" y="120" width="288" height="132" rx="6" class="acc"/>
+<text x="352" y="147" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB II</text>
+<text x="352" y="166" class="acct" font-size="14" font-weight="600" text-anchor="start">NDC, dibuka dengan Alokasi</text>
+<text x="352" y="185" class="acct" font-size="14" font-weight="600" text-anchor="start">Karbon</text>
+<text x="352" y="202" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Alokasi Karbon (Pasal 3-6) menjadi</text>
+<text x="352" y="219" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dasar NDC dan batas emisi; sektor NDC</text>
+<text x="352" y="236" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(Pasal 9).</text>
+<rect x="640" y="120" width="288" height="132" rx="6" class="acc"/>
+<text x="656" y="147" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB III</text>
+<text x="656" y="166" class="acct" font-size="14" font-weight="600" text-anchor="start">Penyelenggaraan Instrumen NEK</text>
+<text x="656" y="183" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Empat instrumen (Pasal 55 ayat (2));</text>
+<text x="656" y="200" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pajak karbon bila melampaui batas</text>
+<text x="656" y="217" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(Pasal 63 ayat (3)); Otorisasi dan</text>
+<text x="656" y="234" class="ink" font-size="12.5" font-weight="400" text-anchor="start">corresponding adjustment (Pasal 68).</text>
+<rect x="32" y="266" width="288" height="96" rx="6" class="acc"/>
+<text x="48" y="293" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB IV</text>
+<text x="48" y="312" class="acct" font-size="14" font-weight="600" text-anchor="start">Kerangka Transparansi</text>
+<text x="48" y="329" class="ink" font-size="12.5" font-weight="400" text-anchor="start">MRV; SRN PPI untuk capaian NDC dipisah</text>
+<text x="48" y="346" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dari SRUK untuk Unit Karbon; SPE GRK.</text>
+<rect x="336" y="266" width="288" height="96" rx="6" class="box"/>
+<text x="352" y="293" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB V</text>
+<text x="352" y="312" class="ink" font-size="14" font-weight="600" text-anchor="start">Pemantauan dan Evaluasi</text>
+<text x="352" y="329" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemantauan capaian pengendalian emisi.</text>
+<rect x="640" y="266" width="288" height="96" rx="6" class="box"/>
+<text x="656" y="293" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB VI</text>
+<text x="656" y="312" class="ink" font-size="14" font-weight="600" text-anchor="start">Pembinaan dan Pendanaan</text>
+<text x="656" y="329" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 95.</text>
+<rect x="32" y="376" width="288" height="112" rx="6" class="box"/>
+<text x="48" y="403" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB VII</text>
+<text x="48" y="422" class="ink" font-size="14" font-weight="600" text-anchor="start">Komite Pengarah</text>
+<text x="48" y="439" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 96: diketuai Menko Pangan;</text>
+<text x="48" y="456" class="ink" font-size="12.5" font-weight="400" text-anchor="start">melapor kepada Presiden paling sedikit</text>
+<text x="48" y="473" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sekali setahun.</text>
+<rect x="336" y="376" width="288" height="112" rx="6" class="box"/>
+<text x="352" y="403" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB VIII</text>
+<text x="352" y="422" class="ink" font-size="14" font-weight="600" text-anchor="start">Ketentuan Peralihan</text>
+<text x="352" y="439" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 97-99: masa penyesuaian satu</text>
+<text x="352" y="456" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tahun.</text>
+<rect x="640" y="376" width="288" height="112" rx="6" class="acc"/>
+<text x="656" y="403" class="mut" font-size="11" font-weight="600" text-anchor="start">BAB IX</text>
+<text x="656" y="422" class="acct" font-size="14" font-weight="600" text-anchor="start">Ketentuan Penutup</text>
+<text x="656" y="439" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 100: aturan pelaksana lama tetap</text>
+<text x="656" y="456" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berlaku; Pasal 101: Perpres 98/2021</text>
+<text x="656" y="473" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dicabut; berlaku 10 Oktober 2025.</text>
+<rect x="32" y="505" width="20" height="14" rx="3" class="acc"/>
+<text x="60" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Baru atau berubah dibanding Perpres 98/2021</text>
+<rect x="372" y="505" width="20" height="14" rx="3" class="box"/>
+<text x="400" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Dipertahankan atau bersifat teknis</text>
+<text x="32" y="544" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: Perpres 110/2025 (LN 2025 No. 172), peraturan.go.id; BAB 8 bagian 2.</text>
+</svg>

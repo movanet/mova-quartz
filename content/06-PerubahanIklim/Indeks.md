@@ -186,7 +186,7 @@ Indeks ini menyusun topik-topik utama secara alfabetis dengan referensi ke bab y
 
 **Navigasi:**
 - ← [[Glosarium|Glosarium]]
-- → [[Lampiran-04-Kunci-Jawaban|Lampiran 4: Kunci Jawaban]]
+- → Lampiran 4: Kunci Jawaban
 - ↑ [[Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---

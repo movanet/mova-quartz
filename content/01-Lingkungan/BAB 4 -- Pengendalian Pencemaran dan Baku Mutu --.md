@@ -180,6 +180,14 @@ Penegakan hukum atas pelanggaran baku mutu dibahas pada [[01-Lingkungan/BAB 8 --
 
 Karena unsur kelima bersifat mutlak, zat yang tidak memiliki baku mutu praktis lolos dari definisi pencemaran. Contohnya PFAS (*per- and polyfluoroalkyl substances*), kelompok senyawa sintetis yang sangat sulit terurai. [Permenkes 2/2023](https://peraturan.go.id/id/permenkes-no-2-tahun-2023), yang memuat baku mutu air minum yang berlaku, tidak mencantumkan satu pun parameter PFAS, dan PP 22/2021 juga tidak menetapkan baku mutunya. Akibatnya, sekalipun PFAS terdeteksi dalam air, pembuktian unsur "melampaui baku mutu" tidak dapat dilakukan. Persoalan ini dibahas lebih jauh pada [[01-Lingkungan/Lanjutan/BAB 2 -- Hukum Bahan Kimia dan Zat Beracun --|jalur Lanjutan, BAB 2: Hukum Bahan Kimia dan Zat Beracun]].
 
+> [!example] Dari ruang kelas: Mikroplastik dari mesin cuci
+> Pertanyaan yang muncul di kelas berawal dari rencana usaha binatu dengan puluhan cabang. Selain soal izin, yang dibahas adalah apa yang keluar dari mesin cucinya. Air bilasan membawa deterjen dan serat kain. Saringan pada mesin hanya menahan serat yang besar; serat sintetis yang halus, yaitu mikroplastik, lolos ke selokan lalu ke sungai. Instalasi pengolah yang mampu menahannya mahal, sehingga usaha kecil jarang memasangnya, dan pengawasan jarang sampai ke usaha sekecil itu.
+>
+> Dari sudut bab ini, persoalannya lebih mendasar. Baku mutu air dalam PP 22/2021 dan baku mutu air limbah domestik tidak menetapkan angka ambang untuk mikroplastik. Seperti PFAS, mikroplastik yang terukur di sungai tidak dapat dinyatakan "melampaui baku mutu". Usaha binatu tetap wajib memenuhi baku mutu untuk parameter yang sudah diatur, tetapi kepatuhan pada parameter itu tidak berkata apa pun tentang serat plastik yang ikut terbuang.
+
+> [!example] Dari ruang kelas: Zat yang tidak ada dalam daftar
+> Di kelas diputar kisah pengacara Robert Bilott yang menggugat DuPont atas pencemaran PFOA, salah satu senyawa PFAS, di sekitar pabriknya di West Virginia; kisah ini juga difilmkan sebagai *Dark Waters* (2019). Pelajaran yang ditekankan di kelas sederhana tetapi tajam: pemantauan hanya menemukan apa yang dicari. Izin pembuangan dan laporan pemantauan memuat daftar parameter, dan zat yang tidak tercantum dalam daftar itu tidak pernah diukur, sehingga tidak pernah tercatat melanggar. Hukum Indonesia bekerja dengan logika yang sama: kewajiban pemantauan dalam persetujuan teknis dan laporan berkala mengikuti parameter yang ditetapkan. Ketika Saudara membaca laporan pemantauan yang "selalu memenuhi baku mutu", tanyakan juga parameter apa saja yang tidak diukur.
+
 ### 3. Baku Mutu Air
 
 #### 3.1 Kelas air
@@ -230,10 +238,33 @@ Versi lama bab ini memberi label "tercemar berat" pada Titik 3. Label itu perlu 
 
 Baku mutu air limbah ditetapkan Menteri berdasarkan ketersediaan teknologi pengolahan dan pertimbangan ekonomi (Pasal 131 PP 22/2021). Dua peraturan menteri yang paling sering dirujuk adalah:
 
-- [Permen LH 5/2014 tentang Baku Mutu Air Limbah](https://peraturan.go.id/id/permenlh-no-5-tahun-2014), berstatus berlaku per September 2026 dan telah diubah, antara lain dengan Permen LHK P.21/MENLHK/SETJEN/KUM.1/7/2018. Empat puluh delapan lampirannya menetapkan baku mutu per jenis industri, misalnya Lampiran III untuk industri minyak sawit (BOD 100 mg/L, COD 350 mg/L), Lampiran XXXV untuk industri pulp dan kertas, dan Lampiran XLII untuk industri tekstil (BOD 60 mg/L dalam rumusan 2014; karena Permen ini telah diubah, periksa versi lampiran yang berlaku). Lampiran XLVII berisi baku mutu bagi usaha yang belum memiliki baku mutu spesifik.
+- [Permen LH 5/2014 tentang Baku Mutu Air Limbah](https://peraturan.go.id/id/permenlh-no-5-tahun-2014), yang telah diubah beberapa kali, antara lain dengan Permen LHK P.21/MENLHK/SETJEN/KUM.1/7/2018. Empat puluh delapan lampirannya menetapkan baku mutu per jenis industri, misalnya Lampiran III untuk industri minyak sawit (BOD 100 mg/L, COD 350 mg/L), Lampiran XXXV untuk industri pulp dan kertas, dan Lampiran XLVII bagi usaha yang belum memiliki baku mutu spesifik. Lampirannya kini dicabut satu per satu dan diganti peraturan sektoral. Lampiran XLII untuk industri tekstil, misalnya, telah dicabut oleh Pasal 5 [Permen LH/BPLH 12/2025 tentang Baku Mutu Air Limbah bagi Usaha dan/atau Kegiatan Industri Tekstil](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025), dan industri pakan ternak serta pakan akuakultur kini diatur [Permen LH/BPLH 2/2026](https://peraturan.go.id/id/permenklhbph-no-2-tahun-2026). Angka BOD 60 mg/L untuk tekstil yang beredar dalam pustaka lama berasal dari lampiran yang sudah dicabut.
 - Permen LHK P.68/MENLHK/SETJEN/KUM.1/8/2016 tentang Baku Mutu Air Limbah Domestik, dengan kadar maksimum BOD 30 mg/L, COD 100 mg/L, TSS 30 mg/L, minyak dan lemak 5 mg/L, amoniak 10 mg/L, total koliform 3.000 per 100 mL, dan pH 6-9.
 
 Bandingkan angka-angka itu dengan baku mutu air Kelas 2 (BOD 3 mg/L). Air limbah boleh jauh lebih "kotor" daripada air sungai, karena ia akan diencerkan oleh badan air penerimanya. Karena itulah jumlah sumber dan debit sungai, yakni daya tampung, menentukan apakah baku mutu air limbah yang dipenuhi setiap pabrik akan tetap menjaga sungai di bawah baku mutu airnya.
+
+#### 3.5 Membaca hasil uji laboratorium
+
+Hampir setiap perkara pencemaran bermuara pada selembar hasil uji laboratorium. Angka di dalamnya baru bermakna hukum setelah dibandingkan dengan baku mutu yang tepat, dan di situlah kesalahan paling sering terjadi. Sebelum menulis "melampaui baku mutu sekian kali lipat", jawab lima pertanyaan berikut.
+
+1. **Matriksnya apa?** Air sungai, air limbah, air laut, sedimen, atau jaringan biota? Penjelasan Pasal 223 huruf b PP 22/2021 menyebut bahwa baku mutu air laut mencakup air, sedimen, dan biota laut. Masing-masing matriks diukur dan dinilai dengan caranya sendiri; kadar logam dalam lumpur tidak dapat dibandingkan dengan baku mutu untuk kolom air.
+2. **Satuannya apa?** Air dan air limbah lazim dinyatakan dalam mg/L, sedimen dalam mg/kg, udara dalam μg/m³. Hasil dan baku mutu harus memakai satuan yang sama. Selisih satuan bukan perkara teknis kecil; mg dan μg berbeda seribu kali.
+3. **Baku mutu mana yang berlaku di titik itu?** Untuk badan air: kelas air segmen itu (bagian 3.1). Untuk air laut: peruntukannya (bagian 5.1). Untuk air limbah: baku mutu jenis usahanya, atau baku mutu yang lebih ketat dalam persetujuan teknisnya (bagian 8.1).
+4. **Batasnya maksimum atau minimum?** BOD, COD, dan TSS dibatasi kadar maksimumnya. DO dibatasi kadar minimumnya. Untuk DO, hasil yang lebih kecil daripada angka baku mutu berarti air kekurangan oksigen.
+5. **Baru hitung kelipatannya.** Untuk batas maksimum, kelipatan pelampauan adalah hasil uji dibagi baku mutu. Angka di bawah 1 berarti memenuhi.
+
+Lalu periksa siapa yang mengukur dan bagaimana. PP 22/2021 mensyaratkan laboratorium yang teregistrasi atau terakreditasi untuk berbagai kegiatan pemantauan, misalnya Pasal 203 ayat (3) untuk pemantauan emisi secara manual. Catat pula titik pengambilan sampel, waktu, dan metodenya. Hasil uji tanpa keterangan titik dan waktu sulit dipakai sebagai bukti.
+
+![Lima pertanyaan sebelum membaca hasil uji, dengan contoh hitungan kelipatan pelampauan](bab-04-membaca-hasil-uji.svg)
+
+*Gambar 4.2 — Membaca hasil uji laboratorium: lima pertanyaan, lalu contoh hitungan dengan nilai hipotetis.*
+
+Contoh pada Gambar 4.2 memakai nilai hipotetis. Keluaran instalasi pengolah air limbah sebuah dapur mengandung BOD 96 mg/L dan COD 240 mg/L. Baku mutu air limbah domestik adalah BOD 30 mg/L dan COD 100 mg/L, sehingga BOD melampaui baku mutu 3,2 kali (96 ÷ 30) dan COD 2,4 kali (240 ÷ 100). TSS 24 mg/L memenuhi batas 30 mg/L, dan pH 6,8 berada dalam rentang 6 sampai 9. Untuk satu parameter yang terlampaui saja, air limbah itu sudah tidak memenuhi baku mutu. Di hilir titik buang, DO terukur 2,0 mg/L di segmen Kelas 2 yang batas minimumnya 4 mg/L. Menulis "DO 0,5 kali baku mutu" keliru, karena kesannya justru memenuhi; yang benar adalah DO berada di bawah batas minimum.
+
+> [!example] Dari ruang kelas: Biodigester kambing dan titik penaatan
+> Contoh yang dipakai di kelas berasal dari matriks dokumen lingkungan sebuah peternakan kambing. Kotoran dan urin lima puluh ekor kambing menghasilkan limbah padat, limbah cair, dan bau. Pengelolaannya memakai saluran permanen dan biodigester yang memisahkan fase padat dan cair; padatannya dapat menjadi pupuk, dan cairannya baru dibuang ke kali setelah memenuhi baku mutu. Kotoran yang dibuang langsung ke kali hampir pasti membawa bakteri *E. coli*.
+>
+> Bagian yang penting bagi bab ini adalah pemantauannya. Dosen menggambar biodigester, pipa keluaran, dan badan air, lalu menaruh **titik penaatan** tidak jauh di hilir keluaran. Sampel diambil di titik itu, dibawa ke laboratorium, dan dibandingkan dengan baku mutu untuk parameter seperti BOD, COD, dan DO. Dokumen yang baik memuat peta titik pantau, daftar parameter, dan frekuensinya. Tanpa ketiganya, hasil uji yang kelak dipakai dalam sengketa tidak dapat ditautkan ke sumbernya.
 
 ### 4. Baku Mutu Udara
 
@@ -365,6 +396,26 @@ Versi lama bab ini menyatakan bahwa **gubernur wajib** menetapkan baku mutu air 
 
 Sebelum PP 22/2021, sejumlah provinsi menetapkan baku mutu air limbah daerah melalui peraturan gubernur; DKI Jakarta, misalnya, memiliki peraturan gubernur tentang baku mutu air limbah bagi kegiatan dan/atau usaha. Peraturan daerah semacam itu kini harus dibaca bersama PP 22/2021 dan peraturan menteri pelaksananya. [[01-Lingkungan/Monograf/Bab V -- Kasus 1, Pencemaran Air Sungai|Monograf Kasus 1]] menyajikan simulasi bagaimana sebuah provinsi dapat memperketat baku mutu air limbah industri tekstil di daerah aliran sungai yang daya tampungnya terlampaui.
 
+### 9. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Setiap pabrik sudah memenuhi baku mutu air limbah, mengapa sungainya tetap tercemar?
+> Karena baku mutu air limbah mengukur setiap sumber sendiri-sendiri, sedangkan sungai menerima semuanya sekaligus. Sepuluh pabrik yang masing-masing membuang BOD 30 mg/L dapat memenuhi baku mutu air limbahnya, tetapi bila debit sungai kecil, gabungan bebannya tetap melampaui daya tampung, dan sungai melampaui baku mutu kelasnya. Belum lagi sumber yang tidak terpantau: permukiman tanpa pengolahan, peternakan, dan usaha kecil. Karena itulah PP 22/2021 menyediakan alokasi beban pencemar air dan pengetatan melalui persetujuan teknis (bagian 8.1). Pertanyaannya bukan hanya "apakah setiap pabrik taat", tetapi juga "berapa beban yang masih dapat diterima sungai ini".
+
+> [!question]- Pertanyaan dari kelas: Apakah usaha kecil seperti binatu atau dapur juga terikat baku mutu air limbah?
+> Ya. Pasal 20 ayat (3) UU 32/2009 hanya membolehkan pembuangan limbah ke media lingkungan bila memenuhi baku mutu dan mendapat persetujuan pemerintah, tanpa membedakan besar kecilnya usaha. Ukuran usaha menentukan jenis dokumen lingkungannya (dibahas di BAB 5), bukan apakah baku mutu berlaku. Yang sering berbeda adalah pengawasannya: usaha kecil jarang diperiksa, sehingga ketaatannya bergantung pada kesadaran pemiliknya atau pada aduan warga.
+
+> [!question]- Pertanyaan dari kelas: Hasil uji laboratorium dari warga atau organisasi lingkungan, apakah dapat dipakai?
+> Dapat, sebagai alat bukti, tetapi bobotnya bergantung pada cara memperolehnya. Hakim dan pihak lawan akan menanyakan laboratorium mana yang menguji, apakah laboratorium itu terakreditasi atau teregistrasi, bagaimana sampel diambil dan disimpan, di titik mana, dan pada waktu apa. Hasil uji yang kuat biasanya dikuatkan oleh sumber lain, misalnya hasil pengawasan dinas lingkungan hidup atau sanksi administratif yang pernah dijatuhkan, seperti dalam perkara Sungai Gupit di BAB 12.
+
+### 10. Perkembangan Terkini (per Desember 2026)
+
+- **Perencanaan mutu udara.** [Permen LH/BPLH 5/2026 tentang Perencanaan Perlindungan dan Pengelolaan Mutu Udara](https://peraturan.go.id/id/permenklhbph-no-5-tahun-2026) diundangkan pada 4 Juni 2026 dan mencabut Permen LH 12/2010 ([JDIH BPK](https://peraturan.bpk.go.id/Details/351289/permen-lhbplh-no-5-tahun-2026)). Peraturan ini mengatur perencanaan, bukan angka baku mutu; angka PM2,5 tetap berada di Lampiran VII PP 22/2021. Itulah sebabnya kritik dalam studi kasus di bawah tetap relevan.
+- **Putusan udara Jakarta belum dilaksanakan penuh.** Menurut [siaran pers Greenpeace Indonesia pada Hari Udara Bersih, 7 September 2026](https://www.greenpeace.org/indonesia/siaran-pers/67777/hari-udara-bersih-2026-menang-di-pengadilan-kapan-warga-menang-di-udara/), yang merupakan pernyataan pihak penggugat, perintah dalam putusan kasasi 2560 K/Pdt/2023 belum dijalankan sepenuhnya. Bagi bab ini, ini pengingat bahwa perintah mengetatkan baku mutu tidak berjalan dengan sendirinya.
+- **Baku mutu air limbah sektoral diperbarui.** [Permen LH/BPLH 12/2025](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025) menetapkan baku mutu air limbah industri tekstil dan mencabut Lampiran XLII Permen LH 5/2014; [Permen LH/BPLH 2/2026](https://peraturan.go.id/id/permenklhbph-no-2-tahun-2026) mengatur industri pakan ternak dan pakan akuakultur. Selalu periksa apakah lampiran Permen LH 5/2014 yang Saudara kutip masih berlaku.
+- **Laboratorium lingkungan hidup.** [Permen LH/BPLH 4/2026](https://peraturan.go.id/id/permenklhbph-no-4-tahun-2026) mengatur laboratorium lingkungan hidup, termasuk sistem informasi yang mencatat apakah status laboratorium masih berlaku, kedaluwarsa, dibekukan, atau dicabut. Bagi pembaca hasil uji (bagian 3.5), status laboratorium kini dapat diperiksa sebelum hasilnya dipakai.
+- **Pengawasan dan sanksi administratif.** [Permen LH/BPLH 6/2026](https://peraturan.go.id/id/permenklhbph-no-6-tahun-2026), ditetapkan 25 Mei 2026, mengatur ulang pengawasan dan sanksi administratif dan mencabut Permen LHK 14/2024. Daftar periksanya memuat pertanyaan seperti apakah usaha memenuhi baku mutu air limbah dan apakah ia mengencerkan air limbah untuk mengejar batas kadar. Sanksi administratif inilah syarat yang lazim mendahului pidana Pasal 100 UU 32/2009.
+- **KUHP dan KUHAP baru berlaku.** Sejak 2 Januari 2026 [UU 1/2023 tentang KUHP](https://peraturan.go.id/id/uu-no-1-tahun-2023) dan [UU 20/2025 tentang KUHAP](https://peraturan.go.id/id/uu-no-20-tahun-2025) berlaku, dan UU 8/1981 dicabut ([Kementerian Sekretariat Negara](https://www.setneg.go.id/baca/index/kuhp_dan_kuhap_baru_resmi_berlaku_penegakan_hukum_di_indonesia_masuki_era_baru)). Pasal 98 sampai 100 UU 32/2009 tetap menjadi rumusan pidananya, tetapi menurut Pasal 187 KUHP baru, ketentuan umum Buku Kesatu KUHP juga berlaku bagi tindak pidana di luar KUHP kecuali undang-undang menentukan lain.
+
 ---
 
 ## C. PENUTUP
@@ -377,6 +428,8 @@ Pasal 20 UU PPLH mengenal tujuh jenis baku mutu yang terbagi menjadi baku mutu l
 
 PP 22/2021 menetapkan baku mutu air nasional (empat kelas, Lampiran VI), udara ambien (Lampiran VII), dan air laut (tiga peruntukan, Lampiran VIII). Baku mutu air limbah ditetapkan Menteri, antara lain dalam Permen LH 5/2014 dan Permen LHK P.68/2016. Pencemaran adalah indikator terlampauinya daya tampung. Ketika daya tampung terlampaui, pengetatan dilakukan melalui baku mutu air per segmen, alokasi beban pencemar, dan persetujuan teknis.
 
+Hasil uji laboratorium dibaca dengan lima pertanyaan: matriks, satuan, baku mutu yang tepat, arah batas, dan baru kemudian kelipatan pelampauan. Zat yang tidak memiliki baku mutu, seperti PFAS dan mikroplastik, tidak tercatat sebagai pencemaran, dan zat yang tidak dicantumkan dalam daftar pemantauan tidak pernah diukur.
+
 ### 2. Latihan / Soal Diskusi
 
 1. Mengapa unsur "melampaui baku mutu" menjadi syarat mutlak pencemaran dalam hukum positif Indonesia? Apa kelebihan dan kelemahan pilihan ini?
@@ -385,6 +438,8 @@ PP 22/2021 menetapkan baku mutu air nasional (empat kelas, Lampiran VI), udara a
 4. Sebuah pabrik membuang air limbah dengan BOD 80 mg/L dan debit 250 m³/hari. Hitung beban BOD-nya per hari. Jika baku mutu air limbah yang berlaku 60 mg/L, pasal pidana mana yang relevan, dan syarat apa yang harus dipenuhi sebelum pidana dapat dikenakan?
 5. Uji peristiwa berikut dengan lima unsur pencemaran: (a) abu erupsi gunung menutupi sungai; (b) air pendingin pembangkit listrik menaikkan suhu sungai melampaui baku mutu; (c) PFAS terdeteksi dalam air sumur warga di dekat bandara.
 6. Mengapa pelanggaran baku mutu air limbah oleh satu pabrik tidak selalu berarti sungai tercemar, dan sebaliknya?
+7. Sebuah laporan menyebut "kadar nikel 3,4 mg di lokasi X, ribuan kali batas aman bagi biota laut", tanpa menyebut matriks sampel. Susun lima pertanyaan yang harus dijawab sebelum Saudara mengutip angka itu, dan jelaskan mengapa Penjelasan Pasal 223 huruf b PP 22/2021 relevan.
+8. Hasil uji air limbah sebuah rumah makan: BOD 75 mg/L, COD 90 mg/L, TSS 45 mg/L, pH 5,5. Dengan baku mutu air limbah domestik, tentukan parameter mana yang melampaui baku mutu dan berapa kali lipat. Parameter mana yang tidak dapat dinyatakan sebagai kelipatan, dan mengapa?
 
 ### 3. Studi Kasus: Gugatan Warga Negara atas Udara Jakarta
 
@@ -407,10 +462,16 @@ Menurut [analisis Green Network Asia](https://greennetwork.id/opini/apakah-atura
 - [Undang-Undang Nomor 6 Tahun 2023 tentang Penetapan Perppu Nomor 2 Tahun 2022 tentang Cipta Kerja menjadi Undang-Undang](https://peraturan.go.id/id/uu-no-6-tahun-2023), Pasal 22.
 - [Peraturan Pemerintah Nomor 22 Tahun 2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/pp-no-22-tahun-2021): 534 pasal dalam 13 bab, dengan lampiran baku mutu air (VI), udara ambien (VII), dan air laut (VIII).
 - [Peraturan Pemerintah Nomor 82 Tahun 2001 tentang Pengelolaan Kualitas Air dan Pengendalian Pencemaran Air](https://peraturan.go.id/id/pp-no-82-tahun-2001) (dicabut).
-- [Peraturan Menteri Lingkungan Hidup Nomor 5 Tahun 2014 tentang Baku Mutu Air Limbah](https://peraturan.go.id/id/permenlh-no-5-tahun-2014).
+- [Peraturan Menteri Lingkungan Hidup Nomor 5 Tahun 2014 tentang Baku Mutu Air Limbah](https://peraturan.go.id/id/permenlh-no-5-tahun-2014), sebagaimana telah diubah; Lampiran XLII dicabut oleh Permen LH/BPLH 12/2025.
+- [Peraturan Menteri Lingkungan Hidup/Kepala BPLH Nomor 12 Tahun 2025 tentang Baku Mutu Air Limbah bagi Usaha dan/atau Kegiatan Industri Tekstil](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025).
+- [Peraturan Menteri Lingkungan Hidup/Kepala BPLH Nomor 2 Tahun 2026 tentang Baku Mutu Air Limbah dan Standar Teknologi Pengolahan Air Limbah bagi Usaha dan/atau Kegiatan Pakan Ternak dan Pakan Akuakultur](https://peraturan.go.id/id/permenklhbph-no-2-tahun-2026).
+- [Peraturan Menteri Lingkungan Hidup/Kepala BPLH Nomor 4 Tahun 2026 tentang Laboratorium Lingkungan Hidup](https://peraturan.go.id/id/permenklhbph-no-4-tahun-2026).
+- [Peraturan Menteri Lingkungan Hidup/Kepala BPLH Nomor 6 Tahun 2026 tentang Pengawasan dan Sanksi Administratif Bidang Lingkungan Hidup](https://peraturan.go.id/id/permenklhbph-no-6-tahun-2026).
 - Peraturan Menteri LHK Nomor P.68/MENLHK/SETJEN/KUM.1/8/2016 tentang Baku Mutu Air Limbah Domestik.
 - [Peraturan Menteri Kesehatan Nomor 2 Tahun 2023 tentang Peraturan Pelaksanaan PP 66/2014 tentang Kesehatan Lingkungan](https://peraturan.go.id/id/permenkes-no-2-tahun-2023).
-- Peraturan Menteri Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup Nomor 5 Tahun 2026 tentang Perencanaan Perlindungan dan Pengelolaan Mutu Udara.
+- [Peraturan Menteri Lingkungan Hidup/Kepala BPLH Nomor 5 Tahun 2026 tentang Perencanaan Perlindungan dan Pengelolaan Mutu Udara](https://peraturan.go.id/id/permenklhbph-no-5-tahun-2026).
+- [Undang-Undang Nomor 1 Tahun 2023 tentang Kitab Undang-Undang Hukum Pidana](https://peraturan.go.id/id/uu-no-1-tahun-2023), Pasal 187.
+- [Undang-Undang Nomor 20 Tahun 2025 tentang Kitab Undang-Undang Hukum Acara Pidana](https://peraturan.go.id/id/uu-no-20-tahun-2025).
 - Putusan Pengadilan Negeri Jakarta Pusat Nomor 374/Pdt.G/LH/2019/PN.Jkt.Pst.
 
 **Sumber Sekunder**
@@ -419,7 +480,14 @@ Menurut [analisis Green Network Asia](https://greennetwork.id/opini/apakah-atura
 - Hadi, Sudharto P. (2014). *Bunga Rampai Hukum Lingkungan*. BP Undip.
 - Metcalf & Eddy. (2014). *Wastewater Engineering: Treatment and Resource Recovery* (edisi ke-5). McGraw-Hill.
 - Jalal. (2026). [Apakah Aturan Mutu Udara Terbaru Menjawab Putusan Pengadilan yang Dimenangkan Warga?](https://greennetwork.id/opini/apakah-aturan-mutu-udara-terbaru-menjawab-putusan-pengadilan-yang-dimenangkan-warga/) Green Network Asia.
+- Greenpeace Indonesia. (2026, 7 September). [Hari Udara Bersih 2026: Menang di Pengadilan, Kapan Warga Menang di Udara?](https://www.greenpeace.org/indonesia/siaran-pers/67777/hari-udara-bersih-2026-menang-di-pengadilan-kapan-warga-menang-di-udara/) Siaran pers.
 - Monograf *Daya Dukung, Daya Tampung, dan Pencemaran*: [[01-Lingkungan/Monograf/Bab II -- Definisi dan Dasar Hukum|Bab II]], [[01-Lingkungan/Monograf/Bab III -- Keterkaitan Konseptual|Bab III]], [[01-Lingkungan/Monograf/Bab V -- Kasus 1, Pencemaran Air Sungai|Kasus 1]], dan [[01-Lingkungan/Monograf/Bab V -- Kasus 2 dan 3, Pencemaran Udara dan Laut|Kasus 2 dan 3]].
+
+**Bacaan lanjutan pilihan pengajar**
+
+- UNDP. (2022). [*Asia in Focus: Clean Air and the Business and Human Rights Agenda*](https://www.undp.org/sites/g/files/zskgke326/files/2022-08/UNDP-BRH-Clean-Air-and-Business-and-Human-Rights-Agenda-2022_0.pdf). Ringkasan berbahasa Inggris tentang gugatan udara Jakarta, ditempatkan dalam kerangka bisnis dan hak asasi manusia.
+- The Gecko Project. [How a nickel giant buried evidence of toxic fish](https://thegeckoproject.org/articles/how-a-nickel-giant-buried-evidence-of-toxic-fish/). Liputan investigasi tentang hasil uji ikan di Pulau Obi yang tidak pernah sampai ke warga; contoh nyata mengapa data pemantauan dan siapa yang memegangnya menentukan.
+- Kourtchev, Ivan. [How the UK government plans to limit "forever chemical" pollution, and what's missing](https://theconversation.com/how-the-uk-government-plans-to-limit-forever-chemical-pollution-and-whats-missing-275191). The Conversation. Penjelasan singkat mengapa PFAS sulit diberi baku mutu: ia bukan satu zat, melainkan ribuan.
 
 ### 5. Tautan Terkait
 

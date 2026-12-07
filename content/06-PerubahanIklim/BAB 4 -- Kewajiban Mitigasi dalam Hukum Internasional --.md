@@ -54,7 +54,7 @@ graph LR
     B --> E[BAB 11: Litigasi]
 ```
 
-Bab ini merupakan kelanjutan dari [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|BAB 3 tentang Arsitektur Rezim]] dan menjadi fondasi untuk memahami [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|Adaptasi]], [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|Pendanaan]], dan [[Buku-Ajar-Hukum-06-PerubahanIklim-11-Litigasi-06-PerubahanIklim_BAB-11|Litigasi Iklim]].
+Bab ini merupakan kelanjutan dari [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3 tentang Arsitektur Rezim]] dan menjadi fondasi untuk memahami [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|Adaptasi]], [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|Pendanaan]], dan [[BAB 11 -- Litigasi Perubahan Iklim --|Litigasi Iklim]].
 
 ### 5. Peta Konsep Bab
 
@@ -96,6 +96,11 @@ Dalam kerangka hukum internasional, mitigasi dipahami sebagai seperangkat tindak
 
 Mitigasi berbeda secara fundamental dari **adaptasi** yang berfokus pada penyesuaian terhadap dampak iklim yang sudah atau akan terjadi. Keduanya saling melengkapi dalam arsitektur respons terhadap perubahan iklim—mitigasi mengatasi penyebab dengan mengurangi konsentrasi gas rumah kaca di atmosfer, sementara adaptasi mengatasi akibat dengan meningkatkan ketahanan sistem manusia dan alam terhadap dampak yang tidak dapat dihindari.[^4] Sebagaimana dikemukakan oleh Bodansky, hubungan antara mitigasi dan adaptasi bersifat dinamis: semakin berhasil upaya mitigasi global, semakin sedikit kebutuhan adaptasi, dan sebaliknya.[^5]
 
+> [!example] Dari ruang kelas: Dari uji emisi kendaraan ke gas rumah kaca
+> Pengajar membuka konsep mitigasi dengan pertanyaan sederhana: apa itu emisi? Kelas baru dapat menjawab setelah dipancing dengan pengalaman sehari-hari, yaitu uji emisi kendaraan bermotor. Jawaban yang muncul adalah "pengeluaran" dan "gas". Dari situ pengajar merangkum: emisi adalah gas yang dikeluarkan suatu kegiatan, dan mitigasi berarti mengurangi gas rumah kaca, terutama karbon dioksida dan metana. Kelas lalu menelusuri sumber metana yang dekat dengan rumah: tempat pembuangan sampah dan tangki septik, yang menghasilkan metana karena kondisinya anaerob. Itulah sebabnya tangki septik diberi pipa udara.
+>
+> Contoh sederhana ini berguna untuk memahami bagian selanjutnya. Kewajiban mitigasi dalam hukum internasional pada akhirnya selalu diukur dengan satu satuan, yaitu ton setara CO₂ yang dilepas atau diserap. Satuan yang sama dipakai dalam inventarisasi nasional, NDC, dan perdagangan karbon. Uji emisi kendaraan mengukur hal lain (polutan udara seperti karbon monoksida dan hidrokarbon), tetapi logikanya serupa: yang tidak diukur tidak dapat dikurangi.
+
 #### 1.2 Target Global Mitigasi dan Carbon Budget
 
 Pemahaman ilmiah tentang sistem iklim telah memungkinkan para peneliti untuk menghitung "carbon budget" atau anggaran karbon—jumlah total emisi karbon dioksida yang masih dapat dilepaskan ke atmosfer sambil mempertahankan peluang tertentu untuk membatasi pemanasan pada tingkat tertentu.[^6] Konsep ini memiliki implikasi hukum yang mendalam karena mentransformasikan target temperatur abstrak menjadi batas kuantitatif yang konkret.
@@ -108,6 +113,8 @@ Laporan IPCC AR6 menetapkan bahwa untuk memiliki peluang 50% membatasi pemanasan
 | 2°C | -27% dari 2019 | -40% dari 2019 | Net zero CO₂ (2070) |
 
 **Tabel 4.1.** Target pengurangan emisi global menurut IPCC AR6
+
+Angka 500 GtCO₂ dihitung dari awal 2020. Karena emisi terus berjalan, sisa anggaran itu menyusut setiap tahun. Perkiraan Global Carbon Project yang dilaporkan akhir 2026 menempatkan sisa anggaran untuk peluang 50 persen membatasi pemanasan pada 1,5°C pada sekitar 150 GtCO₂ per awal 2027, atau kurang dari empat tahun emisi pada tingkat sekarang ([Carbon Brief, 2026](https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-Iran-conflict-hits-oil-use)). Itulah sebabnya laporan-laporan 2026 mulai memperlakukan pelampauan sementara (*overshoot*) di atas 1,5°C sebagai sesuatu yang hampir pasti terjadi.
 
 Target 1,5°C dan 2°C yang tercantum dalam Persetujuan Paris memiliki dasar ilmiah yang kuat. Penelitian menunjukkan bahwa setiap tambahan 0,5°C pemanasan akan meningkatkan frekuensi dan intensitas gelombang panas, hujan ekstrem, dan kekeringan secara signifikan.[^8] Dengan demikian, target temperatur ini bukan angka arbitrer melainkan ambang batas yang memiliki konsekuensi nyata bagi kelangsungan hidup manusia dan ekosistem.
 
@@ -127,13 +134,16 @@ Sektor **Agriculture, Forestry and Other Land Use (AFOLU)** memiliki karakterist
 
 Sektor **limbah**, meskipun kontribusinya relatif kecil (sekitar 3% emisi global), menawarkan peluang mitigasi yang cost-effective melalui penangkapan metana dari tempat pembuangan sampah dan pengolahan air limbah.[^16]
 
+> [!question]- Pertanyaan dari kelas: Kalau metana dari biogas dibakar, apakah masih mencemari?
+> Pertanyaan ini muncul ketika kelas membahas metana dari kotoran ternak. Jawaban pengajar: ketika metana (CH₄) dibakar, hasilnya karbon dioksida dan air. Karbon dioksida memang tetap gas rumah kaca, tetapi daya pemanasnya jauh lebih rendah daripada metana; dalam jangka 100 tahun, satu ton metana menghangatkan bumi puluhan kali lebih kuat daripada satu ton CO₂. Karena itu menangkap metana lalu membakarnya, baik untuk memasak maupun pembangkit listrik, termasuk tindakan mitigasi. Bila biogas itu menggantikan elpiji atau kayu bakar, manfaatnya bertambah. Dari sisi hukum, logika yang sama dipakai dalam metodologi kredit karbon untuk proyek penangkapan metana di tempat pembuangan sampah dan instalasi pengolahan air limbah.
+
 > [!example] **Contoh: Mitigasi di Indonesia**
-> NDC Indonesia mencakup target mitigasi per sektor:
-> - **Energi:** Bauran energi terbarukan 23% pada 2025
-> - **FOLU:** Net sink 140 MtCO₂e pada 2030
-> - **Limbah:** Pengurangan 10,4% dari baseline
+> *Enhanced NDC* Indonesia (2022) menetapkan target pengurangan emisi 2030 sebesar 31,89 persen dengan upaya sendiri dan 43,20 persen dengan dukungan internasional, dibandingkan skenario tanpa kebijakan (*business as usual*). Target sektoral yang paling menonjol:
+> - **FOLU:** penyerapan bersih (*net sink*) sekitar 140 MtCO₂e pada 2030 (FOLU Net Sink 2030)
+> - **Energi:** porsi pengurangan terbesar kedua, melalui energi terbarukan dan efisiensi
+> - **Limbah, industri, dan pertanian:** porsi lebih kecil
 >
-> Sektor kehutanan dan lahan (FOLU) menyumbang porsi terbesar dalam target Indonesia karena potensi besar dari penghentian deforestasi.
+> Pada 27 Oktober 2025 Indonesia menyampaikan NDC kedua untuk periode 2031 sampai 2035. Dokumen ini memakai tahun acuan 2019 dan beralih dari persentase terhadap *business as usual* ke batas emisi absolut. Climate Action Tracker menilai target 2030 belum diperkuat secara formal dan memberi peringkat "highly insufficient" untuk target tanpa syarat ([CAT, September 2026](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/)). Sektor FOLU tetap menyumbang porsi terbesar karena potensi besar dari penghentian deforestasi.
 
 ---
 
@@ -159,6 +169,9 @@ Untuk negara maju yang tercantum dalam Annex I, Pasal 4.2 menambahkan kewajiban 
 
 Namun, sebagaimana dianalisis oleh Rajamani, kewajiban dalam UNFCCC pada dasarnya bersifat **prosedural**—negara wajib menyusun kebijakan dan melaporkan kemajuan—bukan **substantif** dalam arti mencapai target pengurangan emisi tertentu.[^19] Ketiadaan target kuantitatif yang mengikat ini merupakan kelemahan struktural yang kemudian dicoba diatasi melalui Protokol Kyoto.
 
+> [!question]- Pertanyaan dari kelas: Apakah Amerika Serikat melanggar Protokol Kyoto?
+> Di kelas sempat muncul anggapan bahwa Eropa menaati Kyoto sedangkan Amerika Serikat "melanggar". Secara teknis yang tepat adalah: Amerika Serikat menandatangani Protokol Kyoto tetapi tidak pernah meratifikasinya, sehingga tidak terikat dan tidak dapat dikatakan melanggar. Kanada meratifikasi lalu menarik diri sebelum periode komitmen pertama berakhir. Pola serupa terulang dalam Persetujuan Paris: Amerika Serikat menarik diri untuk kedua kalinya, dan penarikan itu berlaku 27 Januari 2026 ([pemberitahuan penyimpan PBB C.N.71.2025](https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf)). Pelajaran hukumnya: kewajiban perjanjian hanya mengikat negara yang menjadi pihak. Karena itulah argumen kewajiban mitigasi berdasarkan hukum kebiasaan internasional (sub-bab 3) menjadi penting, sebab kebiasaan mengikat juga negara yang keluar dari perjanjian.
+
 #### 2.2 Persetujuan Paris: NDC dan Arsitektur Kewajiban
 
 Persetujuan Paris yang diadopsi pada tahun 2015 memperkenalkan pendekatan baru yang berbeda secara fundamental dari model top-down Protokol Kyoto. Sistem Nationally Determined Contributions (NDC) memungkinkan setiap negara untuk menentukan sendiri kontribusi mitigasinya, namun dalam kerangka kewajiban prosedural yang mengikat secara hukum.[^20]
@@ -175,6 +188,11 @@ Di sisi lain, kewajiban substantif dalam Persetujuan Paris dirumuskan dengan bah
 >
 > Ini adalah kompromi politik yang memungkinkan partisipasi universal.
 
+> [!example] Dari ruang kelas: Dokter tidak menjamin sembuh
+> Untuk membedakan *obligation of result* dan *obligation of conduct*, pengajar memakai perumpamaan dokter. Seorang dokter tidak dapat menjamin pasiennya sembuh; yang dapat dituntut darinya adalah upaya terbaik sesuai ilmu dan standar profesinya. Itulah kewajiban upaya. Sebaliknya, kontraktor yang dibayar untuk membangun jembatan dinilai dari hasilnya: jembatan berdiri atau tidak, apa pun caranya. Itulah kewajiban hasil.
+>
+> Dalam rezim iklim, Protokol Kyoto lebih dekat ke kewajiban hasil bagi negara maju, karena menetapkan angka pengurangan emisi tertentu, rata-rata sekitar 5 persen di bawah tingkat 1990 untuk periode 2008 sampai 2012. Persetujuan Paris memakai kewajiban upaya: setiap negara wajib *mengupayakan* langkah domestik untuk mencapai NDC-nya. Namun perumpamaan dokter juga menunjukkan batasnya. Dokter yang lalai tetap dapat dituntut walaupun ia tidak menjamin hasil. Begitu pula negara: kewajiban upaya bukan berarti bebas dari tanggung jawab. Ukuran kelalaiannya adalah standar *due diligence* yang dibahas di sub-bab 5, dan Mahkamah Internasional pada 2025 menilai standar itu ketat dalam konteks iklim.
+
 Meskipun demikian, pandangan bahwa NDC sepenuhnya tidak mengikat mulai ditantang oleh perkembangan dalam litigasi iklim dan opini penasehat badan-badan internasional. Beberapa sarjana berpendapat bahwa prinsip good faith dalam hukum perjanjian internasional mengharuskan negara untuk benar-benar berupaya mencapai target yang telah mereka tentukan sendiri.[^23]
 
 #### 2.3 Pasal 6: Mekanisme Pasar dan Transfer Teknologi
@@ -184,7 +202,7 @@ Persetujuan Paris Pasal 6 menyediakan kerangka hukum untuk kerjasama internasion
 | Pasal | Mekanisme | Deskripsi |
 |-------|-----------|-----------|
 | 6.2 | *Cooperative approaches* | Transfer hasil mitigasi antar negara |
-| 6.4 | *Sustainable Development Mechanism* | Pengganti CDM dengan standar lebih tinggi |
+| 6.4 | *Paris Agreement Crediting Mechanism* (PACM; dalam rancangan awal disebut *Sustainable Development Mechanism*) | Pengganti CDM dengan standar lebih tinggi |
 | 6.8 | *Non-market approaches* | Kerjasama non-pasar |
 
 **Tabel 4.2.** Mekanisme Pasal 6 Persetujuan Paris
@@ -218,9 +236,9 @@ Namun penerapan prinsip *no harm* dalam konteks perubahan iklim menghadapi tanta
 
 Ketidakpastian hukum mengenai penerapan prinsip *no harm* terhadap perubahan iklim secara substansial diklarifikasi oleh Mahkamah Internasional (ICJ) melalui *advisory opinion* yang dikeluarkan pada Juli 2025. Pendapat penasehat ini memberikan interpretasi otoritatif mengenai kewajiban negara di bawah hukum internasional sehubungan dengan perubahan iklim.
 
-> [!quote] **Kutipan**
-> "States have an obligation under customary international law to ensure that activities within their jurisdiction or control do not cause significant harm to the climate system..."
-> — *ICJ Advisory Opinion on Climate Change, 2025*
+> [!quote] **Inti pendapat (parafrase)**
+> Menurut hukum kebiasaan internasional, negara berkewajiban menjalankan uji tuntas yang ketat (*stringent due diligence*) dengan memakai segala sarana yang tersedia untuk mencegah kegiatan di bawah yurisdiksi atau kendalinya menimbulkan kerugian signifikan terhadap sistem iklim dan bagian lain dari lingkungan.
+> — *Parafrase atas ICJ, Obligations of States in respect of Climate Change, Advisory Opinion, 23 Juli 2025*
 
 ICJ menegaskan bahwa prinsip *no harm* memang berlaku untuk emisi gas rumah kaca, dengan beberapa klarifikasi penting. Pertama, Mahkamah mengakui bahwa sistem iklim merupakan *global commons* yang dilindungi oleh hukum internasional, sehingga kerusakan terhadap sistem iklim dapat memicu tanggung jawab negara terlepas dari apakah kerusakan tersebut terjadi di wilayah negara tertentu.[^31] Kedua, Mahkamah menerapkan pendekatan kontribusi kumulatif—bahwa setiap negara bertanggung jawab atas bagiannya dalam kerusakan kolektif, bukan hanya untuk kerusakan yang dapat diatribusikan secara langsung dan eksklusif kepada emisinya.
 
@@ -229,7 +247,11 @@ Temuan kunci ICJ mencakup empat elemen fundamental. Pertama, prinsip *no harm* b
 > [!tip] **Kotak Pengayaan: Dari Vanuatu ke Den Haag**
 > Inisiatif untuk meminta *advisory opinion* ICJ dimulai oleh Vanuatu, negara kepulauan kecil di Pasifik yang sangat rentan terhadap kenaikan muka laut. Dengan populasi hanya 300.000 orang, Vanuatu menghadapi ancaman eksistensial dari perubahan iklim yang sebagian besar disebabkan oleh emisi negara lain.
 >
-> Kampanye ini dipimpin oleh mahasiswa hukum Pasifik dan didukung oleh koalisi global. Resolusi Majelis Umum PBB A/RES/77/276 (2023) diadopsi dengan dukungan 105 negara.
+> Kampanye ini dipimpin oleh mahasiswa hukum Pasifik dan didukung oleh koalisi global. Resolusi Majelis Umum PBB A/RES/77/276 diadopsi secara konsensus pada 29 Maret 2023, dengan lebih dari 100 negara sebagai pengusul bersama.
+
+![Tangga kewajiban mitigasi dari UNFCCC Pasal 4.1, Persetujuan Paris Pasal 4.2, 4.3, 4.9 dan 14, sampai pendapat nasihat ICJ 23 Juli 2025](hpi-bab-04-tangga-kewajiban-mitigasi.svg)
+
+*Gambar 4.1 — Tangga kewajiban mitigasi: dari kewajiban prosedural UNFCCC dan Persetujuan Paris menuju standar uji tuntas yang ketat menurut pendapat nasihat ICJ 2025. Semua anak tangga tetap kewajiban upaya, tetapi ukurannya makin ketat.*
 
 ---
 
@@ -260,7 +282,7 @@ Di bawah hukum HAM internasional, negara tidak hanya memiliki kewajiban negatif 
 Konstruksi hukum ini memiliki konsekuensi praktis yang signifikan. Jika negara mengetahui bahwa emisi gas rumah kaca akan menyebabkan kerusakan iklim yang mengancam hak-hak warganya (dan warga negara lain), maka kewajiban positif mengharuskan negara untuk mengambil langkah yang wajar untuk mencegah kerusakan tersebut. Kegagalan untuk bertindak, atau bertindak secara tidak memadai, dapat merupakan pelanggaran HAM yang dapat dituntut di pengadilan.
 
 > [!example] **Contoh: Urgenda v. Netherlands**
-> Dalam kasus *Urgenda v. Netherlands* (2019), Mahkamah Agung Belanda memutuskan bahwa pemerintah melanggar kewajiban HAM (ECHR Pasal 2 dan 8) dengan tidak mengambil langkah mitigasi yang cukup. Pengadilan mewajibkan pengurangan emisi minimal 25% pada 2020.
+> Dalam kasus *Urgenda v. Netherlands* (2019), Mahkamah Agung Belanda memutuskan bahwa pemerintah melanggar kewajiban HAM (ECHR Pasal 2 dan 8) dengan tidak mengambil langkah mitigasi yang cukup. Pengadilan mewajibkan pengurangan emisi minimal 25% pada akhir 2020 dibandingkan tingkat 1990 (Hoge Raad, 20 Desember 2019; ringkasan di [Climate Case Chart](https://climatecasechart.com/non-us-case/urgenda-foundation-v-kingdom-of-the-netherlands/)).
 >
 > Kasus ini menunjukkan bagaimana kewajiban HAM dapat diterjemahkan menjadi kewajiban mitigasi yang spesifik dan dapat dipaksakan (*justiciable*).
 
@@ -310,6 +332,11 @@ Kontribusi historis terhadap akumulasi gas rumah kaca di atmosfer juga merupakan
 > [!warning] **Perhatian**
 > *Due diligence* bukan standar yang statis. Seiring berkembangnya ilmu pengetahuan dan teknologi, apa yang dianggap "wajar" juga berubah. Apa yang dianggap cukup pada 2015 mungkin tidak lagi cukup pada 2025.
 
+> [!example] Dari ruang kelas: Bukan Annex I bukan izin mencemari
+> Pengajar menggambarkan sikap yang kerap muncul di forum internasional: bila diminta membatasi emisi, Indonesia berdalih bukan negara Annex I sehingga "masih boleh mencemari". Menurut pengajar, dalih itu keliru. Indonesia memang negara non-Annex I dalam UNFCCC, sehingga tidak memikul target kuantitatif seperti negara maju dalam Protokol Kyoto. Tetapi tanggung jawab dasarnya sama; yang dibedakan adalah kadar dan bentuknya. Indonesia boleh diberi ruang yang lebih longgar, dan kontribusi sukarela justru membuka akses ke pendanaan iklim.
+>
+> Dalam pertemuan lain pengajar menyampaikan pandangannya sendiri: bila suatu hari perusahaan energi milik negara di Indonesia digugat karena emisinya, ia kemungkinan akan membela diri dengan status non-Annex I dan NDC Indonesia. Pandangan ini perlu dibaca bersama pendapat nasihat ICJ 2025, yang pada intinya menyatakan bahwa kegagalan negara mengambil tindakan yang layak, termasuk dalam produksi dan subsidi bahan bakar fosil serta pemberian izin eksplorasinya, dapat merupakan perbuatan yang salah menurut hukum internasional. Pembedaan kewajiban mengatur kadar upaya, bukan menghapus kewajiban. Sisi litigasinya dibahas di [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
+
 #### 5.3 Penerapan dalam Litigasi
 
 Pengadilan di berbagai yurisdiksi telah mulai menerapkan standar *due diligence* dalam menilai kecukupan tindakan iklim pemerintah. Pendekatan ini memungkinkan pengadilan untuk mengevaluasi kebijakan iklim tanpa harus menentukan target emisi spesifik, melainkan dengan menilai apakah pemerintah telah mengambil langkah-langkah yang wajar mengingat pengetahuan ilmiah dan kapasitas yang tersedia.[^43]
@@ -318,6 +345,9 @@ Pengadilan di berbagai yurisdiksi telah mulai menerapkan standar *due diligence*
 > Mahkamah Konstitusi Jerman (2021) menilai bahwa undang-undang iklim Jerman tidak memenuhi standar *due diligence* karena membebankan sebagian besar pengurangan emisi ke periode pasca-2030, melanggar hak generasi muda. Pengadilan mewajibkan target interim yang lebih jelas.
 
 Putusan *Neubauer* memperkenalkan konsep penting tentang keadilan antar generasi dalam konteks *due diligence*. Mahkamah Konstitusi Jerman berpendapat bahwa dengan menunda sebagian besar upaya mitigasi ke masa depan, pemerintah pada dasarnya mengalihkan beban yang tidak proporsional kepada generasi mendatang yang harus melakukan pengurangan emisi yang lebih drastis dalam waktu yang lebih singkat. Hal ini dianggap melanggar kewajiban konstitusional untuk melindungi kebebasan warga negara di masa depan.[^44]
+
+> [!question]- Pertanyaan dari kelas: Apa yang bisa dilakukan generasi yang akan mewarisi bumi?
+> Pertanyaan ini muncul di pertemuan pertama, setelah kelas membahas sumber-sumber gas rumah kaca. Jawaban pengajar: lakukan apa yang bisa dilakukan, dan sadari bahwa kekayaan dan konsumsi berbanding lurus dengan emisi. Makin banyak yang dikonsumsi, makin besar jejak emisinya. Dari sisi hukum, putusan *Neubauer* memberi jawaban kedua: generasi muda dapat menuntut agar beban pengurangan emisi tidak ditumpuk di masa depan. Di Indonesia, mahasiswa hukum dapat ikut menguji kebijakan iklim lewat partisipasi publik dalam penyusunan peraturan, lewat gugatan, atau dengan bekerja sebagai ahli hukum di bidang pendanaan dan perdagangan karbon yang kini membutuhkan banyak tenaga.
 
 ---
 
@@ -349,7 +379,7 @@ Berbagai forum tersedia untuk menyelesaikan sengketa terkait kewajiban mitigasi,
 
 Mahkamah Internasional (ICJ) memiliki yurisdiksi untuk menyelesaikan sengketa antar negara, namun yurisdiksinya bergantung pada consent para pihak. Advisory opinion ICJ 2025 tentang perubahan iklim, meskipun tidak mengikat secara hukum, memberikan interpretasi otoritatif yang kemungkinan akan mempengaruhi perkembangan hukum di berbagai forum.
 
-ITLOS melalui Advisory Opinion 2024 telah menunjukkan kesediaan untuk menafsirkan kewajiban lingkungan dalam UNCLOS secara luas untuk mencakup perubahan iklim. Pengadilan HAM regional seperti European Court of Human Rights dan Inter-American Court of Human Rights memiliki potensi signifikan untuk mengembangkan yurisprudensi tentang kewajiban iklim berbasis HAM—beberapa kasus penting sedang menunggu putusan.[^48]
+ITLOS melalui Advisory Opinion 2024 telah menunjukkan kesediaan untuk menafsirkan kewajiban lingkungan dalam UNCLOS secara luas untuk mencakup perubahan iklim. Pengadilan HAM regional seperti European Court of Human Rights dan Inter-American Court of Human Rights memiliki potensi signifikan untuk mengembangkan yurisprudensi tentang kewajiban iklim berbasis HAM. Potensi itu sudah mulai terwujud: pada 9 April 2024 Grand Chamber ECtHR memutus perkara *KlimaSeniorinnen* dan menyatakan Swiss melanggar Pasal 8 ECHR karena kerangka kebijakan iklimnya tidak memadai, dan pada 2025 Inter-American Court of Human Rights mengeluarkan pendapat nasihat tentang darurat iklim dan hak asasi manusia (OC-32/25).[^48]
 
 Pengadilan domestik telah menjadi forum yang paling aktif untuk litigasi iklim, dengan ratusan kasus yang diajukan di berbagai yurisdiksi. Forum ini menawarkan keuntungan dalam hal aksesibilitas bagi penggugat individu dan organisasi masyarakat sipil, serta potensi untuk putusan yang mengikat dan dapat dipaksakan.
 
@@ -358,6 +388,26 @@ Pengadilan domestik telah menjadi forum yang paling aktif untuk litigasi iklim, 
 Persetujuan Paris Pasal 8 mengakui pentingnya mengatasi *loss and damage* (kerugian dan kerusakan) akibat perubahan iklim. Pengakuan ini diperkuat dengan keputusan bersejarah pada COP27 di Sharm el-Sheikh (2022) yang menyepakati pembentukan fund khusus untuk membantu negara-negara rentan mengatasi loss and damage dari dampak iklim yang tidak dapat diadaptasi.[^49]
 
 Dari perspektif hukum, loss and damage fund dapat dilihat sebagai bentuk "reparasi" kolektif untuk kerusakan yang ditimbulkan oleh emisi historis negara-negara maju. Namun formulasinya dengan hati-hati menghindari istilah tanggung jawab (*liability*) atau kompensasi (*compensation*) secara eksplisit—suatu kompromi politik yang diperlukan untuk mencapai kesepakatan namun yang juga membatasi potensi preseden hukum dari mekanisme ini.[^50]
+
+### 7. Perkembangan Terkini (per Desember 2026)
+
+Bagian ini mencatat perkembangan sampai awal Desember 2026 yang mengubah atau menambah materi bab ini. Kerangka NDC di tingkat nasional dibahas di [[06-PerubahanIklim/BAB 7 -- Kerangka Hukum Iklim Indonesia --|BAB 7]]; perdagangan karbon di [[06-PerubahanIklim/BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]].
+
+1. **Jarak antara janji dan kebutuhan.** *Emissions Gap Report* UNEP 2026 menyatakan pelampauan 1,5°C tidak lagi dapat dihindari dan kebijakan yang berlaku mengarah ke sekitar 2,8°C ([UNEP, 21 Oktober 2026](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc)). Climate Action Tracker memperkirakan sekitar 2,7°C dengan kebijakan sekarang dan 2,1°C bila semua janji dipenuhi ([CAT, 2026](https://climateactiontracker.org/press/release-global-update-2026/)). Artinya: ukuran "ambisi setinggi mungkin" dalam Pasal 4.3 makin jelas belum terpenuhi secara kolektif.
+
+2. **Anggaran karbon makin tipis.** Sisa anggaran untuk 1,5°C diperkirakan sekitar 150 GtCO₂ per awal 2027 ([Carbon Brief](https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-Iran-conflict-hits-oil-use)). Artinya: angka 500 GtCO₂ dalam sub-bab 1.2 harus selalu dibaca dengan tahun acuannya.
+
+3. **COP31 gagal di sisi mitigasi.** Di Antalya para pihak tidak menyepakati panduan lanjutan NDC dan program kerja mitigasi; keduanya dibawa ke sidang Bonn Juni 2027. Global Stocktake kedua tetap diluncurkan dan berjalan sampai 2028 ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Artinya: kewajiban prosedural Paris tetap berjalan, tetapi penajaman isinya tertunda.
+
+4. **Majelis Umum menindaklanjuti pendapat ICJ.** Pada 20 Mei 2026 Majelis Umum PBB memungut suara atas rancangan resolusi A/80/L.65 untuk menindaklanjuti pendapat nasihat ICJ; hasilnya 141 setuju, 8 menolak, dan 28 abstain ([EJIL:Talk](https://www.ejiltalk.org/from-opinion-to-action-the-general-assembly-votes-to-operationalize-the-icjs-climate-advisory-opinion/)). Artinya: berbeda dari resolusi permintaan pendapat tahun 2023 yang diadopsi secara konsensus, tindak lanjutnya kini diperdebatkan secara terbuka.
+
+5. **Amerika Serikat keluar dari Persetujuan Paris.** Penarikan diri berlaku 27 Januari 2026 ([PBB, C.N.71.2025](https://treaties.un.org/doc/Publication/CN/2025/CN.71.2025-Eng.pdf)). Artinya: kewajiban perjanjian tidak lagi mengikat salah satu penghasil emisi terbesar, sehingga kewajiban berdasarkan hukum kebiasaan (sub-bab 3) makin penting.
+
+6. **NDC kedua Indonesia.** NDC 2031-2035 disampaikan 27 Oktober 2025 dengan tahun acuan 2019 dan target emisi absolut; menurut Climate Action Tracker target 2030 belum diperkuat secara formal ([CAT](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/)). Artinya: penilaian "progresi" menurut Pasal 4.3 untuk Indonesia masih diperdebatkan.
+
+7. **Aturan penyelenggaraan NDC di dalam negeri.** [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) mencabut Perpres 98/2021, dan [Permen LH/BPLH 7/2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) mengatur penyelenggaraan NDC sejak 15 Juni 2026. Artinya: kewajiban internasional Indonesia kini diturunkan lewat perangkat hukum yang baru.
+
+8. **Mekanisme Pasal 6.4 mulai berjalan.** Kredit pertama PACM dilaporkan disetujui pada Februari 2026 untuk proyek tungku masak efisien ([S&P Global](https://www.spglobal.com/energy/en/news-research/latest-news/energy-transition/022626-un-greenlights-first-credits-under-article-64-from-myanmar-cookstove-project)). Artinya: Tabel 4.2 kini menggambarkan mekanisme yang sudah beroperasi, bukan rencana.
 
 ---
 
@@ -443,6 +493,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari satu putusan litigasi iklim dan identifikasi sumber kewajiban yang digunakan pengadilan!
 
+6. Seorang pejabat menyatakan: "Indonesia bukan negara Annex I, jadi kita tidak wajib mengurangi emisi." Susun bantahan hukum dalam satu halaman dengan memakai UNFCCC Pasal 4.1, Persetujuan Paris Pasal 4, dan pendapat nasihat ICJ 2025!
+
+7. Dengan memakai Gambar 4.1, tempatkan NDC kedua Indonesia pada anak tangga yang sesuai. Kewajiban mana yang sudah dipenuhi (misalnya menyampaikan NDC), dan kewajiban mana yang paling mungkin dipersoalkan bila standar *stringent due diligence* diterapkan?
+
 ---
 
 ### 3. Tes Formatif
@@ -497,7 +551,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-b, 3-b, 4-b, 5-c, 6-S, 7-B, 8-S, 9-B, 10-S
 
@@ -509,7 +563,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -539,12 +593,12 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- Paris Agreement, 2015. [[01-Traktat_Paris_Agreement_2015]]
-- ICJ Advisory Opinion on Climate Change, 2025. [[02-Yurisprudensi-Internasional_ICJ_Climate_AO_2025]]
-- Urgenda v. State of the Netherlands, Hoge Raad, 2019. [[02-Yurisprudensi-Domestik_Urgenda_v_Netherlands_2019]]
+- Paris Agreement, 2015. [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement)
+- ICJ Advisory Opinion on Climate Change, 2025. [Pendapat Nasihat ICJ tentang Perubahan Iklim (2025)](https://www.icj-cij.org/case/187)
+- Urgenda v. State of the Netherlands, Hoge Raad, 2019. Urgenda v Netherlands 2019
 
 **Sumber Sekunder:**
-- Mayer, B. (2022). *International Law Obligations on Climate Change Mitigation*. Oxford: OUP. [[04-Akademik-Buku_Mayer_2022_Mitigation]]
+- Mayer, B. (2022). *International Law Obligations on Climate Change Mitigation*. Oxford: OUP. Mayer 2022 Mitigation
 - Bodansky, D. et al. (2017). *International Climate Change Law*. Oxford: OUP.
 - Savaresi, A. & Setzer, J. (2022). "Climate litigation and human rights." *Annual Review of Law and Social Science*.
 
@@ -552,20 +606,27 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 - IPCC. (2023). *AR6 Synthesis Report*. Geneva: IPCC.
 - OHCHR. (2021). *Frequently Asked Questions on Human Rights and Climate Change*.
 
+**Bacaan lanjutan pilihan pengajar**
+
+- [Verfassungsblog, standar baru dalam litigasi kerangka kebijakan iklim](https://verfassungsblog.de/new-standards-in-government-framework-litigation/). Membahas bagaimana pendapat ICJ mengubah ukuran yang dipakai pengadilan nasional saat menilai kebijakan iklim pemerintah; pelengkap sub-bab 5.
+- [Verfassungsblog, apa yang tidak dikatakan Mahkamah](https://verfassungsblog.de/what-the-court-didnt-say/). Bacaan kritis tentang batas-batas pendapat nasihat ICJ 2025; berguna agar tidak membaca pendapat itu lebih jauh dari isinya.
+- [Chatham House, putusan iklim ICJ dan tanggung jawab hukum](https://www.chathamhouse.org/2025/08/icjs-climate-ruling-inaction-climate-change-now-legal-liability). Ringkasan yang mudah dibaca tentang konsekuensi praktis pendapat ICJ bagi negara dan sektor bahan bakar fosil.
+- [Climate Action Tracker, penilaian Indonesia](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/). Cara pihak independen menilai kecukupan NDC Indonesia; bahan langsung untuk studi kasus dan Latihan 7.
+
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[01-Traktat_Paris_Agreement_2015]] - Persetujuan Paris dengan kewajiban mitigasi
-- [[02-Yurisprudensi-Internasional_ICJ_Climate_AO_2025]] - Pendapat hukum ICJ
-- [[02-Yurisprudensi-Domestik_Urgenda_v_Netherlands_2019]] - Kasus landmark litigasi iklim
-- [[04-Akademik-Buku_Mayer_2022_Mitigation]] - Referensi akademis utama
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Persetujuan Paris dengan kewajiban mitigasi
+- [Pendapat Nasihat ICJ tentang Perubahan Iklim (2025)](https://www.icj-cij.org/case/187) - Pendapat hukum ICJ
+- Urgenda v Netherlands 2019 - Kasus landmark litigasi iklim
+- Mayer 2022 Mitigation - Referensi akademis utama
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|BAB 3: Arsitektur Rezim Iklim Internasional]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5: Hukum Adaptasi Perubahan Iklim]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3: Arsitektur Rezim Iklim Internasional]]
+- → [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5: Hukum Adaptasi Perubahan Iklim]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 
@@ -665,11 +726,11 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 [^47]: Christina Voigt, '[State Responsibility for Climate Change Damages](https://doi.org/10.1163/090273508x290672)' (2008) 77 Nordic JIL 1.
 
-[^48]: See eg *Verein [KlimaSeniorinnen](https://climatecasechart.com/non-us-case/union-of-swiss-senior-women-for-climate-protection-v-swiss-federal-council-and-others/) Schweiz and Others v Switzerland* App no 53600/20 (ECtHR, pending); *Advisory Opinion OC-23/17* (IACtHR, 15 November 2017).
+[^48]: See eg *Verein [KlimaSeniorinnen](https://climatecasechart.com/non-us-case/union-of-swiss-senior-women-for-climate-protection-v-swiss-federal-council-and-others/) Schweiz and Others v Switzerland* App no 53600/20 (ECtHR [GC], 9 April 2024) ([HUDOC](https://hudoc.echr.coe.int/eng?i=001-233206)); *Advisory Opinion OC-23/17* (IACtHR, 15 November 2017).
 
 [^49]: UNFCCC Decision 2/CP.27 'Funding Arrangements for Responding to Loss and Damage Associated with the Adverse Effects of Climate Change' (20 November 2022) FCCC/CP/2022/10/Add.1.
 
-[^50]: [Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement), art 8(3) (explicitly stating that art 8 'does not involve or provide a basis for any liability or compensation').
+[^50]: Decision 1/CP.21, Adoption of the [Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement), para 51 (agreeing that art 8 'does not involve or provide a basis for any liability or compensation').
 
 ---
 

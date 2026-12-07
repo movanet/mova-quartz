@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 668" width="960" height="668" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Membaca matriks UKL-UPL: contoh peternakan kambing</title>
+<desc id="d">Tabel dua baris untuk peternakan 50 ekor kambing: limbah cair dan kotoran padat, dengan kolom sumber dampak, jenis, besaran, pengelolaan, titik pantau, parameter, dan frekuensi. Di bawahnya sketsa kandang, biodigester, pupuk kandang, pipa ke kali, serta titik pantau di outlet dan di hilir.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="668" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Membaca matriks UKL-UPL: contoh peternakan kambing</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">UKL menjawab apa yang dilakukan terhadap dampak; UPL menjawab bagaimana membuktikan bahwa pengelolaan itu berhasil: di titik mana,</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">mengukur apa, seberapa sering.</text>
+<rect x="418" y="124" width="176" height="26" rx="4" class="acc"/>
+<text x="506.0" y="141" class="acct" font-size="11" font-weight="700" text-anchor="middle">UPAYA PENGELOLAAN</text>
+<rect x="594" y="124" width="334" height="26" rx="4" class="acc"/>
+<text x="761.0" y="141" class="acct" font-size="11" font-weight="700" text-anchor="middle">UPAYA PEMANTAUAN</text>
+<rect x="32" y="156" width="896" height="34" rx="4" class="box"/>
+<text x="40" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Sumber dampak</text>
+<text x="158" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Jenis dampak</text>
+<text x="276" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Besaran dampak</text>
+<text x="426" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Pengelolaan (UKL)</text>
+<text x="602" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Titik pantau</text>
+<text x="726" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Parameter</text>
+<text x="846" y="178" class="ink" font-size="11.5" font-weight="600" text-anchor="start">Frekuensi</text>
+<rect x="32" y="190" width="896" height="78" class="plain"/>
+<path d="M150 190 L150 268" class="ln" stroke-width="1"/>
+<path d="M268 190 L268 268" class="ln" stroke-width="1"/>
+<path d="M418 190 L418 268" class="ln" stroke-width="1"/>
+<path d="M594 190 L594 268" class="ln" stroke-width="1"/>
+<path d="M718 190 L718 268" class="ln" stroke-width="1"/>
+<path d="M838 190 L838 268" class="ln" stroke-width="1"/>
+<text x="40" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">Air bekas cuci</text>
+<text x="40" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">kandang dan</text>
+<text x="40" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">urine</text>
+<text x="158" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">Pencemaran air</text>
+<text x="158" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">kali</text>
+<text x="276" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">50 ekor x volume</text>
+<text x="276" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">limbah cair per ekor</text>
+<text x="276" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">per hari</text>
+<text x="426" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">Drainase permanen ke</text>
+<text x="426" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">biodigester; tidak</text>
+<text x="426" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">dibuang langsung ke kali</text>
+<text x="602" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">Outlet</text>
+<text x="602" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">biodigester dan</text>
+<text x="602" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">kali sedikit di</text>
+<text x="602" y="256" class="ink" font-size="12" font-weight="400" text-anchor="start">hilir outlet</text>
+<text x="726" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">BOD, COD di</text>
+<text x="726" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">outlet; DO dan</text>
+<text x="726" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">E. coli di kali</text>
+<text x="846" y="208" class="ink" font-size="12" font-weight="400" text-anchor="start">Berkala,</text>
+<text x="846" y="224" class="ink" font-size="12" font-weight="400" text-anchor="start">dicantumkan</text>
+<text x="846" y="240" class="ink" font-size="12" font-weight="400" text-anchor="start">di dokumen</text>
+<rect x="32" y="268" width="896" height="78" class="plain"/>
+<path d="M150 268 L150 346" class="ln" stroke-width="1"/>
+<path d="M268 268 L268 346" class="ln" stroke-width="1"/>
+<path d="M418 268 L418 346" class="ln" stroke-width="1"/>
+<path d="M594 268 L594 346" class="ln" stroke-width="1"/>
+<path d="M718 268 L718 346" class="ln" stroke-width="1"/>
+<path d="M838 268 L838 346" class="ln" stroke-width="1"/>
+<text x="40" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Kotoran padat</text>
+<text x="158" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Bau, lalat,</text>
+<text x="158" y="302" class="ink" font-size="12" font-weight="400" text-anchor="start">limpasan saat</text>
+<text x="158" y="318" class="ink" font-size="12" font-weight="400" text-anchor="start">hujan</text>
+<text x="276" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">50 ekor x produksi</text>
+<text x="276" y="302" class="ink" font-size="12" font-weight="400" text-anchor="start">kotoran per ekor per</text>
+<text x="276" y="318" class="ink" font-size="12" font-weight="400" text-anchor="start">hari</text>
+<text x="426" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Dipisahkan di</text>
+<text x="426" y="302" class="ink" font-size="12" font-weight="400" text-anchor="start">biodigester; padatan</text>
+<text x="426" y="318" class="ink" font-size="12" font-weight="400" text-anchor="start">diolah menjadi pupuk</text>
+<text x="426" y="334" class="ink" font-size="12" font-weight="400" text-anchor="start">kandang</text>
+<text x="602" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Tempat</text>
+<text x="602" y="302" class="ink" font-size="12" font-weight="400" text-anchor="start">penyimpanan</text>
+<text x="602" y="318" class="ink" font-size="12" font-weight="400" text-anchor="start">padatan</text>
+<text x="726" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Bau dan keluhan</text>
+<text x="726" y="302" class="ink" font-size="12" font-weight="400" text-anchor="start">warga sekitar</text>
+<text x="846" y="286" class="ink" font-size="12" font-weight="400" text-anchor="start">Berkala</text>
+<text x="32" y="390" class="ink serif" font-size="15" font-weight="600" text-anchor="start">Sketsa pemantauan</text>
+<rect x="32" y="420" width="150" height="76" rx="6" class="box"/>
+<text x="48" y="451" class="ink" font-size="14" font-weight="600" text-anchor="start">Kandang</text>
+<text x="48" y="468" class="ink" font-size="12.5" font-weight="400" text-anchor="start">50 ekor kambing</text>
+<rect x="262" y="420" width="190" height="76" rx="6" class="acc"/>
+<text x="278" y="451" class="acct" font-size="14" font-weight="600" text-anchor="start">Biodigester</text>
+<text x="278" y="468" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Memisahkan padat dan</text>
+<text x="278" y="485" class="ink" font-size="12.5" font-weight="400" text-anchor="start">cair</text>
+<path d="M182 458 L260 458" class="ln" marker-end="url(#h)"/>
+<text x="221" y="450" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">drainase</text>
+<rect x="262" y="532" width="190" height="60" rx="6" class="plain"/>
+<text x="278" y="563" class="ink" font-size="14" font-weight="600" text-anchor="start">Pupuk kandang</text>
+<text x="278" y="580" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dari fase padat</text>
+<path d="M357 496 L357 530" class="ln" marker-end="url(#h)"/>
+<path d="M452 458 L560 458" class="ln" marker-end="url(#h)"/>
+<text x="506" y="450" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">pipa</text>
+<rect x="560" y="438" width="368" height="40" rx="6" class="box"/>
+<text x="916" y="463" class="mut" font-size="11.5" font-weight="400" text-anchor="end">Kali (badan air penerima)</text>
+<path d="M600 490 L700 490" class="ln" marker-end="url(#h)"/>
+<text x="650" y="506" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">arah aliran</text>
+<circle cx="562" cy="458" r="7" class="accsolid"/>
+<text x="562" y="426" class="acct" font-size="11.5" font-weight="700" text-anchor="middle">Titik pantau 1</text>
+<text x="562" y="528" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">outlet: BOD, COD</text>
+<path d="M562 466 L562 514" class="lna" stroke-width="1"/>
+<circle cx="760" cy="458" r="7" class="accsolid"/>
+<text x="760" y="426" class="acct" font-size="11.5" font-weight="700" text-anchor="middle">Titik pantau 2</text>
+<text x="760" y="528" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">hilir: DO, E. coli</text>
+<path d="M760 466 L760 514" class="lna" stroke-width="1"/>
+<text x="32" y="624" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Contoh ilustratif. Angka baku mutu dan frekuensi pemantauan mengikuti peraturan yang berlaku dan persetujuan teknis, bukan matriks ini.</text>
+<text x="32" y="648" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: contoh yang dipakai di kelas, disusun ulang untuk BAB 5 bagian 5.</text>
+</svg>

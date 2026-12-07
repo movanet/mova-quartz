@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 652" width="960" height="652" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Lini masa aturan keberlanjutan Uni Eropa, 2022 sampai 2029</title>
+<desc id="d">Garis waktu 2022 sampai 2029: CSRD 2022, EUDR 2023, Directive 2024/825 dan CSDDD 2024, Omnibus I diusulkan Februari 2025 dan rampung awal 2026, penerapan Directive 2024/825 pada 27 September 2026, EUDR pada 30 Desember 2026, standar pengungkapan Indonesia 1 Januari 2027, dan kepatuhan CSDDD 26 Juli 2029.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="652" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Lini masa aturan keberlanjutan Uni Eropa, 2022 sampai 2029</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Instrumen diundangkan lebih dulu, lalu diubah sebelum berlaku penuh. Selalu sebut versi dan tanggal penerapan yang Saudara pakai.</text>
+<path d="M36 330 L936 330" class="axis"/>
+<path d="M60 325 L60 335" class="axis"/>
+<path d="M171 325 L171 335" class="axis"/>
+<path d="M282 325 L282 335" class="axis"/>
+<path d="M394 325 L394 335" class="axis"/>
+<path d="M505 325 L505 335" class="axis"/>
+<path d="M617 325 L617 335" class="axis"/>
+<path d="M728 325 L728 335" class="axis"/>
+<path d="M840 325 L840 335" class="axis"/>
+<path d="M162 306 L162 324" class="ln"/>
+<circle cx="162" cy="330" r="4" class="mk"/>
+<rect x="87.14285714285714" y="231" width="150" height="75" rx="6" class="box"/>
+<text x="103.14285714285714" y="262" class="ink" font-size="14" font-weight="600" text-anchor="start">CSRD</text>
+<text x="103.14285714285714" y="277" class="mut" font-size="11" font-weight="400" text-anchor="start">Directive</text>
+<text x="103.14285714285714" y="292" class="mut" font-size="11" font-weight="400" text-anchor="start">2022/2464</text>
+<path d="M217 336 L217 374" class="ln"/>
+<circle cx="217" cy="330" r="4" class="mk"/>
+<rect x="142.85714285714286" y="374" width="150" height="75" rx="6" class="box"/>
+<text x="158.85714285714286" y="405" class="ink" font-size="14" font-weight="600" text-anchor="start">EUDR</text>
+<text x="158.85714285714286" y="420" class="mut" font-size="11" font-weight="400" text-anchor="start">Regulation</text>
+<text x="158.85714285714286" y="435" class="mut" font-size="11" font-weight="400" text-anchor="start">2023/1115</text>
+<path d="M301 202 L301 324" class="ln"/>
+<circle cx="301" cy="330" r="4" class="mk"/>
+<rect x="226.42857142857144" y="127" width="150" height="75" rx="6" class="box"/>
+<text x="242.42857142857144" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Klaim hijau</text>
+<text x="242.42857142857144" y="173" class="mut" font-size="11" font-weight="400" text-anchor="start">Directive</text>
+<text x="242.42857142857144" y="188" class="mut" font-size="11" font-weight="400" text-anchor="start">2024/825</text>
+<path d="M338 306 L338 324" class="ln"/>
+<circle cx="338" cy="330" r="4" class="mk"/>
+<rect x="263.57142857142856" y="231" width="150" height="75" rx="6" class="box"/>
+<text x="279.57142857142856" y="262" class="ink" font-size="14" font-weight="600" text-anchor="start">CSDDD</text>
+<text x="279.57142857142856" y="277" class="mut" font-size="11" font-weight="400" text-anchor="start">Directive</text>
+<text x="279.57142857142856" y="292" class="mut" font-size="11" font-weight="400" text-anchor="start">2024/1760</text>
+<path d="M403 336 L403 478" class="lna"/>
+<circle cx="403" cy="330" r="4" class="mka"/>
+<rect x="328.5714285714286" y="478" width="150" height="75" rx="6" class="acc"/>
+<text x="344.5714285714286" y="509" class="acct" font-size="14" font-weight="600" text-anchor="start">Omnibus I</text>
+<text x="344.5714285714286" y="524" class="mut" font-size="11" font-weight="400" text-anchor="start">diusulkan</text>
+<text x="344.5714285714286" y="539" class="mut" font-size="11" font-weight="400" text-anchor="start">Februari 2025</text>
+<path d="M515 306 L515 324" class="lna"/>
+<circle cx="515" cy="330" r="4" class="mka"/>
+<rect x="440.0" y="216" width="150" height="90" rx="6" class="acc"/>
+<text x="456.0" y="247" class="acct" font-size="14" font-weight="600" text-anchor="start">Omnibus I</text>
+<text x="456.0" y="262" class="mut" font-size="11" font-weight="400" text-anchor="start">rampung awal</text>
+<text x="456.0" y="277" class="mut" font-size="11" font-weight="400" text-anchor="start">2026; CSDDD dan</text>
+<text x="456.0" y="292" class="mut" font-size="11" font-weight="400" text-anchor="start">CSRD diubah</text>
+<path d="M580 336 L580 374" class="ln"/>
+<circle cx="580" cy="330" r="4" class="mk"/>
+<rect x="450.0" y="374" width="150" height="90" rx="6" class="box"/>
+<text x="466.0" y="405" class="ink" font-size="14" font-weight="600" text-anchor="start">27 Sep 2026</text>
+<text x="466.0" y="420" class="mut" font-size="11" font-weight="400" text-anchor="start">Directive</text>
+<text x="466.0" y="435" class="mut" font-size="11" font-weight="400" text-anchor="start">2024/825</text>
+<text x="466.0" y="450" class="mut" font-size="11" font-weight="400" text-anchor="start">diterapkan</text>
+<path d="M607 202 L607 324" class="ln"/>
+<circle cx="607" cy="330" r="4" class="mk"/>
+<rect x="532.8571428571429" y="112" width="150" height="90" rx="6" class="box"/>
+<text x="548.8571428571429" y="143" class="ink" font-size="14" font-weight="600" text-anchor="start">30 Des 2026</text>
+<text x="548.8571428571429" y="158" class="mut" font-size="11" font-weight="400" text-anchor="start">EUDR bagi</text>
+<text x="548.8571428571429" y="173" class="mut" font-size="11" font-weight="400" text-anchor="start">operator besar</text>
+<text x="548.8571428571429" y="188" class="mut" font-size="11" font-weight="400" text-anchor="start">dan menengah</text>
+<path d="M617 336 L617 374" class="ln"/>
+<circle cx="617" cy="330" r="4" class="mk"/>
+<rect x="608.1428571428571" y="374" width="150" height="90" rx="6" class="plain"/>
+<text x="624.1428571428571" y="405" class="ink" font-size="14" font-weight="600" text-anchor="start">1 Jan 2027</text>
+<text x="624.1428571428571" y="420" class="mut" font-size="11" font-weight="400" text-anchor="start">Indonesia: PSPK</text>
+<text x="624.1428571428571" y="435" class="mut" font-size="11" font-weight="400" text-anchor="start">berbasis IFRS S1</text>
+<text x="624.1428571428571" y="450" class="mut" font-size="11" font-weight="400" text-anchor="start">dan S2</text>
+<path d="M895 306 L895 324" class="lna"/>
+<circle cx="895" cy="330" r="4" class="mka"/>
+<rect x="786" y="231" width="150" height="75" rx="6" class="acc"/>
+<text x="802" y="262" class="acct" font-size="14" font-weight="600" text-anchor="start">26 Jul 2029</text>
+<text x="802" y="277" class="mut" font-size="11" font-weight="400" text-anchor="start">kepatuhan CSDDD</text>
+<text x="802" y="292" class="mut" font-size="11" font-weight="400" text-anchor="start">setelah Omnibus I</text>
+<rect x="42" y="342" width="36" height="16" class="bg"/>
+<text x="60.0" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2022</text>
+<rect x="153" y="342" width="36" height="16" class="bg"/>
+<text x="171.42857142857144" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2023</text>
+<rect x="264" y="342" width="36" height="16" class="bg"/>
+<text x="282.8571428571429" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2024</text>
+<rect x="376" y="342" width="36" height="16" class="bg"/>
+<text x="394.2857142857143" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2025</text>
+<rect x="487" y="342" width="36" height="16" class="bg"/>
+<text x="505.7142857142857" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2026</text>
+<rect x="599" y="342" width="36" height="16" class="bg"/>
+<text x="617.1428571428571" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2027</text>
+<rect x="710" y="342" width="36" height="16" class="bg"/>
+<text x="728.5714285714286" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2028</text>
+<rect x="822" y="342" width="36" height="16" class="bg"/>
+<text x="840.0" y="354" class="mut" font-size="12" font-weight="600" text-anchor="middle">2029</text>
+<text x="32" y="600" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Kotak hijau: paket Omnibus I dan akibatnya. Kotak putih: instrumen Indonesia, sebagai pembanding.</text>
+<text x="32" y="632" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 11 bagian 3.6 dan 11; tanggal Omnibus I menurut ringkasan Clifford Chance (Februari 2026).</text>
+</svg>

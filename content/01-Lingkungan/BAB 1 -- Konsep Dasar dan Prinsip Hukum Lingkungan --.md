@@ -41,7 +41,7 @@ Setelah mempelajari bab ini, mahasiswa mampu:
 - [ ] Menyebutkan empat belas asas Pasal 2 dan membedakan batang tubuh dari Penjelasannya.
 - [ ] Menunjukkan wujud asas pencemar membayar dalam Pasal 55, 82, dan 87.
 - [ ] Memetakan hak (Pasal 65 dan 66) serta kewajiban (Pasal 63, 67, 68, dan 70).
-- [ ] Menyatakan status UU 32/2009 per September 2026 dengan benar.
+- [ ] Menyatakan status UU 32/2009 per Desember 2026 dengan benar.
 
 ### 3. Deskripsi Singkat
 
@@ -61,7 +61,7 @@ Hampir setiap izin usaha kini terhubung dengan persetujuan lingkungan, dan hampi
 
 #### 1.1 Definisi dalam UU 32/2009
 
-Titik berangkatnya adalah [Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/uu-no-32-tahun-2009) (UU PPLH). Per September 2026 yang berlaku adalah UU 32/2009 sebagaimana diubah dengan [UU 6/2023](https://peraturan.go.id/id/uu-no-6-tahun-2023) (penetapan Perppu 2/2022 tentang Cipta Kerja). UU 11/2020, yang semula mengubah UU PPLH, telah dicabut oleh Perppu 2/2022 (Pasal 185), yang kemudian ditetapkan menjadi UU 6/2023, sehingga rujukan "sebagaimana diubah dengan UU 11/2020" tidak tepat lagi.
+Titik berangkatnya adalah [Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/uu-no-32-tahun-2009) (UU PPLH). Per Desember 2026 yang berlaku adalah UU 32/2009 sebagaimana diubah dengan [UU 6/2023](https://peraturan.go.id/id/uu-no-6-tahun-2023) (penetapan Perppu 2/2022 tentang Cipta Kerja). UU 11/2020, yang semula mengubah UU PPLH, telah dicabut oleh Perppu 2/2022 (Pasal 185), yang kemudian ditetapkan menjadi UU 6/2023, sehingga rujukan "sebagaimana diubah dengan UU 11/2020" tidak tepat lagi. Revisi menyeluruh UU 32/2009 sedang dibicarakan di DPR, tetapi sampai Desember 2026 belum ada naskah rancangan resmi yang dapat dikutip (lihat bagian 7).
 
 Pasal 1 angka 1 mendefinisikan **lingkungan hidup** sebagai:
 
@@ -76,6 +76,18 @@ Pasal 1 angka 2 mendefinisikan **perlindungan dan pengelolaan lingkungan hidup**
 Enam kegiatan di ujung definisi itu sekaligus menjadi peta isi buku ajar ini, dari perencanaan (Bab 3) sampai penegakan hukum (Bab 8).
 
 Pasal 1 angka 7 dan 8 mendefinisikan **daya dukung** (kemampuan lingkungan hidup untuk mendukung perikehidupan manusia, makhluk hidup lain, dan keseimbangan antarkeduanya) dan **daya tampung** (kemampuan lingkungan hidup untuk menyerap zat, energi, dan/atau komponen lain yang masuk atau dimasukkan ke dalamnya). Keterkaitannya dengan pencemaran dibahas dalam [[01-Lingkungan/Monograf/Bab II -- Definisi dan Dasar Hukum|Monograf, Bab II]].
+
+Kedua definisi itu tidak berhenti sebagai istilah. Pasal 12 menyatakan bahwa pemanfaatan sumber daya alam dilakukan berdasarkan rencana perlindungan dan pengelolaan lingkungan hidup (RPPLH), dan selama RPPLH belum tersusun, berdasarkan daya dukung dan daya tampung. Penetapannya dibagi menurut wilayah: Menteri untuk tingkat nasional dan pulau/kepulauan, gubernur untuk provinsi dan ekoregion lintas kabupaten/kota, serta bupati/wali kota untuk kabupaten/kota (Pasal 12 ayat (3)). Pasal 17 ayat (2) memberi akibat hukum yang tegas: apabila kajian lingkungan hidup strategis (KLHS) menyatakan daya dukung dan daya tampung sudah terlampaui, kebijakan, rencana, dan/atau program wajib diperbaiki, dan usaha atau kegiatan yang telah melampauinya "tidak diperbolehkan lagi". Peraturan pelaksananya kini [PP 26/2025](https://peraturan.go.id/id/pp-no-26-tahun-2025) tentang Perencanaan Perlindungan dan Pengelolaan Lingkungan Hidup, yang menuangkan hasil penyusunan daya dukung dan daya tampung ke dalam dokumen berstatus "terlampaui" atau "belum terlampaui" (Pasal 22) dan mewajibkan evaluasinya paling sedikit sekali setahun (Pasal 24). Gambar 1.2 merangkum alurnya.
+
+![Alur dari inventarisasi lingkungan hidup sampai izin, dengan titik uji daya dukung dan daya tampung](bab-01-daya-dukung-ke-izin.svg)
+
+*Gambar 1.2 — Daya dukung dan daya tampung dalam rantai keputusan: dari perencanaan (Pasal 5 dan 12) melalui KLHS (Pasal 15 sampai 17) ke persetujuan lingkungan, beserta tanggung jawab pidana pejabat (Pasal 111 dan 112).*
+
+> [!example] Dari ruang kelas: Daya dukung yang terlampaui, izin yang tetap terbit
+> Ketika kelas membahas sebuah laporan organisasi masyarakat sipil tentang daya dukung dan daya tampung di Sulawesi, pola yang muncul terasa janggal: wilayah yang dinilai sudah melampaui batasnya tetap menerima izin baru, dan izin yang dibatalkan dapat terbit lagi dalam bentuk lain. Dosen memakai pola itu untuk menunjukkan bahwa daya dukung bukan istilah ekologi semata. Ia adalah norma: Pasal 17 ayat (2) menyatakan kegiatan yang telah melampaui daya dukung dan daya tampung tidak diperbolehkan lagi. Pertanyaan hukumnya menjadi tajam. Apakah izin yang terbit setelah KLHS menyatakan batas terlampaui masih sah? Siapa yang dapat menggugatnya, dan ke pengadilan mana? Jawaban atas dua pertanyaan terakhir dibahas di [[01-Lingkungan/BAB 5 -- AMDAL dan Perizinan Lingkungan --|BAB 5]] dan [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]].
+
+> [!question]- Pertanyaan dari kelas: Kalau daya dukung sudah terlampaui, mengapa izin tetap terbit?
+> Ada tiga sebab yang perlu dipisahkan. Pertama, angka daya dukung dan daya tampung sering belum ditetapkan untuk wilayah yang bersangkutan, sehingga pejabat perizinan tidak memegang patokan yang mengikat; PP 26/2025 berusaha menutup celah ini dengan dokumen berstatus "terlampaui" atau "belum terlampaui" yang dievaluasi tiap tahun. Kedua, KLHS menilai kebijakan, rencana, dan program, bukan setiap izin. Rekomendasinya harus lebih dulu masuk ke rencana tata ruang dan dokumen lingkungan sebelum sampai ke meja pemberi izin. Ketiga, pengawasan lemah. Untuk sebab ketiga ini undang-undang mengancam pejabatnya sendiri: Pasal 111 UU 32/2009 sebagaimana diubah UU 6/2023 memidana pejabat yang menerbitkan Persetujuan Lingkungan tanpa Amdal atau UKL-UPL, dan Pasal 112 memidana pejabat yang dengan sengaja tidak melakukan pengawasan sehingga terjadi pencemaran atau kerusakan yang mengakibatkan hilangnya nyawa manusia. Pemberi izin tidak kebal, tetapi unsur kedua pasal itu sempit.
 
 #### 1.2 Ruang lingkup hukum lingkungan
 
@@ -188,6 +200,9 @@ Tiga pasal UU PPLH mewujudkannya menjadi kewajiban yang dapat dipaksakan.
 
 Satu asas, tiga jalur: administratif, perdata, dan jaminan keuangan. Jalur pidana juga tersedia ([[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]]), tetapi denda pidana masuk ke kas negara dan tidak dengan sendirinya membiayai pemulihan.
 
+> [!question]- Pertanyaan dari kelas: Kalau pencemar membayar, bolehkah mencemari asal sanggup membayar?
+> Tidak. Asas ini mengatur **siapa menanggung biaya**, bukan memberi izin untuk mencemari. Larangan tetap berdiri sendiri: baku mutu harus dipenuhi (Pasal 20), larangan dalam Pasal 69 tetap berlaku, dan pelanggarannya dapat berujung sanksi administratif sampai pidana. Pembayaran ganti rugi juga tidak menghapus kewajiban memulihkan; keduanya dapat dituntut sekaligus menurut Pasal 87. Cara berpikir "bayar lalu boleh" justru keliru membaca sejarah asas ini: OECD merumuskannya agar biaya pencegahan dan pengendalian masuk ke harga produk, sehingga mencemari menjadi pilihan yang mahal, bukan pilihan yang dapat dibeli. Yang mendekati gagasan "membayar untuk membuang" adalah instrumen ekonomi seperti retribusi atau pungutan atas pembuangan yang masih di bawah baku mutu, dan itu pun berlaku di dalam batas yang ditetapkan hukum.
+
 #### 4.3 Kasus penerapan
 
 **Lumpur Sidoarjo (PT Lapindo Brantas).** Beban dibagi antara perusahaan dan APBN melalui Perpres 14/2007, yang kemudian beberapa kali diubah. Dari sudut asas pencemar membayar, pembagian ini problematis karena sebagian biaya ditanggung publik. Penyebab semburan pun diperdebatkan, antara kesalahan pengeboran dan gempa bumi.
@@ -225,6 +240,12 @@ Rumusan Indonesia tidak mensyaratkan ancaman yang "serius atau tidak dapat dipul
 - **AMDAL wajib** untuk usaha atau kegiatan yang berdampak penting. Dampak dinilai **sebelum** kegiatan dimulai, bukan setelah kerusakan terjadi.
 - **Pemantauan lingkungan berkelanjutan** selama kegiatan berjalan, sehingga dampak yang tidak terduga dapat dideteksi lebih awal.
 - **Evaluasi perizinan secara berkala**, sehingga keputusan yang diambil dalam ketidakpastian dapat ditinjau ulang ketika pengetahuan bertambah.
+
+> [!example] Dari ruang kelas: Wajan antilengket dan harga menunggu kepastian
+> Untuk menunjukkan bahwa bahan kimia berbahaya ada dalam kehidupan sehari-hari, dosen membawa kelas ke dapur: lapisan antilengket pada wajan dan lapisan antiair pada jaket memakai kelompok bahan yang disebut PFAS. Bahan ini sangat sulit terurai dan dapat terakumulasi dalam tubuh. Ceritanya dikenal luas lewat film *Dark Waters* (2019), yang mengisahkan seorang pengacara yang menggugat produsen bahan kimia atas pencemaran air di sekitar pabriknya dan baru berhasil setelah sekitar dua dasawarsa. Pelajarannya bagi asas kehati-hatian: selama bukti dikumpulkan, bahan itu tetap diproduksi dan dipakai. Di tingkat internasional, PFOA, salah satu anggota PFAS, baru dimasukkan ke Annex A Konvensi Stockholm pada 2019, dan anggota lain menyusul, terakhir kelompok asam perfluorokarboksilat rantai panjang pada 2025. Dosen juga mencatat bahwa produk berlapis antilengket yang sudah mengelupas masih umum dipakai di rumah tangga Indonesia. Kehati-hatian bertanya: apakah kita harus menunggu sampai kerugiannya terbukti di pengadilan?
+
+> [!question]- Pertanyaan dari kelas: Apakah asas kehati-hatian berarti setiap bahan yang diragukan harus dilarang?
+> Tidak. Ketiga elemen Prinsip 15 harus dibaca bersama: ancamannya serius atau tidak dapat dipulihkan, ada ketidakpastian ilmiah, dan yang diminta adalah tindakan yang *cost-effective*. Tindakan itu dapat berupa pembatasan penggunaan, kewajiban pelabelan, pemantauan, atau penilaian bertahap seperti pada produk rekayasa genetik (bagian 5.3), bukan selalu larangan total. Yang dilarang oleh asas ini adalah sikap sebaliknya: menolak bertindak semata-mata karena buktinya belum lengkap. Dalam hukum Indonesia, pertanyaan "tindakan apa" dijawab oleh instrumen yang mengoperasionalkan asas itu, yaitu AMDAL, pemantauan, dan evaluasi perizinan; untuk bahan kimia, oleh daftar bahan berbahaya dan beracun dalam peraturan pelaksana (lihat [[01-Lingkungan/BAB 9 -- Hukum Lingkungan Internasional --|BAB 9]] bagian 6.2).
 
 #### 5.3 Studi kasus: organisme hasil rekayasa genetik
 
@@ -291,6 +312,15 @@ Pasal 70 UU PPLH menyatakan bahwa masyarakat memiliki hak dan kesempatan yang sa
 
 Ayat (3) menyebut tujuannya, antara lain meningkatkan kepedulian dan kemitraan, menumbuhkan ketanggapsegeraan masyarakat untuk melakukan pengawasan sosial, dan menjaga kearifan lokal. Perhatikan bahwa Pasal 70 dirumuskan sebagai **hak dan kesempatan**, bukan kewajiban yang dapat disanksi. Kewajiban yang mengikat setiap orang terdapat dalam Pasal 67.
 
+### 7. Perkembangan Terkini (per Desember 2026)
+
+Konsep dan asas dalam bab ini stabil, tetapi undang-undang yang memuatnya sedang bergerak. Empat perkembangan berikut perlu diketahui sebelum Saudara mengutip UU 32/2009 dalam tugas atau ujian.
+
+1. **Revisi UU 32/2009 dan usul penggabungan.** Pada 4 Februari 2026 Komisi XII DPR [mengusulkan agar RUU Perubahan Iklim digabung dengan revisi UU PPLH](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4). Sampai Desember 2026 belum ada naskah rancangan resmi yang dapat dikutip. Artinya, rumusan asas dan definisi dalam bab ini masih bersumber dari UU 32/2009 sebagaimana diubah UU 6/2023; jangan mengutip "UU PPLH baru" yang belum ada. Aspek iklimnya dibahas dalam [[06-PerubahanIklim/index|Hukum Perubahan Iklim]].
+2. **KUHP dan KUHAP baru berlaku.** [UU 1/2023](https://peraturan.go.id/id/uu-no-1-tahun-2023) tentang KUHP dan [UU 20/2025](https://peraturan.go.id/id/uu-no-20-tahun-2025) tentang KUHAP [mulai berlaku 2 Januari 2026](https://www.setneg.go.id/baca/index/kuhp_dan_kuhap_baru_resmi_berlaku_penegakan_hukum_di_indonesia_masuki_era_baru). Ketentuan pidana UU 32/2009 tetap berlaku, tetapi menurut Penjelasan Umum KUHP baru, aturan umum dalam Buku Kesatu menjadi pedoman pula bagi undang-undang di luar KUHP, kecuali undang-undang itu menentukan lain. Pembahasannya ada di [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]].
+3. **Peraturan pelaksana perencanaan.** [PP 26/2025](https://peraturan.go.id/id/pp-no-26-tahun-2025) tentang Perencanaan Perlindungan dan Pengelolaan Lingkungan Hidup, yang ditetapkan 5 Juni 2025, mengatur inventarisasi, ekoregion, RPPLH, serta penyusunan dan evaluasi daya dukung dan daya tampung. Konsep di bagian 1.1 kini punya prosedur penetapan yang dapat ditagih.
+4. **Pencemar membayar dalam perkara banjir Sumatra.** Pada 15 Januari 2026 kementerian lingkungan hidup [menggugat enam perusahaan](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan) dengan nilai keseluruhan sekitar Rp4,84 triliun atas kerusakan yang dikaitkan dengan banjir di Sumatra Utara. Pada Agustus 2026 [dua perusahaan memilih berdamai dan empat lainnya lanjut ke pembuktian](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang). Belum ada putusan. Bagi bab ini, perkara itu adalah contoh hidup bagian 4: ukuran keberhasilannya bukan besarnya angka gugatan, melainkan apakah biaya pemulihan benar-benar dibayar pencemar dan lingkungan benar-benar dipulihkan. Pertanggungjawabannya dibahas di [[01-Lingkungan/BAB 7 -- Tanggung Jawab Mutlak --|BAB 7]].
+
 ---
 
 ## C. PENUTUP
@@ -298,7 +328,7 @@ Ayat (3) menyebut tujuannya, antara lain meningkatkan kepedulian dan kemitraan, 
 ### 1. Rangkuman
 
 1. Lingkungan hidup (Pasal 1 angka 1 UU PPLH) mencakup ruang, benda, daya, keadaan, dan makhluk hidup, **termasuk manusia dan perilakunya**. Hukum lingkungan berbeda dari hukum SDA yang sektoral, tetapi keduanya berlaku bersamaan pada kegiatan yang sama.
-2. Per September 2026, yang berlaku adalah UU 32/2009 sebagaimana diubah dengan UU 6/2023; UU 11/2020 telah dicabut.
+2. Per Desember 2026, yang berlaku adalah UU 32/2009 sebagaimana diubah dengan UU 6/2023; UU 11/2020 telah dicabut. Revisinya sedang dibicarakan di DPR, tetapi belum ada naskah rancangan resmi. Daya dukung dan daya tampung (Pasal 1 angka 7 dan 8) adalah norma: bila KLHS menyatakannya terlampaui, rencana wajib diperbaiki dan kegiatan yang melampauinya tidak diperbolehkan lagi (Pasal 17 ayat (2)); prosedur penetapannya kini diatur PP 26/2025.
 3. Pembangunan berkelanjutan memadukan ekonomi, sosial, dan lingkungan, dengan keadilan antargenerasi dan intragenerasi (Pasal 28H ayat (1) UUD 1945; Pasal 1 angka 3, Penjelasan Pasal 2 huruf a, b, g, dan Pasal 3 huruf f UU PPLH).
 4. Pasal 2 memuat empat belas asas; isinya dirumuskan dalam **Penjelasan** Pasal 2.
 5. Pencemar membayar diwujudkan melalui pemulihan (Pasal 82), ganti rugi (Pasal 87), dan dana penjaminan yang disetor di muka (Pasal 55). Kehati-hatian diwujudkan antara lain melalui AMDAL, pemantauan, dan evaluasi perizinan.
@@ -311,6 +341,8 @@ Ayat (3) menyebut tujuannya, antara lain meningkatkan kepedulian dan kemitraan, 
 3. Dalam situasi apa asas kehati-hatian dapat membatasi kegiatan ekonomi? Apa batas yang diberikan Prinsip 15 Deklarasi Rio agar asas ini tidak dipakai sewenang-wenang?
 4. Seorang mahasiswa menulis dalam makalahnya: "Pasal 2 huruf j UU 32/2009 menyatakan bahwa pencemar wajib menanggung biaya pemulihan." Apa yang kurang tepat dari kutipan itu, dan mengapa hal itu penting?
 5. Seorang warga dilaporkan ke polisi dengan tuduhan pencemaran nama baik setelah mengunggah video limbah pabrik di sungai desanya. Analisis perlindungan yang tersedia baginya berdasarkan Pasal 65 dan Pasal 66 UU PPLH beserta Putusan MK 119/PUU-XXIII/2025.
+6. KLHS sebuah kabupaten menyatakan daya tampung sungainya sudah terlampaui, tetapi bupati tetap menerbitkan persetujuan lingkungan bagi pabrik baru di hulu sungai itu. Susun argumen untuk menggugat keputusan tersebut dengan merujuk Pasal 12, 15, dan 17 UU PPLH serta PP 26/2025. Apakah Pasal 111 atau Pasal 112 dapat dikenakan kepada pejabatnya? Periksa unsur masing-masing.
+7. Dalam gugatan negara atas banjir di Sumatra Utara (2026), dua perusahaan memilih berdamai dan membayar. Dari sudut asas pencemar membayar, apa kelebihan perdamaian dibandingkan putusan, dan apa risikonya bagi pemulihan lingkungan?
 
 ### 3. Studi Kasus: PT Kallista Alam dan Rawa Tripa
 
@@ -335,6 +367,8 @@ Ayat (3) menyebut tujuannya, antara lain meningkatkan kepedulian dan kemitraan, 
 - UU 4/1982 dan UU 23/1997 — keduanya Tidak Berlaku (lihat tautan di Bagian B.1.3).
 - UU 21/2004 (Protokol Cartagena) dan PP 21/2005 (Keamanan Hayati Produk Rekayasa Genetik).
 - [PP 22/2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/pp-no-22-tahun-2021) — peraturan pelaksana utama UU PPLH.
+- [PP 26/2025 tentang Perencanaan Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/pp-no-26-tahun-2025) — RPPLH serta daya dukung dan daya tampung.
+- [UU 1/2023 tentang Kitab Undang-Undang Hukum Pidana](https://peraturan.go.id/id/uu-no-1-tahun-2023) dan [UU 20/2025 tentang Kitab Undang-Undang Hukum Acara Pidana](https://peraturan.go.id/id/uu-no-20-tahun-2025), keduanya berlaku sejak 2 Januari 2026.
 - Perpres 14/2007 tentang Badan Penanggulangan Lumpur Sidoarjo (Pasal 15); Perpres 111/2022 tentang Pelaksanaan Pencapaian TPB.
 - Putusan MK Nomor 119/PUU-XXIII/2025 (Penjelasan Pasal 66 UU 32/2009).
 - Putusan PN Meulaboh Nomor 12/Pdt.G/2012/PN.Mbo; Putusan MA Nomor 651 K/Pdt/2015; Putusan MA Nomor 1 PK/Pdt/2017 (PT Kallista Alam).
@@ -349,6 +383,14 @@ Ayat (3) menyebut tujuannya, antara lain meningkatkan kepedulian dan kemitraan, 
 - Betahita. (2019). [Eksekusi Lelang Aset PT Kallista Alam Masih Jalan di Tempat](https://www.betahita.id/berita/7353/eksekusi-lelang-aset-pt-kallista-alam-masih-jalan-di-tempat).
 - Betahita. (2023). [Cicilan Ganti Rugi Karhutla PT Kallista Alam Menuai Kritik](https://betahita.id/news/detail/9312/cicilan-ganti-rugi-karhutla-pt-kallista-alam-menuai-kritik.html).
 - Rujukan regulasi lengkap: [[01-Lingkungan/Referensi/Indeks-Regulasi-Lingkungan|Indeks Regulasi Lingkungan]] dan [[01-Lingkungan/Referensi/Panduan-Navigasi-Regulasi|Panduan Navigasi Regulasi]].
+- Hukumonline. (2026). [Komisi XII DPR Usul RUU Perubahan Iklim dan RUU PPLH Digabung](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4).
+- Katadata. (2026). [Gugatan Ganti Rugi Bencana Sumatra: Dua Perusahaan Berdamai, Empat Lanjut Sidang](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Komisi Eropa. (2000). [*Communication from the Commission on the precautionary principle*, COM(2000) 1](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52000DC0001). Menelusuri asal-usul asas kehati-hatian dari deklarasi Laut Utara sampai Prinsip 15 Rio, dan memberi pedoman kapan asas itu boleh dipakai; pendamping yang baik untuk bagian 5.
+- Komisi Hukum Internasional PBB. (2001). [*Draft Articles on Prevention of Transboundary Harm from Hazardous Activities, with commentaries*](https://legal.un.org/ilc/texts/instruments/english/commentaries/9_7_2001.pdf). Komentarnya menjelaskan asal-usul asas pencemar membayar dari OECD 1972 dan kaitannya dengan kewajiban mencegah; berguna untuk memahami status hukum asas di bagian 4.
+- Mahkamah Antar-Amerika untuk Hak Asasi Manusia. (2025). [Ringkasan Opini Penasihat OC-32/25, *Climate Emergency and Human Rights*](https://www.corteidh.or.cr/docs/opiniones/resumen_seriea_32_en.pdf). Dalam naskah lengkapnya, Mahkamah menyebut kehati-hatian dan pencemar membayar sebagai prinsip yang sudah mapan dalam hukum lingkungan internasional; ringkasan resmi ini cukup untuk melihat asas bab ini dipakai pengadilan regional di luar Indonesia.
 
 ### 5. Tautan Terkait
 

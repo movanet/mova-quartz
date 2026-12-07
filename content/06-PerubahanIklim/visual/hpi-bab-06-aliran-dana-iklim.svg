@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 740" width="960" height="740" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Aliran dana iklim ke Indonesia</title>
+<desc id="d">Tiga kolom. Sumber: negara maju, APBN, swasta dan investor. Saluran: Green Climate Fund, GEF dan Small Grants Programme, Adaptation Fund, FRLD, kerja sama bilateral seperti JETP, dan BPDLH. Penerima di Indonesia: PT SMI, kementerian dan pemerintah daerah, organisasi masyarakat, dan pelaku usaha.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="740" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Aliran dana iklim ke Indonesia</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Uang iklim jarang berpindah langsung dari sumber ke penerima. Ia melewati saluran yang masing-masing punya pintu, kunci, dan aturan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">pertanggungjawaban sendiri.</text>
+<text x="32" y="120" class="mut" font-size="11.5" font-weight="600" text-anchor="start">SUMBER DANA</text>
+<text x="336" y="120" class="mut" font-size="11.5" font-weight="600" text-anchor="start">SALURAN</text>
+<text x="696" y="120" class="mut" font-size="11.5" font-weight="600" text-anchor="start">PENERIMA DI INDONESIA</text>
+<path d="M264 184.0 L300 184.0" class="ln"/>
+<path d="M264 401.0 L300 401.0" class="ln"/>
+<path d="M264 618.0 L300 618.0" class="ln"/>
+<path d="M300 184.0 L300 618.0" class="ln"/>
+<path d="M300 176.0 L336 176.0" class="ln" marker-end="url(#h)"/>
+<path d="M300 266.0 L336 266.0" class="ln" marker-end="url(#h)"/>
+<path d="M300 356.0 L336 356.0" class="ln" marker-end="url(#h)"/>
+<path d="M300 446.0 L336 446.0" class="ln" marker-end="url(#h)"/>
+<path d="M300 536.0 L336 536.0" class="ln" marker-end="url(#h)"/>
+<path d="M300 626.0 L336 626.0" class="ln" marker-end="url(#h)"/>
+<path d="M624 176.0 L660 176.0" class="ln"/>
+<path d="M624 266.0 L660 266.0" class="ln"/>
+<path d="M624 356.0 L660 356.0" class="ln"/>
+<path d="M624 446.0 L660 446.0" class="ln"/>
+<path d="M624 536.0 L660 536.0" class="ln"/>
+<path d="M624 626.0 L660 626.0" class="lna"/>
+<path d="M660 176.0 L660 626.0" class="ln"/>
+<path d="M660 176.0 L696 176.0" class="ln" marker-end="url(#h)"/>
+<path d="M660 322.66666666666663 L696 322.66666666666663" class="ln" marker-end="url(#h)"/>
+<path d="M660 479.33333333333326 L696 479.33333333333326" class="ln" marker-end="url(#h)"/>
+<path d="M660 625.9999999999999 L696 625.9999999999999" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="136" width="232" height="96" rx="6" class="box"/>
+<text x="48" y="167" class="ink" font-size="14" font-weight="600" text-anchor="start">Negara maju</text>
+<text x="48" y="184" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 9 ayat (1) Persetujuan</text>
+<text x="48" y="201" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Paris: wajib menyediakan</text>
+<text x="48" y="218" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pendanaan.</text>
+<rect x="32" y="361.0" width="232" height="80" rx="6" class="box"/>
+<text x="48" y="392.0" class="ink" font-size="14" font-weight="600" text-anchor="start">APBN</text>
+<text x="48" y="409.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dilacak dengan Climate Budget</text>
+<text x="48" y="426.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tagging.</text>
+<rect x="32" y="570.0" width="232" height="96" rx="6" class="box"/>
+<text x="48" y="601.0" class="ink" font-size="14" font-weight="600" text-anchor="start">Swasta dan investor</text>
+<text x="48" y="618.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Obligasi hijau, kredit</text>
+<text x="48" y="635.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">perbankan, pembelian kredit</text>
+<text x="48" y="652.0" class="ink" font-size="12.5" font-weight="400" text-anchor="start">karbon.</text>
+<rect x="336" y="136" width="288" height="80" rx="6" class="box"/>
+<text x="352" y="167" class="ink" font-size="14" font-weight="600" text-anchor="start">Green Climate Fund</text>
+<text x="352" y="184" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Terbesar; akses melalui entitas</text>
+<text x="352" y="201" class="ink" font-size="12.5" font-weight="400" text-anchor="start">terakreditasi.</text>
+<rect x="336" y="226" width="288" height="80" rx="6" class="box"/>
+<text x="352" y="257" class="ink" font-size="14" font-weight="600" text-anchor="start">GEF dan Small Grants Programme</text>
+<text x="352" y="274" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Hibah kecil bagi organisasi</text>
+<text x="352" y="291" class="ink" font-size="12.5" font-weight="400" text-anchor="start">masyarakat.</text>
+<rect x="336" y="316" width="288" height="80" rx="6" class="box"/>
+<text x="352" y="347" class="ink" font-size="14" font-weight="600" text-anchor="start">Adaptation Fund</text>
+<text x="352" y="364" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pionir akses langsung; menerima bagian</text>
+<text x="352" y="381" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hasil Pasal 6.4.</text>
+<rect x="336" y="406" width="288" height="80" rx="6" class="box"/>
+<text x="352" y="437" class="ink" font-size="14" font-weight="600" text-anchor="start">FRLD (loss and damage)</text>
+<text x="352" y="454" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Hibah pertama untuk satu bencana:</text>
+<text x="352" y="471" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Nepal, Oktober 2026.</text>
+<rect x="336" y="496" width="288" height="80" rx="6" class="box"/>
+<text x="352" y="527" class="ink" font-size="14" font-weight="600" text-anchor="start">Bilateral</text>
+<text x="352" y="544" class="ink" font-size="12.5" font-weight="400" text-anchor="start">JETP, JCM, pembayaran berbasis</text>
+<text x="352" y="561" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kinerja.</text>
+<rect x="336" y="586" width="288" height="80" rx="6" class="acc"/>
+<text x="352" y="617" class="acct" font-size="14" font-weight="600" text-anchor="start">BPDLH</text>
+<text x="352" y="634" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Penghimpun dan penyalur dana</text>
+<text x="352" y="651" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lingkungan hidup di dalam negeri.</text>
+<rect x="696" y="136" width="232" height="80" rx="6" class="box"/>
+<text x="712" y="167" class="ink" font-size="14" font-weight="600" text-anchor="start">PT SMI</text>
+<text x="712" y="184" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Entitas terakreditasi</text>
+<text x="712" y="201" class="ink" font-size="12.5" font-weight="400" text-anchor="start">nasional GCF.</text>
+<rect x="696" y="272.66666666666663" width="232" height="100" rx="6" class="box"/>
+<text x="712" y="303.66666666666663" class="ink" font-size="14" font-weight="600" text-anchor="start">Kementerian dan</text>
+<text x="712" y="322.66666666666663" class="ink" font-size="14" font-weight="600" text-anchor="start">pemerintah daerah</text>
+<text x="712" y="339.66666666666663" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Program mitigasi dan</text>
+<text x="712" y="356.66666666666663" class="ink" font-size="12.5" font-weight="400" text-anchor="start">adaptasi.</text>
+<rect x="696" y="429.33333333333326" width="232" height="100" rx="6" class="box"/>
+<text x="712" y="460.33333333333326" class="ink" font-size="14" font-weight="600" text-anchor="start">Organisasi masyarakat</text>
+<text x="712" y="479.33333333333326" class="ink" font-size="14" font-weight="600" text-anchor="start">dan komunitas</text>
+<text x="712" y="496.33333333333326" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Melalui hibah kecil dan</text>
+<text x="712" y="513.3333333333333" class="ink" font-size="12.5" font-weight="400" text-anchor="start">proposal ke BPDLH.</text>
+<rect x="696" y="585.9999999999999" width="232" height="80" rx="6" class="box"/>
+<text x="712" y="616.9999999999999" class="ink" font-size="14" font-weight="600" text-anchor="start">Pelaku usaha</text>
+<text x="712" y="633.9999999999999" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Proyek energi terbarukan dan</text>
+<text x="712" y="650.9999999999999" class="ink" font-size="12.5" font-weight="400" text-anchor="start">proyek karbon.</text>
+<text x="32" y="696" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Setiap panah adalah hubungan hukum tersendiri: siapa boleh mengajukan, melalui siapa, dan dengan syarat fidusia apa.</text>
+<text x="32" y="720" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 6 bagian 1, 2, dan 5; Persetujuan Paris Pasal 9; GCF (2026); Carbon Brief, hasil COP31; Republica (FRLD, Oktober 2026).</text>
+</svg>

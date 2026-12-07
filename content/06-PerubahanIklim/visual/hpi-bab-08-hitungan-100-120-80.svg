@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 574" width="960" height="574" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Perdagangan emisi dalam angka: 100, 120, dan 80</title>
+<desc id="d">Grafik batang dua pabrik dengan garis batas 100 ton. Pabrik A melepas 120 ton, 20 ton di atas batas. Pabrik B melepas 80 ton, menyisakan 20 ton. Panah menunjukkan B menjual 20 ton kepada A. Panel kanan menguraikan langkah: batas 100 ton, A butuh 120 dan B memakai 80, A membeli 20 ton seharga Rp600.000 dengan harga rekaan, dan emisi bersama tetap 200 ton.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="574" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Perdagangan emisi dalam angka: 100, 120, dan 80</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Dua pabrik, satu batas yang sama. Pabrik yang melampaui batas membeli jatah yang tidak dipakai pabrik lain; batas total tidak</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">berubah.</text>
+<text x="32" y="120" class="mut" font-size="11.5" font-weight="600" text-anchor="start">EMISI SETAHUN (TON CO2e)</text>
+<line x1="48" y1="452" x2="520" y2="452" class="axis"/>
+<text x="40" y="456.0" class="mut" font-size="11" font-weight="400" text-anchor="end">0</text>
+<text x="40" y="356.0" class="mut" font-size="11" font-weight="400" text-anchor="end">50</text>
+<text x="40" y="256.0" class="mut" font-size="11" font-weight="400" text-anchor="end">100</text>
+<text x="40" y="156.0" class="mut" font-size="11" font-weight="400" text-anchor="end">150</text>
+<line x1="56" y1="252" x2="520" y2="252" class="lna dash"/>
+<text x="516" y="244.0" class="acct" font-size="12" font-weight="600" text-anchor="end">Batas (kuota) 100 ton per pabrik</text>
+<rect x="96" y="252" width="120" height="200" rx="4" class="box"/>
+<rect x="96" y="212" width="120" height="40" rx="4" class="accsolid"/>
+<text x="156.0" y="238.0" class="onacc" font-size="13" font-weight="600" text-anchor="middle">+20 ton</text>
+<text x="156.0" y="202.0" class="ink" font-size="14" font-weight="600" text-anchor="middle">120 ton</text>
+<text x="156.0" y="474" class="ink" font-size="13" font-weight="600" text-anchor="middle">Pabrik A</text>
+<rect x="312" y="292" width="120" height="160" rx="4" class="box"/>
+<rect x="312" y="252" width="120" height="40" rx="4" class="acc dash"/>
+<text x="372.0" y="277.0" class="acct" font-size="11.5" font-weight="600" text-anchor="middle">20 ton tak terpakai</text>
+<text x="372.0" y="322.0" class="ink" font-size="14" font-weight="600" text-anchor="middle">80 ton</text>
+<text x="372.0" y="474" class="ink" font-size="13" font-weight="600" text-anchor="middle">Pabrik B</text>
+<text x="156" y="492" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">produksi naik</text>
+<text x="372" y="492" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">pasang panel surya</text>
+<path d="M312 272.0 L220 232.0" class="lna" marker-end="url(#ha)"/>
+<text x="266" y="212.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">B jual 20 ton ke A</text>
+<rect x="584" y="112" width="344" height="96" rx="6" class="box"/>
+<text x="600" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 1</text>
+<text x="600" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Negara memberi batas</text>
+<text x="600" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">A dan B masing-masing 100 ton. Batas bersama:</text>
+<text x="600" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">200 ton.</text>
+<rect x="584" y="218" width="344" height="80" rx="6" class="box"/>
+<text x="600" y="245" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 2</text>
+<text x="600" y="264" class="ink" font-size="14" font-weight="600" text-anchor="start">A melampaui, B berhemat</text>
+<text x="600" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">A butuh 120 ton; B hanya memakai 80 ton.</text>
+<rect x="584" y="308" width="344" height="80" rx="6" class="acc"/>
+<text x="600" y="335" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH 3</text>
+<text x="600" y="354" class="acct" font-size="14" font-weight="600" text-anchor="start">A membeli 20 ton dari B</text>
+<text x="600" y="371" class="ink" font-size="12.5" font-weight="400" text-anchor="start">20 x Rp30.000 (harga rekaan) = Rp600.000.</text>
+<rect x="584" y="398" width="344" height="128" rx="6" class="box"/>
+<text x="600" y="425" class="mut" font-size="11" font-weight="600" text-anchor="start">HASILNYA</text>
+<text x="600" y="444" class="ink" font-size="14" font-weight="600" text-anchor="start">Emisi bersama tetap 200 ton</text>
+<text x="600" y="461" class="ink" font-size="12.5" font-weight="400" text-anchor="start">120 + 80 = 200. Yang diperjualbelikan adalah</text>
+<text x="600" y="478" class="ink" font-size="12.5" font-weight="400" text-anchor="start">efisiensi B. Bila A tetap melampaui batas,</text>
+<text x="600" y="495" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 63 ayat (3) Perpres 110/2025 mewajibkan</text>
+<text x="600" y="512" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pajak karbon.</text>
+<text x="32" y="554" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 8 bagian 1.2 (contoh dari kelas); Perpres 110/2025 Pasal 62 dan 63; UU 7/2021 Pasal 13. Harga per ton adalah angka rekaan.</text>
+</svg>

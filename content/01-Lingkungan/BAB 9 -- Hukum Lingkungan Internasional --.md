@@ -42,6 +42,7 @@ Setelah mempelajari bab ini, mahasiswa mampu:
 - [ ] Dapat menyebutkan instrumen pengesahan Konvensi Basel, Stockholm, Minamata, CBD, CITES, dan AATHP.
 - [ ] Dapat menjelaskan mengapa pengesahan sebuah konvensi belum berarti konvensi itu dilaksanakan.
 - [ ] Dapat menerapkan kaidah Trail Smelter pada persoalan kabut asap lintas batas.
+- [ ] Dapat membedakan penandatanganan, ratifikasi, aksesi, reservasi, dan deklarasi, serta menjelaskan kewajiban yang tetap melekat pada negara bukan pihak.
 
 ### 3. Deskripsi Singkat
 
@@ -62,6 +63,37 @@ Banyak ketentuan UU 32/2009 bukan lahir di Senayan, melainkan diadopsi dari doku
 Hukum internasional tidak memiliki parlemen dunia. Kewajiban negara lahir dari **perjanjian internasional** (konvensi, protokol), yang hanya mengikat negara pihak; dari **hukum kebiasaan internasional**, yaitu praktik umum negara yang diyakini sebagai kewajiban hukum dan mengikat semua negara; dan dari **prinsip hukum umum**.
 
 Di sampingnya ada dokumen yang tidak mengikat, seperti deklarasi konferensi dan rencana aksi, yang disebut *soft law*. Ia sering menjadi benih kewajiban: sebuah prinsip dideklarasikan, diulang, dimasukkan ke perjanjian, lalu diakui pengadilan sebagai kebiasaan. Deklarasi Stockholm dan Rio adalah contoh terpentingnya. Karena itu, ketika sebuah prinsip disebut "berlaku", selalu tanyakan: berlaku sebagai perjanjian, sebagai kebiasaan, atau sebagai rumusan undang-undang nasional?
+
+#### 1.1 Negara bukan pihak: tidak terikat perjanjian, tetap terikat kebiasaan
+
+Perbedaan sumber kewajiban itu menjawab pertanyaan yang sering muncul: apakah negara yang tidak menjadi pihak sebuah konvensi bebas dari kewajiban lingkungan? Contoh yang paling mudah diperiksa adalah Konvensi Stockholm tentang pencemar organik persisten. Menurut [daftar status di UN Treaty Collection](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-15&chapter=27&clang=_en), Amerika Serikat menandatanganinya pada 23 Mei 2001, hari yang sama dengan Indonesia, tetapi sampai Desember 2026 tidak pernah meratifikasinya. Indonesia meratifikasinya pada 28 September 2009.
+
+Jawabannya bertingkat. Pertama, sebuah perjanjian tidak menimbulkan kewajiban atau hak bagi negara ketiga tanpa persetujuannya (Pasal 34 [Konvensi Wina 1969 tentang Hukum Perjanjian](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf)). Amerika Serikat tidak wajib menghapus bahan yang tercantum dalam Annex A, dan tidak wajib menyusun rencana implementasi nasional. Kedua, ketentuan sebuah perjanjian tetap dapat mengikat negara ketiga apabila ketentuan itu juga telah menjadi hukum kebiasaan internasional (Pasal 38). Larangan menggunakan wilayah sendiri untuk merugikan lingkungan negara lain adalah kebiasaan semacam itu. Akarnya arbitrase Trail Smelter (bagian 4.1), dan Mahkamah Internasional menyebut prinsip pencegahan sebagai aturan kebiasaan dalam perkara Pulp Mills (bagian 4.3). Ketiga, yang tidak otomatis menjadi kebiasaan adalah rincian teknis konvensi: daftar bahan, tenggat penghapusan, dan kewajiban pelaporan. Sebagian bahan dalam daftar Stockholm baru ditambahkan sejak 2009, terlalu baru untuk dianggap sudah mengendap dalam praktik umum negara.
+
+Kesimpulannya, negara bukan pihak tidak boleh memproduksi bahan berbahaya lalu membiarkannya mencemari sungai, laut, atau udara negara lain. Yang tidak dapat dituntut darinya adalah kewajiban teknis yang hanya lahir dari konvensi.
+
+> [!example] Dari ruang kelas: Apakah ada standar ganda?
+> Ketika daftar negara pihak Konvensi Stockholm ditayangkan di kelas, muncul pertanyaan tajam: bila negara besar boleh tidak ikut, bukankah hukum lingkungan internasional hanya mengikat negara menengah dan berkembang, sementara negara maju seolah punya hak veto? Dosen menjawab dalam dua langkah. Secara hukum perjanjian, negara yang tidak menjadi pihak memang tidak terikat oleh konvensi itu. Namun tidak terikat konvensi tidak sama dengan bebas meracuni tetangga, sebab larangan merugikan negara lain sudah menjadi hukum kebiasaan sejak Trail Smelter. Perdebatan yang tersisa adalah ketentuan Stockholm mana yang sudah menjadi kebiasaan; menurut dosen tentu tidak semuanya, karena banyak bahan dalam daftarnya masih baru. Keberatan mahasiswa itu tetap layak dicatat: kewajiban teknis yang paling konkret memang hanya mengikat negara yang bersedia bergabung, dan di situlah hukum lingkungan internasional bergantung pada kemauan politik.
+
+#### 1.2 Tanda tangan, ratifikasi, aksesi, reservasi, dan deklarasi
+
+Laman status perjanjian di UN Treaty Collection memuat kolom dengan istilah yang sering disalahpahami. Konvensi Wina 1969 menyatakan bahwa ratifikasi, penerimaan (*acceptance*), persetujuan (*approval*), dan aksesi adalah perbuatan internasional yang dengannya sebuah negara menyatakan persetujuannya untuk terikat (Pasal 2 ayat (1) huruf b). Perbedaan di antara keempatnya bukan soal ikut atau tidaknya negara dalam perundingan sejak awal, melainkan soal urutan dan prosedur.
+
+| Istilah | Artinya | Contoh |
+|---|---|---|
+| Penandatanganan | Persetujuan awal atas naskah. Negara belum terikat, tetapi wajib tidak menggagalkan maksud dan tujuan perjanjian sampai ia menyatakan tidak akan menjadi pihak (Pasal 18) | Indonesia menandatangani Konvensi Stockholm pada 23 Mei 2001 |
+| Ratifikasi, penerimaan, persetujuan | Pernyataan terikat oleh negara yang sudah menandatangani. Ketiga nama ini dipakai sesuai tradisi konstitusional masing-masing negara | Indonesia meratifikasi Konvensi Stockholm pada 28 September 2009, dengan UU 19/2009 sebagai dasar nasionalnya |
+| Aksesi | Pernyataan terikat oleh negara yang tidak menandatangani, biasanya setelah masa penandatanganan ditutup. Akibat hukumnya sama dengan ratifikasi | Indonesia mengaksesi Konvensi Basel pada 1993 (bagian 6.1) |
+| Reservasi | Pernyataan sepihak untuk mengecualikan atau mengubah akibat hukum ketentuan tertentu terhadap negara itu (Pasal 2 ayat (1) huruf d) | Dilarang sama sekali oleh Pasal 27 Konvensi Stockholm |
+| Deklarasi | Pernyataan sikap, atau pilihan prosedur bila perjanjian mengizinkannya | Deklarasi berdasarkan Pasal 25 ayat (4) Konvensi Stockholm |
+
+Kolom deklarasi Konvensi Stockholm penting bagi Indonesia. Menurut Pasal 22 ayat (3) dan ayat (4), amandemen Annex A, B, atau C berlaku bagi semua pihak satu tahun setelah pemberitahuan penyimpan, kecuali bagi pihak yang dalam tenggat itu menyatakan tidak dapat menerimanya. Pasal 25 ayat (4) memberi jalan lain: sebuah negara dapat menyatakan bahwa setiap amandemen ketiga lampiran itu baru berlaku baginya setelah ia meratifikasinya secara tersendiri. Banyak negara membuat deklarasi tersebut, misalnya Argentina, Bangladesh, dan Kanada. Indonesia tidak membuatnya. Akibatnya, setiap penambahan bahan dalam Annex A mengikat Indonesia secara otomatis tanpa undang-undang baru, dan inilah sebabnya instrumen nasional selalu tertinggal (bagian 5.2 dan 6.2).
+
+> [!question]- Pertanyaan dari kelas: Apakah tanda tangan sudah mengikat Indonesia?
+> Belum. Penandatanganan hanya menyatakan persetujuan atas naskah. Indonesia baru terikat setelah menyerahkan instrumen ratifikasi atau aksesi kepada penyimpan perjanjian, dan di dalam negeri langkah itu didahului undang-undang atau peraturan presiden pengesahan menurut UU 24/2000. Selama masa antara tanda tangan dan ratifikasi, Pasal 18 Konvensi Wina 1969 hanya meminta negara penanda tangan tidak menggagalkan maksud dan tujuan perjanjian. Untuk Konvensi Stockholm, masa itu berlangsung delapan tahun: dari 23 Mei 2001 sampai 28 September 2009.
+
+> [!question]- Pertanyaan dari kelas: Mengapa Amerika Serikat tidak terikat Konvensi Stockholm tetapi tetap tidak boleh merugikan negara lain?
+> Karena kedua kewajiban itu berasal dari sumber yang berbeda. Kewajiban menghapus bahan dalam Annex A lahir dari perjanjian, dan perjanjian hanya mengikat pihaknya (Pasal 34 Konvensi Wina 1969). Larangan merugikan lingkungan negara lain lahir dari hukum kebiasaan, yang mengikat semua negara tanpa perlu persetujuan khusus. Bila pencemaran dari wilayah sebuah negara bukan pihak menimbulkan kerugian serius di negara lain, negara yang dirugikan berpijak pada kebiasaan itu, bukan pada Konvensi Stockholm. Kesulitannya ada pada forum: sengketa antarnegara memerlukan persetujuan kedua negara atas yurisdiksi pengadilan (bagian 4.4).
 
 ### 2. Dari Stockholm 1972 ke UU 32/2009
 
@@ -177,6 +209,30 @@ Uruguay mengizinkan pembangunan pabrik pulp di tepi Sungai Uruguay yang menjadi 
 
 Ketiga perkara ini dapat dirangkai menjadi satu pelajaran: Trail Smelter menetapkan larangan merugikan, Gabčíkovo menunjukkan batas dalil lingkungan sebagai alasan melanggar perjanjian, dan Pulp Mills menurunkan larangan itu menjadi kewajiban prosedural yang konkret. Kumpulan perkara internasional lain, termasuk yang berkaitan dengan iklim, tersedia di [[06-PerubahanIklim/Daftar-Pustaka|daftar pustaka Hukum Perubahan Iklim]].
 
+#### 4.4 Gugatan perdata lintas negara dan sengketa antarnegara
+
+Ketiga perkara di atas adalah sengketa **antarnegara**. Korban pencemaran lintas batas yang perorangan tidak dapat memakai jalur itu: hanya negara yang dapat menjadi pihak dalam perkara sengketa di Mahkamah Internasional (Pasal 34 ayat (1) [Statuta Mahkamah Internasional](https://www.icj-cij.org/statute)). Karena itu, ada dua jalur yang harus dibedakan.
+
+| | Sengketa antarnegara | Gugatan perdata |
+|---|---|---|
+| Penggugat | Negara yang dirugikan | Orang, kelompok warga, atau organisasi |
+| Tergugat | Negara asal pencemaran | Perusahaan pencemar (kadang juga pejabat) |
+| Forum | Mahkamah Internasional, arbitrase, atau forum yang ditunjuk perjanjian | Pengadilan nasional, di negara tempat kerugian terjadi atau di negara asal perusahaan |
+| Dasar | Perjanjian dan hukum kebiasaan internasional, termasuk larangan merugikan | Hukum perdata nasional: perbuatan melawan hukum atau tanggung jawab mutlak |
+| Syarat masuk | Kedua negara harus menerima yurisdiksi forum | Pengadilan harus berwenang atas tergugat dan perkara |
+
+Syarat masuk pada jalur antarnegara sering dilupakan. Mahkamah Internasional hanya berwenang bila negara-negara yang bersengketa menerimanya, melalui perjanjian khusus untuk perkara itu, klausul penyelesaian sengketa dalam sebuah perjanjian, atau deklarasi penerimaan yurisdiksi wajib berdasarkan Pasal 36 ayat (2) Statuta. Banyak negara tidak pernah membuat deklarasi semacam itu. Konvensi Stockholm sendiri hanya mewajibkan perundingan atau cara damai lain; arbitrase dan Mahkamah Internasional baru wajib bila kedua pihak sama-sama menyatakan menerimanya (Pasal 18).
+
+Pelepasan air olahan dari PLTN Fukushima Daiichi ke laut, yang dimulai Jepang pada 24 Agustus 2023 setelah tinjauan Badan Tenaga Atom Internasional (IAEA) pada Juli 2023, menunjukkan perbedaan kedua jalur. Bila sebuah negara tetangga berpendapat lautnya dirugikan, ia harus lebih dulu menemukan forum yang diterima kedua negara sebelum dapat berargumen dengan prinsip *no harm*. Sebaliknya, nelayan atau konsumen yang dirugikan menggugat operator PLTN di pengadilan Jepang menurut hukum perdata Jepang, yang untuk kerugian nuklir lazim memakai tanggung jawab mutlak (lihat [[01-Lingkungan/BAB 7 -- Tanggung Jawab Mutlak --|BAB 7]]).
+
+Jalur perdata juga dapat ditempuh melintasi batas negara. Warga Pulau Pari menggugat Holcim, perusahaan semen yang berkantor pusat di Swiss, di pengadilan Swiss atas kontribusinya terhadap perubahan iklim; perkembangannya dibahas dalam [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|Hukum Perubahan Iklim BAB 16]]. Pilihan forum seperti ini bergantung pada dua hal: perusahaan itu memiliki kantor pusat atau aset di negara yang pengadilannya bersedia memeriksa perkara, dan ada pihak yang sanggup membiayai perkara yang panjang.
+
+> [!example] Dari ruang kelas: Siapa yang dapat menggugat atas air Fukushima?
+> Pertanyaan tentang pelepasan air Fukushima muncul di kelas ketika membahas tanggung jawab mutlak. Dosen memisahkan dua pertanyaan. Bila hasil laut tercemar dan sebuah negara merasa dirugikan, persoalannya masuk hukum internasional publik karena pihaknya negara. Bila warga Jepang sendiri menderita karena mengonsumsi hasil laut yang tercemar, gugatannya diajukan ke pengadilan Jepang dengan tanggung jawab mutlak, karena kegiatan nuklir tergolong sangat berbahaya. Pembedaan itu tepat, dengan satu catatan: menyebut sebuah negara "dapat menuntut ke Mahkamah Internasional" belum menjawab apa-apa sebelum kita memeriksa apakah kedua negara menerima yurisdiksi Mahkamah. Pertanyaan apakah pelepasan itu sesuai standar keselamatan IAEA adalah pertanyaan lain lagi, yang menyangkut standar teknis, bukan forum.
+
+> [!question]- Pertanyaan dari kelas: Mengapa warga Pulau Pari menggugat di Swiss, bukan di Mahkamah Internasional?
+> Karena Mahkamah Internasional hanya memeriksa sengketa antarnegara, sedangkan warga Pulau Pari adalah perorangan dan pihak yang mereka gugat adalah perusahaan. Jalur yang tersedia bagi mereka adalah gugatan perdata di pengadilan nasional. Mereka memilih pengadilan Swiss karena Holcim berkantor pusat di sana, sehingga pengadilan Swiss berwenang atas tergugat dan putusannya dapat dilaksanakan terhadap perusahaan itu.
+
 ### 5. Dari Perjanjian Internasional ke Hukum Nasional
 
 #### 5.1 Tahap-tahap transformasi
@@ -198,7 +254,7 @@ Kerumitannya bertambah karena beberapa konvensi mengizinkan lampirannya diubah o
 
 ### 6. Perjanjian Lingkungan Multilateral yang Mengikat Indonesia
 
-Perjanjian lingkungan multilateral (*multilateral environmental agreement*, MEA) adalah perjanjian lingkungan dengan banyak negara pihak. Tabel berikut memuat enam MEA yang dibahas dalam bab ini, ditambah MARPOL yang menjadi bahan edisi sebelumnya. Status per September 2026.
+Perjanjian lingkungan multilateral (*multilateral environmental agreement*, MEA) adalah perjanjian lingkungan dengan banyak negara pihak. Tabel berikut memuat enam MEA yang dibahas dalam bab ini, ditambah MARPOL yang menjadi bahan edisi sebelumnya. Status per Desember 2026. Perjanjian lain yang juga mengikat Indonesia dirangkum dalam bagian 6.8.
 
 | Perjanjian | Pokok pengaturan | Instrumen pengesahan Indonesia | Pelaksanaan utama |
 |---|---|---|---|
@@ -265,7 +321,7 @@ Berbeda dengan Basel, tuas CITES benar-benar ditarik: Pasal XIII memungkinkan Ko
 
 *ASEAN Agreement on Transboundary Haze Pollution* ditandatangani pada 10 Juni 2002 dan berlaku sejak 25 November 2003. Indonesia, sumber utama asap, baru mengesahkannya dengan UU 26/2014, dua belas tahun kemudian. [Naskah perjanjiannya](https://asean.org/wp-content/uploads/2021/01/ASEANAgreementonTransboundaryHazePollution-1.pdf) menarik untuk dibaca dengan kacamata bab ini. Pasal 3 mengulang Prinsip 21 Stockholm tentang kedaulatan. Pasal 4 memuat kewajiban dengan kata *shall*, dan Pasal 9 mewajibkan kebijakan pembukaan lahan tanpa bakar (*zero burning*). Namun Pasal 27 menyerahkan penyelesaian sengketa kepada konsultasi atau negosiasi secara damai, dan tidak ada klausul ganti rugi.
 
-Pusat koordinasi asap ASEAN (ACC THPC) sering disebut beroperasi sejak 2023. Itu keliru: perjanjian pendiriannya baru ditandatangani 27 Mei 2025, dan menurut [pemberitaan Antara](https://en.antaranews.com/news/413276/indonesia-serves-as-asean-haze-control-hub-through-accthpc) pusat itu baru beroperasi setelah semua pihak meratifikasi. Singapura sendiri memiliki *Transboundary Haze Pollution Act* 2014 yang menjangkau pelaku di luar wilayahnya, tetapi pada 2015 hanya menerbitkan *Preventive Measures Notice* dan belum pernah menuntut. Di tingkat nasional, larangan membuka lahan dengan cara membakar terdapat dalam Pasal 69 ayat (1) huruf h UU 32/2009. Hukum karhutla dibahas lebih lanjut di [[01-Lingkungan/Lanjutan/BAB 4 -- Kebakaran Hutan dan Lahan --|Lanjutan BAB 4]].
+Pusat koordinasi asap ASEAN (ACC THPC) sering disebut beroperasi sejak 2023. Itu keliru: perjanjian pendiriannya baru ditandatangani 27 Mei 2025, dan menurut [pemberitaan Antara](https://en.antaranews.com/news/413276/indonesia-serves-as-asean-haze-control-hub-through-accthpc) pusat itu baru beroperasi setelah semua pihak meratifikasi. Singapura sendiri memiliki *Transboundary Haze Pollution Act* 2014 yang menjangkau pelaku di luar wilayahnya, tetapi pada 2015 hanya menerbitkan *Preventive Measures Notice*. Undang-undang itu dipakai lagi pada Oktober 2026: Badan Lingkungan Nasional Singapura (NEA) mengirim pemberitahuan berdasarkan Pasal 10 kepada sepuluh perusahaan yang berkedudukan di Singapura untuk meminta dokumen dan informasi tentang lokasi konsesi dan upaya pencegahan kebakaran, serta pemberitahuan tindakan pencegahan berdasarkan Pasal 9 kepada sepuluh perusahaan di Indonesia atas kebakaran di Sumatra dan Kalimantan ([Mothership, Oktober 2026](https://mothership.sg/2026/10/nea-legal-notice-transboundary-haze-sg-companies/)). Sampai Desember 2026 belum ada penuntutan yang diberitakan. Di tingkat nasional, larangan membuka lahan dengan cara membakar terdapat dalam Pasal 69 ayat (1) huruf h UU 32/2009. Hukum karhutla dibahas lebih lanjut di [[01-Lingkungan/Lanjutan/BAB 4 -- Kebakaran Hutan dan Lahan --|Lanjutan BAB 4]].
 
 #### 6.7 MARPOL 73/78
 
@@ -282,6 +338,33 @@ Pusat koordinasi asap ASEAN (ACC THPC) sering disebut beroperasi sejak 2023. Itu
 
 Hanya Annex I dan II yang otomatis mengikat; Annex III-VI harus diterima tersendiri. Indonesia mengesahkan MARPOL beserta Annex I-II dengan Keppres 46/1986, lalu Annex III-VI dengan Perpres 29/2012; PP 21/2010 tentang Perlindungan Lingkungan Maritim adalah peraturan pelaksananya, bukan instrumen ratifikasi. Pengawasannya dijalankan Direktorat Jenderal Perhubungan Laut, termasuk melalui *port state control* terhadap kapal asing.
 
+#### 6.8 Protokol, amandemen, dan perjanjian lain
+
+Sebuah konvensi jarang berdiri sendiri. Ia diperluas dengan protokol (perjanjian tambahan yang hanya mengikat pihak yang meratifikasinya) atau diubah dengan amandemen, dan setiap protokol atau amandemen itu memerlukan pengesahan tersendiri. Tabel berikut memuat enam instrumen yang sering dirujuk dalam bab-bab buku ini.
+
+| Instrumen (tahun diadopsi) | Pokok pengaturan | Instrumen pengesahan Indonesia |
+|---|---|---|
+| Konvensi Rotterdam (1998) | Persetujuan atas dasar informasi awal untuk bahan kimia dan pestisida berbahaya tertentu dalam perdagangan internasional | [UU 10/2013](https://peraturan.go.id/id/uu-no-10-tahun-2013) |
+| Amandemen Larangan Konvensi Basel (1995) | Larangan ekspor limbah berbahaya dari negara OECD, Uni Eropa, dan Liechtenstein ke negara lain | [Perpres 47/2005](https://peraturan.go.id/id/perpres-no-47-tahun-2005) |
+| Protokol Cartagena (2000), protokol CBD | Keamanan hayati: perpindahan lintas batas organisme hasil modifikasi | [UU 21/2004](https://peraturan.go.id/id/uu-no-21-tahun-2004) |
+| Protokol Nagoya (2010), protokol CBD | Akses pada sumber daya genetik dan pembagian keuntungan yang adil | [UU 11/2013](https://peraturan.go.id/id/uu-no-11-tahun-2013) |
+| Amandemen Kigali atas Protokol Montreal (2016) | Pengurangan bertahap hidrofluorokarbon (HFC) | [Perpres 129/2022](https://peraturan.go.id/id/perpres-no-129-tahun-2022) |
+| Persetujuan BBNJ (2023) | Keanekaragaman hayati laut di luar yurisdiksi nasional | [Perpres 67/2025](https://peraturan.go.id/id/perpres-no-67-tahun-2025) |
+
+Dua pola terlihat. Pertama, instrumen pengesahan berganti-ganti antara undang-undang dan peraturan presiden, juga untuk perjanjian yang sama-sama bertema lingkungan; bandingkan dengan Pasal 10 UU 24/2000 yang dibahas dalam bagian 5.1. Kedua, jarak antara adopsi di tingkat internasional dan pengesahan oleh Indonesia sangat beragam, dari dua tahun sampai lebih dari satu dasawarsa. Gambar 9.2 memperlihatkan jarak itu untuk tiga belas perjanjian dalam bab ini.
+
+![Jarak antara tahun adopsi perjanjian lingkungan dan tahun instrumen pengesahan Indonesia untuk tiga belas perjanjian](bab-09-status-traktat-indonesia.svg)
+
+*Gambar 9.2 — Dari adopsi ke pengesahan. Titik kosong menandai tahun perjanjian diadopsi, titik penuh tahun instrumen pengesahan Indonesia; bentuk titik penuh membedakan undang-undang dari keputusan atau peraturan presiden. Untuk MARPOL dipakai tahun Protokol 1978.*
+
+### 7. Perkembangan Terkini (per Desember 2026)
+
+1. **Persetujuan BBNJ berlaku.** Persetujuan tentang keanekaragaman hayati laut di luar yurisdiksi nasional mulai berlaku pada 17 Januari 2026 ([laman resmi PBB](https://www.un.org/bbnjagreement/en)). Di dalam negeri, Indonesia mengesahkannya dengan Perpres 67/2025. Persetujuan ini membuka rezim baru bagi laut lepas, termasuk kawasan konservasi laut dan analisis dampak lingkungan untuk kegiatan di luar yurisdiksi nasional.
+2. **Daftar Stockholm bertambah lagi, dan Indonesia terikat otomatis.** Amandemen Annex A hasil COP-12, yang diberitahukan penyimpan pada 9 Oktober 2025, dinyatakan berlaku melalui notifikasi penyimpan tanggal 14 Oktober 2026 (C.N.433.2026, tercatat dalam [laman status UN Treaty Collection](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-15&chapter=27&clang=_en)). Karena Indonesia tidak membuat deklarasi berdasarkan Pasal 25 ayat (4), amandemen itu mengikat tanpa undang-undang baru, sementara peraturan pelaksananya belum menyesuaikan (bagian 1.2 dan 6.2).
+3. **Perjanjian plastik belum selesai.** Putaran perundingan INC-5.2 di Jenewa pada Agustus 2025 berakhir tanpa naskah yang disepakati. Menurut [laman UNEP](https://www.unep.org/about-un-environment/inc-plastic-pollution), putaran berikutnya, INC-5.4, dijadwalkan 14 sampai 23 Maret 2027 di Nairobi.
+4. **Singapura kembali memakai undang-undang asapnya.** Pada Oktober 2026 NEA mengirim pemberitahuan berdasarkan Pasal 9 dan Pasal 10 *Transboundary Haze Pollution Act* kepada dua puluh perusahaan, sepuluh di Indonesia dan sepuluh di Singapura (bagian 6.6). Belum ada penuntutan yang diberitakan.
+5. **Karhutla 2026 meluas.** Menurut data SiPongi yang dikutip [Kompas](https://lestari.kompas.com/read/2026/10/03/093745086/luas-karhutla-2026-melonjak-perbaikan-tata-kelola-lahan-dan-gambut-jadi), luas kebakaran hutan dan lahan Januari sampai Juli 2026 mencapai 202.004,30 hektare, naik 69 persen dibanding periode yang sama pada 2025. Angka ini menjadi latar pemberitahuan Singapura di atas dan menguji lagi kewajiban Indonesia menurut AATHP.
+
 ---
 
 ## C. PENUTUP
@@ -294,6 +377,8 @@ Pencegahan menangani risiko yang diketahui, kehati-hatian risiko yang belum past
 
 Indonesia terikat oleh Basel (Keppres 61/1993), Stockholm (UU 19/2009), Minamata (UU 11/2017), CBD (UU 5/1994), CITES (Keppres 43/1978), AATHP (UU 26/2014), dan MARPOL (Keppres 46/1986). Mengesahkan sebuah konvensi berbeda dengan melaksanakannya: pelaksanaan menuntut peraturan yang menerjemahkan kewajiban menjadi parameter, dan lampiran konvensi dapat berubah tanpa undang-undang nasional diubah.
 
+Negara yang tidak menjadi pihak sebuah konvensi tidak terikat kewajiban teknisnya, tetapi tetap terikat larangan merugikan negara lain sebagai hukum kebiasaan. Korban perorangan tidak dapat membawa perkara ke Mahkamah Internasional; jalurnya adalah gugatan perdata di pengadilan nasional, sedangkan sengketa antarnegara selalu bergantung pada persetujuan negara atas yurisdiksi forum.
+
 ### 2. Latihan / Soal Diskusi
 
 1. Jelaskan perbedaan prinsip pencegahan dan prinsip kehati-hatian. Berikan satu contoh kegiatan di Indonesia untuk masing-masing.
@@ -301,16 +386,18 @@ Indonesia terikat oleh Basel (Keppres 61/1993), Stockholm (UU 19/2009), Minamata
 3. Mengapa Konvensi Basel dan CITES disahkan dengan keputusan presiden, sedangkan Konvensi Stockholm dan Minamata disahkan dengan undang-undang?
 4. Perpres 21/2019 menetapkan penghapusan merkuri di PESK pada 2025. Tenggat itu sudah lewat. Apakah Indonesia melanggar Konvensi Minamata? Susun argumen kedua belah pihak.
 5. Terapkan kaidah Trail Smelter pada kabut asap 2015. Unsur apa yang paling sulit dibuktikan oleh negara tetangga?
+6. Sebuah negara yang tidak menjadi pihak Konvensi Stockholm mengizinkan pabrik di dekat perbatasan memproduksi bahan yang tercantum dalam Annex A, dan bahan itu terbukti mencemari sungai negara tetangganya. Kewajiban apa yang dapat didalilkan negara tetangga, dari sumber hukum apa, dan di forum mana sengketa itu dapat diperiksa?
+7. Seorang nelayan Indonesia berpendapat tangkapannya merosot karena pencemaran dari sebuah fasilitas industri di negara lain. Bandingkan dua jalan yang tersedia: meminta pemerintah Indonesia menempuh sengketa antarnegara, atau menggugat perusahaannya sendiri. Apa syarat masing-masing jalan, dan mana yang lebih realistis?
 
 ### 3. Studi Kasus: Kabut Asap 2015 dan Batas Hukum Regional
 
-Pada 2015, kebakaran hutan dan lahan di Indonesia menghasilkan kabut asap yang menyebar ke Singapura dan Malaysia. Indonesia sudah menjadi pihak AATHP melalui UU 26/2014. Singapura, dengan *Transboundary Haze Pollution Act* 2014, mengirim *Preventive Measures Notice* kepada beberapa perusahaan, tetapi tidak pernah menuntut satu pun. Penolakan Indonesia atas tawaran bantuan pemadaman tidak melanggar AATHP. Di dalam negeri, pemerintah menggugat sejumlah perusahaan secara perdata atas kebakaran di konsesi mereka.
+Pada 2015, kebakaran hutan dan lahan di Indonesia menghasilkan kabut asap yang menyebar ke Singapura dan Malaysia. Indonesia sudah menjadi pihak AATHP melalui UU 26/2014. Singapura, dengan *Transboundary Haze Pollution Act* 2014, mengirim *Preventive Measures Notice* kepada beberapa perusahaan, tetapi tidak menuntut satu pun. Pada Oktober 2026 Singapura kembali mengirim pemberitahuan serupa kepada sepuluh perusahaan di Indonesia, disertai permintaan informasi kepada sepuluh perusahaan yang berkedudukan di Singapura (bagian 6.6). Penolakan Indonesia atas tawaran bantuan pemadaman tidak melanggar AATHP. Di dalam negeri, pemerintah menggugat sejumlah perusahaan secara perdata atas kebakaran di konsesi mereka.
 
 Pertanyaan analisis:
 
 1. Kewajiban apa dalam AATHP yang relevan dengan peristiwa ini, dan apa yang dapat dilakukan negara pihak lain bila kewajiban itu dilanggar?
 2. Bandingkan Pasal 27 AATHP dengan kaidah Trail Smelter. Mengapa negara-negara ASEAN memilih penyelesaian sengketa melalui konsultasi?
-3. Undang-undang Singapura menjangkau pelaku di luar wilayahnya. Hambatan apa, baik hukum maupun praktis, yang membuatnya belum pernah dipakai untuk menuntut?
+3. Undang-undang Singapura menjangkau pelaku di luar wilayahnya. Hambatan apa, baik hukum maupun praktis, yang membuatnya belum pernah dipakai untuk menuntut? Mengapa pada 2026 Singapura juga menyasar perusahaan yang berkedudukan di wilayahnya sendiri?
 4. Apakah gugatan perdata pemerintah Indonesia terhadap perusahaan dapat dipandang sebagai pelaksanaan kewajiban internasional Indonesia? Jelaskan.
 
 ### 4. Daftar Pustaka
@@ -324,7 +411,12 @@ Pertanyaan analisis:
 - *Pulp Mills on the River Uruguay (Argentina v. Uruguay)*, Judgment, I.C.J. Reports 2010.
 - Keputusan COP CBD 15/4, *Kunming-Montreal Global Biodiversity Framework* (2022).
 - Peraturan nasional (tautan di dalam teks): UU 4/1982; PP 29/1986; UU 23/1997; UU 32/2009 sebagaimana diubah dengan UU 6/2023; [UU 24/2000](https://peraturan.go.id/id/uu-no-24-tahun-2000); UU 18/2008; PP 8/1999; PP 21/2010; PP 22/2021; Perpres 21/2019; Permendag 20/2021.
-- Instrumen pengesahan: Keppres 61/1993 (Basel); UU 19/2009 (Stockholm POPs); UU 11/2017 (Minamata); UU 5/1994 (CBD); Keppres 43/1978 (CITES); UU 26/2014 (AATHP); Keppres 46/1986 dan Perpres 29/2012 (MARPOL).
+- Instrumen pengesahan: Keppres 61/1993 (Basel); UU 19/2009 (Stockholm POPs); UU 11/2017 (Minamata); UU 5/1994 (CBD); Keppres 43/1978 (CITES); UU 26/2014 (AATHP); Keppres 46/1986 dan Perpres 29/2012 (MARPOL); UU 10/2013 (Rotterdam); Perpres 47/2005 (Amandemen Larangan Basel); UU 21/2004 (Cartagena); UU 11/2013 (Nagoya); Perpres 129/2022 (Kigali); Perpres 67/2025 (BBNJ).
+- [Konvensi Wina 1969 tentang Hukum Perjanjian](https://legal.un.org/ilc/texts/instruments/english/conventions/1_1_1969.pdf) (*Vienna Convention on the Law of Treaties*).
+- [Statuta Mahkamah Internasional](https://www.icj-cij.org/statute).
+- [Naskah Konvensi Stockholm tentang Pencemar Organik Persisten](https://www.pops.int/TheConvention/Overview/TextoftheConvention/tabid/2232/Default.aspx), terutama Pasal 18, 22, 25, dan 27.
+- UN Treaty Collection. [Status Konvensi Stockholm, Bab XXVII butir 15](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-15&chapter=27&clang=_en).
+- [*Agreement under the United Nations Convention on the Law of the Sea on the Conservation and Sustainable Use of Marine Biological Diversity of Areas beyond National Jurisdiction*](https://www.un.org/bbnjagreement/en) (2023).
 
 **Sumber Sekunder**
 
@@ -332,6 +424,15 @@ Pertanyaan analisis:
 - Birnie, Patricia, Boyle, Alan & Redgwell, Catherine. (2009). *International Law and the Environment*. Edisi ke-3. Oxford: Oxford University Press.
 - Mayer, Benoit. (2018). [*The International Law on Climate Change*](https://doi.org/10.1017/9781108304368). Cambridge: Cambridge University Press. (Rujukan untuk mata kuliah Hukum Perubahan Iklim.)
 - World Commission on Environment and Development. (1987). *Our Common Future*. Oxford: Oxford University Press.
+- Kompas. (2026, 3 Oktober). [Luas Karhutla 2026 Melonjak, Perbaikan Tata Kelola Lahan dan Gambut Jadi Sorotan](https://lestari.kompas.com/read/2026/10/03/093745086/luas-karhutla-2026-melonjak-perbaikan-tata-kelola-lahan-dan-gambut-jadi).
+- Mothership. (2026, Oktober). [NEA serves legal notices to 10 S'pore-based companies over possible transboundary haze link](https://mothership.sg/2026/10/nea-legal-notice-transboundary-haze-sg-companies/).
+- UNEP. [Intergovernmental Negotiating Committee on Plastic Pollution](https://www.unep.org/about-un-environment/inc-plastic-pollution).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- International Law Commission. (2001). [*Draft Articles on Prevention of Transboundary Harm from Hazardous Activities, with commentaries*](https://legal.un.org/ilc/texts/instruments/english/commentaries/9_7_2001.pdf). Rumusan resmi kewajiban pencegahan, notifikasi, dan konsultasi yang menjadi jembatan antara Trail Smelter dan Pulp Mills; komentarnya menjelaskan makna *due diligence* pasal demi pasal.
+- Devlaeminck, David J. (2024). [Perspectives and Prospects for International Water Law in the ASEAN Region: Is There an ASEAN Way to Transboundary Water Cooperation Under International Law?](https://doi.org/10.1177/18681034241262802) *Journal of Current Southeast Asian Affairs*. Membantu memahami mengapa negara ASEAN memilih konsultasi daripada ajudikasi, persoalan yang sama dengan Pasal 27 AATHP.
+- Dudayev, Rayhan & Fadhillah, Fajri. [Southeast Asian States' Position in Global Plastics Treaty Negotiation: A Case of Maladministration?](https://consumer.org.my/?p=60738) Bacaan pendek tentang posisi negara Asia Tenggara, termasuk Indonesia, dalam perundingan perjanjian plastik; berguna untuk menilai butir 3 Perkembangan Terkini.
 
 ### 5. Tautan Terkait
 

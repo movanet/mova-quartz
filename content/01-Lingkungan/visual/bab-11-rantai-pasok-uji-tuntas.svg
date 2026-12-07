@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 659" width="960" height="659" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Uji tuntas menelusuri rantai pasok dari pasar ke tambang</title>
+<desc id="d">Rantai lima simpul dari tambang bijih, smelter, prekursor dan sel baterai, produsen kendaraan di UE, hingga pembeli dan investor, dengan risiko pada setiap simpul hulu. Rentang di atas menandai rantai kegiatan yang wajib diperiksa produsen UE. Di bawah, lima langkah uji tuntas CSDDD dan catatan tentang BHRRC.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="659" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Uji tuntas menelusuri rantai pasok dari pasar ke tambang</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Contoh rantai baterai kendaraan listrik. Kewajiban hukumnya melekat pada perusahaan besar di UE, tetapi yang diperiksa adalah</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">kegiatan mitranya di hulu, termasuk di Indonesia.</text>
+<rect x="32" y="176" width="164" height="92" rx="6" class="box"/>
+<text x="48" y="207" class="ink" font-size="14" font-weight="600" text-anchor="start">Tambang bijih</text>
+<text x="48" y="222" class="mut" font-size="11" font-weight="400" text-anchor="start">Indonesia</text>
+<rect x="32" y="294" width="164" height="96" rx="6" class="plain"/>
+<text x="48" y="321" class="mut" font-size="11" font-weight="600" text-anchor="start">RISIKO</text>
+<text x="48" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Deforestasi, tanah</text>
+<text x="48" y="355" class="ink" font-size="12.5" font-weight="400" text-anchor="start">adat dan tenurial,</text>
+<text x="48" y="372" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sedimen ke pesisir</text>
+<path d="M114.0 270 L114.0 290" class="ln dash"/>
+<path d="M198 215 L213 215" class="ln" marker-end="url(#h)"/>
+<rect x="215" y="176" width="164" height="92" rx="6" class="box"/>
+<text x="231" y="207" class="ink" font-size="14" font-weight="600" text-anchor="start">Smelter dan</text>
+<text x="231" y="226" class="ink" font-size="14" font-weight="600" text-anchor="start">pengolahan</text>
+<text x="231" y="241" class="mut" font-size="11" font-weight="400" text-anchor="start">Indonesia</text>
+<rect x="215" y="294" width="164" height="96" rx="6" class="plain"/>
+<text x="231" y="321" class="mut" font-size="11" font-weight="600" text-anchor="start">RISIKO</text>
+<text x="231" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tailing, air</text>
+<text x="231" y="355" class="ink" font-size="12.5" font-weight="400" text-anchor="start">limbah, emisi, K3</text>
+<path d="M297.0 270 L297.0 290" class="ln dash"/>
+<path d="M381 215 L396 215" class="ln" marker-end="url(#h)"/>
+<rect x="398" y="176" width="164" height="92" rx="6" class="box"/>
+<text x="414" y="207" class="ink" font-size="14" font-weight="600" text-anchor="start">Prekursor dan</text>
+<text x="414" y="226" class="ink" font-size="14" font-weight="600" text-anchor="start">sel baterai</text>
+<text x="414" y="241" class="mut" font-size="11" font-weight="400" text-anchor="start">Indonesia atau</text>
+<text x="414" y="256" class="mut" font-size="11" font-weight="400" text-anchor="start">negara ketiga</text>
+<rect x="398" y="294" width="164" height="96" rx="6" class="plain"/>
+<text x="414" y="321" class="mut" font-size="11" font-weight="600" text-anchor="start">RISIKO</text>
+<text x="414" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Bahan kimia, limbah</text>
+<text x="414" y="355" class="ink" font-size="12.5" font-weight="400" text-anchor="start">B3, kerja paksa</text>
+<path d="M480.0 270 L480.0 290" class="ln dash"/>
+<path d="M564 215 L579 215" class="ln" marker-end="url(#h)"/>
+<rect x="581" y="176" width="164" height="92" rx="6" class="acc"/>
+<text x="597" y="207" class="acct" font-size="14" font-weight="600" text-anchor="start">Produsen</text>
+<text x="597" y="226" class="acct" font-size="14" font-weight="600" text-anchor="start">kendaraan</text>
+<text x="597" y="241" class="mut" font-size="11" font-weight="400" text-anchor="start">Perusahaan besar di</text>
+<text x="597" y="256" class="mut" font-size="11" font-weight="400" text-anchor="start">UE</text>
+<rect x="581" y="294" width="164" height="96" rx="6" class="plain"/>
+<text x="597" y="321" class="mut" font-size="11" font-weight="600" text-anchor="start">KEWAJIBAN</text>
+<text x="597" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Wajib uji tuntas</text>
+<text x="597" y="355" class="ink" font-size="12.5" font-weight="400" text-anchor="start">atas rantai</text>
+<text x="597" y="372" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kegiatannya</text>
+<path d="M663.0 270 L663.0 290" class="ln dash"/>
+<path d="M747 215 L762 215" class="ln" marker-end="url(#h)"/>
+<rect x="764" y="176" width="164" height="92" rx="6" class="box"/>
+<text x="780" y="207" class="ink" font-size="14" font-weight="600" text-anchor="start">Pembeli dan</text>
+<text x="780" y="226" class="ink" font-size="14" font-weight="600" text-anchor="start">investor</text>
+<text x="780" y="241" class="mut" font-size="11" font-weight="400" text-anchor="start">Pasar UE</text>
+<rect x="764" y="294" width="164" height="96" rx="6" class="plain"/>
+<text x="780" y="321" class="mut" font-size="11" font-weight="600" text-anchor="start">PERAN</text>
+<text x="780" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Membaca laporan</text>
+<text x="780" y="355" class="ink" font-size="12.5" font-weight="400" text-anchor="start">keberlanjutan</text>
+<path d="M846.0 270 L846.0 290" class="ln dash"/>
+<path d="M48 156 L48 144 L546 144 L546 156" class="lna"/>
+<text x="48" y="134" class="acct" font-size="12" font-weight="600" text-anchor="start">Rantai kegiatan yang wajib diperiksa produsen di UE menurut CSDDD</text>
+<path d="M663 172 Q543 120 420 146" class="lna dash" marker-end="url(#ha)"/>
+<text x="32" y="436" class="mut" font-size="11" font-weight="600" text-anchor="start">LANGKAH UJI TUNTAS (CSDDD)</text>
+<rect x="32" y="448" width="164" height="58" rx="6" class="acc"/>
+<text x="48" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Identifikasi dan</text>
+<text x="48" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">nilai dampak</text>
+<path d="M198 477 L213 477" class="ln" marker-end="url(#h)"/>
+<rect x="215" y="448" width="164" height="58" rx="6" class="box"/>
+<text x="231" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Cegah, dan hentikan</text>
+<text x="231" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang sudah terjadi</text>
+<path d="M381 477 L396 477" class="ln" marker-end="url(#h)"/>
+<rect x="398" y="448" width="164" height="58" rx="6" class="box"/>
+<text x="414" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pulihkan kerugian</text>
+<path d="M564 477 L579 477" class="ln" marker-end="url(#h)"/>
+<rect x="581" y="448" width="164" height="58" rx="6" class="box"/>
+<text x="597" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Sediakan pengaduan</text>
+<text x="597" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan pantau</text>
+<path d="M747 477 L762 477" class="ln" marker-end="url(#h)"/>
+<rect x="764" y="448" width="164" height="58" rx="6" class="box"/>
+<text x="780" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Laporkan kepada</text>
+<text x="780" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">publik</text>
+<rect x="32" y="526" width="896" height="77" rx="6" class="plain"/>
+<text x="48" y="555" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Di luar kewajiban hukum itu, BHRRC menyediakan saluran publik: tuduhan dari masyarakat sipil dikirim kepada perusahaan, dan</text>
+<text x="48" y="572" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jawaban atau ketiadaan jawabannya dicatat terbuka. Ambang perusahaan yang terkena CSDDD dipersempit oleh paket Omnibus I; lihat</text>
+<text x="48" y="589" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Gambar 11.3.</text>
+<text x="32" y="639" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 11 bagian 3.6 dan 3.7; Directive (EU) 2024/1760.</text>
+</svg>

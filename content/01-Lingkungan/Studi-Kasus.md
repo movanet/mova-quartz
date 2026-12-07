@@ -384,20 +384,18 @@ KELEBIHAN BEBAN = 86.400 - 12.960 = 73.440 kg BOD/hari
 
 ## Referensi
 
-> [!info] Cross-Vault Links
-> Dokumen lengkap tersedia di vault `regulationvault`. Lihat [[01-Lingkungan/Referensi/Panduan-Navigasi-Regulasi|Daftar Lengkap Cross-Vault Links]]
+> [!info] Teks peraturan
+> Teks resmi peraturan yang dirujuk dapat dibaca di [peraturan.go.id](https://peraturan.go.id). Lihat juga [[01-Lingkungan/Referensi/Panduan-Navigasi-Regulasi|Panduan Navigasi Regulasi]].
 
 ### Regulasi Terkait Studi Kasus
 
 **Citarum Harum:**
 - Perpres 15/2018 tentang Percepatan Pengendalian DAS Citarum
 - PP 82/2001 tentang Pengelolaan Kualitas Air (Kelas Air)
-- Path: `regulationvault/05_ACTIVE/PP/2001/PP_82_2001/`
 
 **Baku Mutu untuk Analisis Kasus:**
 - PermenLHK 5/2014 - Baku Mutu Air Limbah (48 Lampiran)
 - PermenLHK 68/2016 - Baku Mutu Air Limbah Domestik
-- Path: `regulationvault/05_ACTIVE/PERMENLHK/PERMENLHK_5_2014/`
 
 **Penegakan Hukum:**
 - UU 32/2009 Pasal 98-99 (Sengaja/Lalai melampaui baku mutu)

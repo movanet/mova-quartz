@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 1243" width="960" height="1243" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Lini masa hukum perubahan iklim, 2025 sampai 2027</title>
+<desc id="d">Lini masa vertikal 2025 sampai 2027 berisi delapan belas peristiwa hukum perubahan iklim. Perpres 110/2025, peluncuran SRUK, dan COP31 Antalya diberi warna aksen. Di bawah garis Desember 2026 tercantum agenda terjadwal: putusan Hoge Raad dalam perkara Shell, sidang Bonn, dan COP32 di Ethiopia.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="1243" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Lini masa hukum perubahan iklim, 2025 sampai 2027</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Rezim internasional, regulasi karbon Indonesia, dan litigasi bergerak dalam rentang yang sama. Garis hijau menandai posisi halaman</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">pada Desember 2026.</text>
+<rect x="32" y="112" width="18" height="12" rx="3" class="box"/>
+<text x="58" y="122" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Peristiwa yang sudah terjadi</text>
+<rect x="244" y="112" width="18" height="12" rx="3" class="acc"/>
+<text x="270" y="122" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Paling berpengaruh bagi bab</text>
+<rect x="456" y="112" width="18" height="12" rx="3" class="plain dash"/>
+<text x="482" y="122" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Terjadwal (tanggal dari sumber resmi atau laporan)</text>
+<line x1="480" y1="166" x2="480" y2="978" class="ln"/>
+<line x1="480" y1="990" x2="480" y2="1191" class="ln dash"/>
+<rect x="444" y="167" width="72" height="26" rx="13" class="box"/>
+<text x="480" y="185" class="ink" font-size="13" font-weight="600" text-anchor="middle">2025</text>
+<rect x="36" y="218" width="404" height="89" rx="6" class="acc"/>
+<text x="50" y="241" class="acct" font-size="11" font-weight="600" text-anchor="start">10 OKTOBER 2025</text>
+<text x="50" y="259" class="acct" font-size="13.5" font-weight="600" text-anchor="start">Perpres 110/2025 berlaku</text>
+<text x="50" y="276" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mencabut Perpres 98/2021; empat jalur nilai ekonomi</text>
+<text x="50" y="293" class="ink" font-size="12.5" font-weight="400" text-anchor="start">karbon.</text>
+<line x1="440" y1="239" x2="474" y2="239" class="lna"/>
+<circle cx="480" cy="239" r="5" class="accsolid"/>
+<rect x="444" y="259" width="72" height="26" rx="13" class="box"/>
+<text x="480" y="277" class="ink" font-size="13" font-weight="600" text-anchor="middle">2026</text>
+<rect x="520" y="310" width="404" height="55" rx="6" class="box"/>
+<text x="534" y="333" class="mut" font-size="11" font-weight="600" text-anchor="start">27 JANUARI 2026</text>
+<text x="534" y="351" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Amerika Serikat keluar dari Persetujuan Paris</text>
+<line x1="486" y1="331" x2="520" y2="331" class="ln"/>
+<circle cx="480" cy="331" r="5" class="mk"/>
+<rect x="36" y="344" width="404" height="89" rx="6" class="box"/>
+<text x="50" y="367" class="mut" font-size="11" font-weight="600" text-anchor="start">28 JANUARI 2026</text>
+<text x="50" y="385" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Perkara Bonaire, Rechtbank Den Haag</text>
+<text x="50" y="402" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Belanda diperintahkan memenuhi kewajiban pengurangan</text>
+<text x="50" y="419" class="ink" font-size="12.5" font-weight="400" text-anchor="start">emisi.</text>
+<line x1="440" y1="365" x2="474" y2="365" class="ln"/>
+<circle cx="480" cy="365" r="5" class="mk"/>
+<rect x="520" y="378" width="404" height="89" rx="6" class="box"/>
+<text x="534" y="401" class="mut" font-size="11" font-weight="600" text-anchor="start">4 FEBRUARI 2026</text>
+<text x="534" y="419" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Harmonisasi RUU Perubahan Iklim dihentikan</text>
+<text x="534" y="436" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Baleg DPR menunda; Komisi XII mengusulkan penggabungan</text>
+<text x="534" y="453" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dengan RUU PPLH.</text>
+<line x1="486" y1="399" x2="520" y2="399" class="ln"/>
+<circle cx="480" cy="399" r="5" class="mk"/>
+<rect x="36" y="445" width="404" height="89" rx="6" class="box"/>
+<text x="50" y="468" class="mut" font-size="11" font-weight="600" text-anchor="start">10 FEBRUARI 2026</text>
+<text x="50" y="486" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Target 2040 Uni Eropa: minus 90 persen</text>
+<text x="50" y="503" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Parlemen Eropa menyetujui perubahan Undang-Undang Iklim</text>
+<text x="50" y="520" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Eropa.</text>
+<line x1="440" y1="466" x2="474" y2="466" class="ln"/>
+<circle cx="480" cy="466" r="5" class="mk"/>
+<rect x="520" y="479" width="404" height="72" rx="6" class="box"/>
+<text x="534" y="502" class="mut" font-size="11" font-weight="600" text-anchor="start">6 APRIL 2026</text>
+<text x="534" y="520" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Permenhut 6/2026</text>
+<text x="534" y="537" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tata cara perdagangan karbon sektor kehutanan.</text>
+<line x1="486" y1="500" x2="520" y2="500" class="ln"/>
+<circle cx="480" cy="500" r="5" class="mk"/>
+<rect x="36" y="546" width="404" height="72" rx="6" class="box"/>
+<text x="50" y="569" class="mut" font-size="11" font-weight="600" text-anchor="start">24 SAMPAI 29 APRIL 2026</text>
+<text x="50" y="587" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Konferensi Santa Marta</text>
+<text x="50" y="604" class="ink" font-size="12.5" font-weight="400" text-anchor="start">57 negara membahas transisi dari bahan bakar fosil.</text>
+<line x1="440" y1="567" x2="474" y2="567" class="ln"/>
+<circle cx="480" cy="567" r="5" class="mk"/>
+<rect x="520" y="580" width="404" height="89" rx="6" class="box"/>
+<text x="534" y="603" class="mut" font-size="11" font-weight="600" text-anchor="start">20 MEI 2026</text>
+<text x="534" y="621" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Majelis Umum PBB menyambut Pendapat Nasihat MIJ</text>
+<text x="534" y="638" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Resolusi diterima 141 suara setuju, 8 menolak, 28</text>
+<text x="534" y="655" class="ink" font-size="12.5" font-weight="400" text-anchor="start">abstain.</text>
+<line x1="486" y1="601" x2="520" y2="601" class="ln"/>
+<circle cx="480" cy="601" r="5" class="mk"/>
+<rect x="36" y="630" width="404" height="72" rx="6" class="box"/>
+<text x="50" y="653" class="mut" font-size="11" font-weight="600" text-anchor="start">15 JUNI 2026</text>
+<text x="50" y="671" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Permen LH/BPLH 7/2026 berlaku</text>
+<text x="50" y="688" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Penyelenggaraan NDC; enam peraturan lama dicabut.</text>
+<line x1="440" y1="651" x2="474" y2="651" class="ln"/>
+<circle cx="480" cy="651" r="5" class="mk"/>
+<rect x="520" y="681" width="404" height="72" rx="6" class="box"/>
+<text x="534" y="704" class="mut" font-size="11" font-weight="600" text-anchor="start">25 JUNI 2026</text>
+<text x="534" y="722" class="ink" font-size="13.5" font-weight="600" text-anchor="start">TotalEnergies, pengadilan Paris</text>
+<text x="534" y="739" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Emisi Lingkup 3 masuk kewajiban kewaspadaan perusahaan.</text>
+<line x1="486" y1="702" x2="520" y2="702" class="ln"/>
+<circle cx="480" cy="702" r="5" class="mk"/>
+<rect x="36" y="715" width="404" height="72" rx="6" class="acc"/>
+<text x="50" y="738" class="acct" font-size="11" font-weight="600" text-anchor="start">6 SAMPAI 9 JULI 2026</text>
+<text x="50" y="756" class="acct" font-size="13.5" font-weight="600" text-anchor="start">Sistem Registri Unit Karbon (SRUK)</text>
+<text x="50" y="773" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Permen LH/BPLH 10/2026 berlaku; registri diluncurkan.</text>
+<line x1="440" y1="736" x2="474" y2="736" class="lna"/>
+<circle cx="480" cy="736" r="5" class="accsolid"/>
+<rect x="520" y="765" width="404" height="55" rx="6" class="box"/>
+<text x="534" y="788" class="mut" font-size="11" font-weight="600" text-anchor="start">9 SEPTEMBER 2026</text>
+<text x="534" y="806" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Milieudefensie v ING dinyatakan dapat diterima</text>
+<line x1="486" y1="786" x2="520" y2="786" class="ln"/>
+<circle cx="480" cy="786" r="5" class="mk"/>
+<rect x="36" y="799" width="404" height="55" rx="6" class="box"/>
+<text x="50" y="822" class="mut" font-size="11" font-weight="600" text-anchor="start">24 SEPTEMBER 2026</text>
+<text x="50" y="840" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Pajak karbon ditunda, bukan dibatalkan</text>
+<line x1="440" y1="820" x2="474" y2="820" class="ln"/>
+<circle cx="480" cy="820" r="5" class="mk"/>
+<rect x="520" y="833" width="404" height="89" rx="6" class="box"/>
+<text x="534" y="856" class="mut" font-size="11" font-weight="600" text-anchor="start">21 OKTOBER 2026</text>
+<text x="534" y="874" class="ink" font-size="13.5" font-weight="600" text-anchor="start">UNEP Emissions Gap Report 2026</text>
+<text x="534" y="891" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pelampauan 1,5 derajat Celsius tidak lagi dapat</text>
+<text x="534" y="908" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dihindari.</text>
+<line x1="486" y1="854" x2="520" y2="854" class="ln"/>
+<circle cx="480" cy="854" r="5" class="mk"/>
+<rect x="36" y="867" width="404" height="89" rx="6" class="acc"/>
+<text x="50" y="890" class="acct" font-size="11" font-weight="600" text-anchor="start">9 SAMPAI 22 NOVEMBER 2026</text>
+<text x="50" y="908" class="acct" font-size="13.5" font-weight="600" text-anchor="start">COP31 di Antalya</text>
+<text x="50" y="925" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tanpa keputusan payung; panduan NDC ditunda ke Bonn</text>
+<text x="50" y="942" class="ink" font-size="12.5" font-weight="400" text-anchor="start">2027.</text>
+<line x1="440" y1="888" x2="474" y2="888" class="lna"/>
+<circle cx="480" cy="888" r="5" class="accsolid"/>
+<line x1="32" y1="978" x2="928" y2="978" class="lna dash"/>
+<rect x="382" y="966" width="196" height="24" rx="12" class="accsolid"/>
+<text x="480" y="982" class="onacc" font-size="11" font-weight="600" text-anchor="middle">POSISI DESEMBER 2026</text>
+<text x="928" y="970" class="mut" font-size="11" font-weight="400" text-anchor="end">di bawah garis: terjadwal, belum terjadi</text>
+<rect x="444" y="1009" width="72" height="26" rx="13" class="plain dash"/>
+<text x="480" y="1027" class="ink" font-size="13" font-weight="600" text-anchor="middle">2027</text>
+<rect x="520" y="1060" width="404" height="55" rx="6" class="plain dash"/>
+<text x="534" y="1083" class="mut" font-size="11" font-weight="600" text-anchor="start">PARUH PERTAMA 2027 (PERKIRAAN)</text>
+<text x="534" y="1101" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Putusan Hoge Raad: Milieudefensie v Shell</text>
+<line x1="486" y1="1081" x2="520" y2="1081" class="ln"/>
+<circle cx="480" cy="1081" r="5" class="plain"/>
+<rect x="36" y="1094" width="404" height="55" rx="6" class="plain dash"/>
+<text x="50" y="1117" class="mut" font-size="11" font-weight="600" text-anchor="start">JUNI 2027</text>
+<text x="50" y="1135" class="ink" font-size="13.5" font-weight="600" text-anchor="start">Sidang badan subsidiari UNFCCC di Bonn</text>
+<line x1="440" y1="1115" x2="474" y2="1115" class="ln"/>
+<circle cx="480" cy="1115" r="5" class="plain"/>
+<rect x="520" y="1128" width="404" height="55" rx="6" class="plain dash"/>
+<text x="534" y="1151" class="mut" font-size="11" font-weight="600" text-anchor="start">NOVEMBER 2027</text>
+<text x="534" y="1169" class="ink" font-size="13.5" font-weight="600" text-anchor="start">COP32 di Ethiopia</text>
+<line x1="486" y1="1149" x2="520" y2="1149" class="ln"/>
+<circle cx="480" cy="1149" r="5" class="plain"/>
+<text x="32" y="1223" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: peraturan.go.id, BPK, KLH, OJK, DPR, Parlemen Eropa, UNEP; Carbon Brief, Climate Home News, Freshfields, CMS, Al Jazeera, Kontan, Kompas.</text>
+</svg>

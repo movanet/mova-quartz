@@ -43,6 +43,8 @@ Setelah mengikuti pertemuan ini, mahasiswa mampu:
 - [ ] Menyebutkan pembelaan yang tersedia bagi tergugat menurut Pasal 501 PP 22/2021.
 - [ ] Membedakan PT Surya Panen Subur (pemerintah kalah) dari PT Surya Panen Subur 2.
 - [ ] Menjelaskan arti Pasal 89 tentang tenggat kedaluwarsa gugatan.
+- [ ] Menempatkan suatu perbuatan pada tangga derajat kesalahan (sengaja, kelalaian berat, kelalaian) atau di luarnya (tanggung jawab mutlak).
+- [ ] Membedakan rezim tanggung jawab kerugian nuklir dalam UU 10/1997 dari Pasal 88 UU 32/2009.
 
 ### 3. Deskripsi Singkat
 
@@ -101,6 +103,28 @@ B3 adalah zat, energi, dan/atau komponen lain yang karena sifat, konsentrasi, da
 
 Golongan ketiga, "ancaman serius", paling luas dan paling sering diperdebatkan. Penjelasan Pasal 501 ayat (3) huruf c [PP 22/2021](https://peraturan.go.id/id/pp-no-22-tahun-2021) mengartikannya sebagai ancaman yang berdampak luas terhadap lingkungan hidup dan menimbulkan keresahan masyarakat, misalnya terhadap kesehatan manusia, air permukaan, air tanah, tanah, udara, tumbuhan, dan hewan. Golongan inilah yang dipakai dalam perkara karhutla: membuka atau mengelola lahan gambut yang mudah terbakar dianggap menimbulkan ancaman serius, meskipun tidak ada B3 yang terlibat.
 
+> [!example] Dari ruang kelas: pengepul aki bekas
+> Aki dan baterai mengandung B3. Rumah tangga yang membuang satu aki bekas ke tempat sampah berada di wilayah abu-abu: perbuatannya keliru, tetapi hampir tidak pernah digugat. Lain halnya dengan pengepul yang menimbun ratusan aki bekas, membongkarnya untuk diambil timbalnya, atau membakar aki dan ban di lahan terbuka. Kegiatannya adalah pengumpulan limbah B3, sehingga ia masuk golongan kedua Pasal 88. Bila sumur tetangganya tercemar timbal, tetangga itu cukup membuktikan kegiatan pengumpulan, kerugian, dan hubungan kausal. Satu koreksi penting: Pasal 88 adalah ketentuan **perdata**. Akibatnya adalah kewajiban membayar ganti rugi dan melakukan tindakan tertentu, bukan hukuman penjara. Ancaman pidana terletak di pasal lain, misalnya Pasal 98 dan 99 bila perbuatan itu mengakibatkan baku mutu lingkungan terlampaui, atau Pasal 104 untuk *dumping*. Pasal 102 tentang pengelolaan limbah B3 tanpa izin sudah dihapus UU 6/2023. Jalur pidana dibahas di [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]].
+
+#### 1.5 Dua Pintu Kewajiban Perdata
+
+Tanggung jawab mutlak hanya dapat dipahami bila kita tahu dari aturan mana ia menyimpang. Dalam hukum perdata, kewajiban membayar ganti rugi lahir dari dua pintu. Pintu pertama adalah perjanjian: pihak yang tidak memenuhi perjanjian melakukan wanprestasi (*breach of contract*) dan wajib mengganti biaya, rugi, dan bunga (Pasal 1243 KUHPerdata). Pintu kedua adalah perbuatan melawan hukum (PMH), yang dalam tradisi *common law* disebut *tort*: orang yang karena kesalahannya menimbulkan kerugian kepada orang lain wajib menggantinya, walaupun keduanya tidak terikat perjanjian (Pasal 1365 KUHPerdata). Pencemaran hampir selalu masuk pintu kedua. Pabrik di hulu dan petani di hilir sungai tidak pernah berkontrak.
+
+Indonesia menganut tradisi *civil law*: KUHPerdata berasal dari *Burgerlijk Wetboek* Belanda, dan aturan pokoknya dirumuskan dalam undang-undang. Tanggung jawab mutlak justru lahir di *common law*, dari putusan hakim dalam *Rylands v Fletcher*. Karena itu, di Indonesia ia harus masuk melalui undang-undang. Pasal 88 adalah ketentuan khusus (*lex specialis*) terhadap Pasal 1365. Pintunya tetap PMH, tetapi untuk tiga golongan kegiatan tertentu satu unsur, yaitu kesalahan, tidak perlu dibuktikan.
+
+Kerugian yang dapat dituntut dalam PMH biasanya dikelompokkan menjadi tiga: biaya yang dikeluarkan korban (*expenses*), misalnya biaya pengobatan; penghasilan yang hilang (*lost income*); dan penderitaan (*pain and suffering*). Ketiganya bersifat **kompensasi**: tujuannya mengembalikan korban sedekat mungkin ke keadaan sebelum kerugian terjadi. Sistem *common law*, terutama Amerika Serikat, juga mengenal ganti rugi yang bersifat menghukum (*punitive damages*), yang dijatuhkan di atas kerugian nyata agar pelaku jera. Hukum perdata Indonesia berangkat dari ganti rugi kompensasi; fungsi menghukum diserahkan terutama kepada hukum pidana. Dalam perkara lingkungan, pos kerugian bertambah satu, yaitu kerugian lingkungan hidup itu sendiri, yang dituntut pemerintah atas nama lingkungan, termasuk biaya pemulihannya ([[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]], subbagian 3.2 dan 3.4).
+
+> [!example] Dari ruang kelas: hidung yang ditonjok
+> Seorang teman menonjok hidung Anda sampai berdarah. Ia dapat dipidana karena penganiayaan, dan sekaligus digugat secara perdata karena PMH. Bila Anda seorang aktor, gugatan Anda dapat memuat tiga pos: biaya operasi untuk memperbaiki hidung (*expenses*), honor film yang batal Anda bintangi karena wajah Anda belum pulih (*lost income*), dan rasa sakit serta malu yang Anda tanggung (*pain and suffering*). Ketiganya kompensasi, karena mengganti apa yang hilang. Teman itu dapat membela diri. Bila hidung Anda patah ketika berlatih tinju bersamanya, Anda dianggap telah menerima risikonya (*assumption of risk*). Bila Anda sendiri yang memulai perkelahian, sebagian kerugian dapat dianggap akibat kesalahan Anda sendiri. Kedua pembelaan ini akan muncul lagi, dalam bentuk lain, pada tanggung jawab mutlak (subbagian 2.3).
+
+#### 1.6 Rezim Khusus: Kerugian Nuklir
+
+[UU 10/1997 tentang Ketenaganukliran](https://peraturan.go.id/id/uu-no-10-tahun-1997) punya rezim tanggung jawab sendiri, terpisah dari Pasal 88 UU 32/2009. Pasal 28 mewajibkan pengusaha instalasi nuklir bertanggung jawab atas kerugian nuklir yang diderita pihak ketiga akibat kecelakaan nuklir di instalasinya. Penjelasan undang-undang itu menyebutnya sistem tanggung jawab mutlak: pihak ketiga tidak perlu membuktikan kesalahan pengusaha. Bila kecelakaan terjadi selama pengangkutan bahan bakar nuklir atau bahan bakar nuklir bekas, yang bertanggung jawab adalah pengusaha instalasi nuklir pengirim, bukan pengemudi atau pemilik kendaraan, kecuali tanggung jawab itu dialihkan secara tertulis (Pasal 29).
+
+Rezim ini lebih ketat sekaligus lebih terbatas daripada Pasal 88. Lebih ketat, karena pembelaannya sempit: pengusaha hanya lepas dari tanggung jawab bila kecelakaan merupakan akibat langsung konflik bersenjata, atau bencana alam dengan tingkat luar biasa yang melampaui batas rancangan persyaratan keselamatan yang ditetapkan Badan Pengawas (Pasal 32); ia dapat dibebaskan seluruhnya atau sebagian bila kerugian disebabkan kesengajaan penderita sendiri (Pasal 33). Lebih terbatas, karena jumlahnya dibatasi: paling banyak Rp900 miliar untuk setiap kecelakaan nuklir (Pasal 34). Rinciannya diatur dalam [Perpres 74/2012 tentang Pertanggungjawaban Kerugian Nuklir](https://peraturan.go.id/id/perpres-no-74-tahun-2012). Pasal 88 UU 32/2009 tidak mengenal batas jumlah seperti itu.
+
+Tidak setiap kontaminasi radioaktif adalah "kecelakaan nuklir" di instalasi nuklir. Kontaminasi Cesium-137 di kawasan industri Cikande, Banten, berasal dari kegiatan peleburan logam, bukan dari instalasi nuklir. Perkaranya ditangani dengan ketentuan limbah B3 dalam UU 32/2009 (subbagian 7).
+
 ### 2. Tanggung Jawab Mutlak dan Tanggung Jawab Berbasis Kesalahan
 
 #### 2.1 Perbandingan
@@ -146,6 +170,9 @@ Pasal 501 ayat (4) PP 22/2021 membolehkan tergugat membela diri dengan membuktik
 
 Pembelaan terakhir, kesalahan penggugat sendiri, tidak disebut dalam Pasal 501 PP 22/2021; ia berasal dari doktrin *Rylands v Fletcher* dan asas umum hukum perdata bahwa orang tidak dapat menuntut ganti rugi atas kerugian yang ia timbulkan sendiri. Semua pembelaan diberi catatan "terbatas" karena tergugatlah yang harus membuktikannya, dan pengadilan menafsirkannya secara sempit. Kebakaran di musim kemarau, misalnya, bukan keadaan memaksa bila lahan gambut telah dikeringkan dan dibiarkan tanpa sarana pemadaman.
 
+> [!example] Dari ruang kelas: petir, oli bekas, dan batas keadaan memaksa
+> Di kelas, tanggung jawab mutlak pernah digambarkan begitu keras sehingga kejadian alam pun, misalnya sambaran petir, tidak menghapusnya: "*force majeure* tidak ada". Rumusan itu perlu diluruskan. Hukum Indonesia tetap mengenal pembelaan bencana alam dan keadaan memaksa (Pasal 501 ayat (5) PP 22/2021), dan *Rylands v Fletcher* pun menerima *act of God*. Yang benar adalah bahwa pembelaan itu ditafsirkan sempit dan tergugatlah yang harus membuktikannya. Petir yang menyambar tangki bahan bakar di daerah yang sering tersambar petir, tanpa penangkal petir, sulit disebut kejadian luar biasa, karena risikonya dapat diduga dan dicegah. Contoh kedua dari kelas lebih lurus. Oli bekas adalah limbah B3. Petani yang sawahnya rusak cukup membuktikan bahwa tergugat membuang oli bekas, bahwa sawahnya rusak, dan bahwa kerusakan itu berasal dari oli tersebut. Apakah tergugat lalai tidak perlu dibahas.
+
 ![Beban pembuktian dan pembelaan: tanggung jawab berbasis kesalahan dan tanggung jawab mutlak](bab-07-beban-pembuktian.svg)
 
 *Gambar 7.1 — Beban pembuktian dan pembelaan: tanggung jawab berbasis kesalahan dan tanggung jawab mutlak.*
@@ -153,6 +180,35 @@ Pembelaan terakhir, kesalahan penggugat sendiri, tidak disebut dalam Pasal 501 P
 #### 2.4 Tenggat Kedaluwarsa (Pasal 89)
 
 Pasal 89 ayat (1) menetapkan bahwa tenggat kedaluwarsa gugatan lingkungan mengikuti KUHPerdata dan dihitung sejak diketahui adanya pencemaran dan/atau kerusakan, bukan sejak perbuatannya terjadi. Ini penting karena banyak kerugian lingkungan baru tampak bertahun-tahun kemudian. Ayat (2)-nya lebih tegas: tenggat kedaluwarsa tidak berlaku sama sekali bagi pencemaran atau kerusakan akibat usaha yang menggunakan atau mengelola B3 dan menghasilkan atau mengelola limbah B3. Gugatan atas pencemaran limbah B3 dapat diajukan kapan pun.
+
+#### 2.5 Tangga Derajat Kesalahan
+
+Kesalahan tidak bertingkat tunggal. Ketika menggugat atau menuntut seseorang, sikap batinnya perlu dipilah. Doktrin mengenal tiga anak tangga, dari yang paling berat:
+
+1. **Sengaja** (*dolus*, *intentional*): pelaku membayangkan akibat perbuatannya dan menghendakinya.
+2. **Kelalaian berat** (*culpa lata*, *gross negligence*): pelaku tidak membayangkan akan mencelakai orang tertentu, tetapi tahu bahwa perbuatannya jelas berbahaya dan tetap melakukannya.
+3. **Kelalaian** (*culpa*, *negligence*): pelaku tidak berhati-hati sebagaimana orang yang wajar, padahal akibatnya seharusnya dapat ia duga (*foreseeable*) dan cegah.
+
+Garis pemisah antara sengaja dan kelalaian berat adalah bayangan tentang akibat. Yang sengaja membayangkan dan menginginkan akibatnya; yang lalai berat tahu bahayanya, tetapi tidak menghendaki korbannya. Dalam doktrin pidana batas ini lebih rumit, karena ada bentuk sengaja yang disertai kesadaran akan kemungkinan (*dolus eventualis*) yang berdekatan dengan kelalaian berat. Untuk tingkat S1, pembeda "membayangkan dan menghendaki" sudah cukup sebagai pegangan.
+
+Dalam gugatan perdata, ketiga anak tangga sama-sama memenuhi unsur kesalahan Pasal 1365 KUHPerdata dan Pasal 87 UU 32/2009. Derajatnya menjadi penting di hukum pidana. Pasal 98 UU 32/2009 mengancam perbuatan yang dilakukan dengan sengaja dengan penjara 3 sampai 10 tahun, sedangkan Pasal 99 mengancam perbuatan yang sama karena kelalaian dengan penjara 1 sampai 3 tahun ([[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]], subbagian 4.3).
+
+Tanggung jawab mutlak bukan anak tangga keempat yang paling ringan. Ia berada di luar tangga, karena tidak menanyakan sikap batin sama sekali. Istilah *mens rea* (sikap batin yang jahat), yang berasal dari hukum pidana, tidak relevan di sini. Pertanyaan "siapa yang salah" diganti dengan "kegiatan ini milik siapa".
+
+![Tangga derajat kesalahan: sengaja, kelalaian berat, kelalaian, dan tanggung jawab mutlak di luar tangga](bab-07-tangga-derajat-kesalahan.svg)
+
+*Gambar 7.2 — Tangga derajat kesalahan: pertanyaan penentu, contoh dari kelas, dan unsur sikap batin yang dibuktikan pada setiap anak tangga.*
+
+> [!example] Dari ruang kelas: bemo yang membawa bahan berbahaya
+> Bayangkan Anda menyetir bemo. Dalam versi pertama, Anda membenci seseorang lalu sengaja menyerempetnya: itu sengaja. Dalam versi kedua, Anda menyetir dalam keadaan mabuk dan menabrak pejalan kaki. Anda tidak membayangkan korban tertentu, tetapi semua orang tahu bahwa menyetir dalam keadaan mabuk membahayakan: itu kelalaian berat. Dalam versi ketiga, Anda menoleh sebentar ke orang yang menyeberang lalu menabrak gerobak: itu kelalaian. Sekarang versi keempat. Anda tidak mabuk, tidak menoleh, dan taat prosedur, tetapi bemo Anda mengangkut B3. Roda masuk lubang, bemo terguling, muatannya tumpah, dan sumur warga tercemar. Pada versi ini hakim tidak lagi bertanya apakah Anda berhati-hati; tanggung jawab timbul karena kegiatan mengangkut B3 itu sendiri. Di kelas contohnya dibuat lebih dramatis, yaitu bahan nuklir. Untuk bahan bakar nuklir, yang bertanggung jawab menurut UU 10/1997 adalah pengusaha instalasi pengirim, bukan pengemudinya (subbagian 1.6).
+
+#### 2.6 Bagaimana Kelalaian Dibuktikan
+
+Kelalaian dibuktikan dengan membandingkan perbuatan tergugat dengan standar kehati-hatian (*standard of care*), yang dalam praktik usaha sering disebut uji tuntas (*due diligence*): apa yang akan dilakukan orang atau pelaku usaha yang wajar dalam keadaan yang sama. Standar itu paling mudah dibaca dari prosedur operasi standar (SOP), standar teknis, syarat persetujuan lingkungan, dan kewajiban dalam dokumen AMDAL atau UKL-UPL. Tergugat yang menyimpang dari SOP memberi penggugat bukti awal kelalaian. Tergugat yang dapat menunjukkan bahwa seluruh SOP dijalankan membuat penggugat sulit menang.
+
+Contoh tindakan medis memperjelasnya. Pasien yang terkena infeksi setelah operasi tidak dapat menggugat dokter atas dasar tanggung jawab mutlak. Operasi bukan kegiatan yang termasuk tiga golongan Pasal 88, dan sebelum tindakan pasien menandatangani persetujuan yang menjelaskan risiko komplikasi. Pertanyaannya kembali ke tangga: apakah dokter lalai? Penggugat harus menunjukkan penyimpangan dari standar, misalnya dokter tidak mencuci tangan atau tidak memakai alat pelindung sesuai SOP ruang operasi. Catatan tentang hal itu biasanya berada di tangan tergugat, dan saksi yang mengetahuinya adalah rekan kerjanya. Karena itu gugatan kelalaian medis sulit dimenangkan.
+
+Bandingkan dengan tangki penyimpanan bahan kimia yang bocor dan mencemari sumur warga. Bila bahan itu B3, warga dapat memakai Pasal 88 dan tidak perlu membongkar catatan perawatan tangki. Di sinilah nilai praktis tanggung jawab mutlak: ia membebaskan korban dari pembuktian yang bukti-buktinya dikuasai tergugat.
 
 ### 3. Pasal 88 Setelah UU 6/2023
 
@@ -271,6 +327,29 @@ Pasal 87 ayat (1) mewajibkan pelaku membayar ganti rugi dan/atau melakukan tinda
 
 Perkara karhutla menunjukkan bahwa pos pemulihan hampir selalu lebih besar daripada pos ganti rugi, tetapi pos itulah yang paling jarang dijalankan. Tanggung jawab mutlak membantu memenangkan perkara; ia tidak dengan sendirinya memulihkan lahan.
 
+### 6. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Menyetir dalam keadaan mabuk itu kelalaian atau kelalaian berat?
+> Kelalaian berat. Pengemudi yang mabuk tidak membayangkan akan menabrak orang tertentu, sehingga ia tidak bertindak dengan sengaja. Namun ia tahu, seperti semua orang tahu, bahwa menyetir dalam keadaan mabuk jelas membahayakan. Pengetahuan tentang bahaya yang nyata itulah yang menaikkannya dari kelalaian biasa ke kelalaian berat. Dalam gugatan perdata, perbedaan ini tidak menentukan menang atau kalah, karena kelalaian biasa pun sudah memenuhi unsur kesalahan Pasal 1365 KUHPerdata. Perbedaannya penting dalam hukum pidana dan dalam menilai seberapa tercela perbuatan itu.
+
+> [!question]- Pertanyaan dari kelas: Apakah dokter dikenai tanggung jawab mutlak?
+> Tidak. Tindakan medis tidak termasuk tiga golongan Pasal 88. Pasien yang menggugat harus membuktikan kelalaian, biasanya dengan menunjukkan penyimpangan dari standar profesi dan SOP (subbagian 2.6). Persetujuan tindakan yang ditandatangani pasien menunjukkan bahwa risiko komplikasi yang wajar telah diterima, tetapi tidak membebaskan dokter yang benar-benar lalai. Perbandingan dengan pengangkut B3 justru pelajaran utama bab ini: pada kegiatan berbahaya, hukum menempatkan risiko pada pelaku tanpa menanyakan kehati-hatiannya.
+
+> [!question]- Pertanyaan dari kelas: Kalau pengangkut B3 sudah mengikuti prosedur, apakah masih bertanggung jawab?
+> Ya, sepanjang kegiatannya termasuk golongan Pasal 88. Kepatuhan pada prosedur adalah jawaban atas tuduhan lalai, sedangkan dalam tanggung jawab mutlak kelalaian tidak dipersoalkan. Pembelaan yang tersisa adalah membantah hubungan kausal, atau membuktikan salah satu keadaan dalam Pasal 501 ayat (5) PP 22/2021, misalnya bahwa kecelakaan disebabkan perbuatan pihak lain. Perhatikan juga siapa yang digugat. Pasal 88 menunjuk setiap orang yang usaha atau kegiatannya menggunakan B3; dalam praktik, itu biasanya badan usaha pengangkut atau pemilik muatan.
+
+> [!question]- Pertanyaan dari kelas: Bila bahan radioaktif bocor, siapa yang menanggung kerugiannya?
+> Bergantung pada sumbernya. Bila kebocoran berasal dari kecelakaan di instalasi nuklir atau dalam pengangkutan bahan bakar nuklir, berlaku UU 10/1997: pengusaha instalasi bertanggung jawab tanpa pembuktian kesalahan, dengan batas Rp900 miliar untuk setiap kecelakaan (subbagian 1.6). Bila kontaminasi berasal dari kegiatan industri yang tercemar zat radioaktif, seperti kasus Cesium-137 di Cikande, yang dipakai adalah rezim limbah B3 dalam UU 32/2009: gugatan perdata atas dasar Pasal 87 atau 88, dan tuntutan pidana seperti yang diputus PN Serang pada November 2026 (subbagian 7).
+
+### 7. Perkembangan Terkini (per Desember 2026)
+
+1. **Negara menggugat enam perusahaan atas banjir di Sumatera Utara.** Pada Januari 2026, Kementerian Lingkungan Hidup menggugat enam perusahaan yang beroperasi di daerah aliran sungai Garoga dan Batang Toru dengan nilai sekitar Rp4,84 triliun, terdiri atas kerugian lingkungan dan biaya pemulihan untuk sekitar 2.516 hektar. Gugatan diajukan di PN Medan, PN Jakarta Pusat, dan PN Jakarta Selatan, dan siaran pers kementerian menyebut tanggung jawab mutlak sebagai dasarnya ([Kementerian LH, 15 Januari 2026](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan); [Kompas, 15 Januari 2026](https://lestari.kompas.com/read/2026/01/15/210513286/klh-gugat-6-perusahaan-rp-48-triliun-terkait-banjir-sumatera-utara)). Bagi bab ini, perkara ini akan menguji dua hal: apakah pembukaan lahan di daerah aliran sungai termasuk "ancaman serius", dan apakah curah hujan ekstrem dapat diterima sebagai pembelaan bencana alam.
+2. **Dua perusahaan berdamai, empat perkara berlanjut.** Per Agustus 2026, dua tergugat menyelesaikan perkara melalui akta perdamaian (*akta van dading*) senilai masing-masing sekitar Rp200 miliar. Empat perkara lain, termasuk tuntutan sekitar Rp3,9 triliun terhadap PT Toba Pulp Lestari, masuk tahap pembuktian ([Katadata, 4 Agustus 2026](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang)). WALHI mengajukan intervensi dalam perkara Toba Pulp Lestari dengan tuntutan pemulihan sekitar Rp2,6 triliun ([Katadata](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a100c41e4939/walhi-intervensi-gugatan-lingkungan-ke-toba-pulp-tuntut-pemulihan-rp2-6-triliun)). Belum ada putusan. Perdamaian juga hasil yang sah: beban pembuktian yang ringan bagi penggugat dapat mendorong tergugat menyelesaikan perkara tanpa menunggu putusan.
+3. **Kementerian menegaskan Pasal 88 untuk karhutla.** Pada Agustus 2026, pejabat Kementerian Lingkungan Hidup menyatakan bahwa korporasi dapat dimintai tanggung jawab atas kebakaran berdasarkan Pasal 88 meskipun kebakaran itu tidak disengaja. Kementerian mencatat 335 perusahaan dengan titik panas di arealnya, dan enam gugatan perdata karhutla dari kebakaran tahun-tahun sebelumnya disidangkan pada 2026 dengan tuntutan pemulihan di atas Rp1 triliun ([Katadata, 24 Agustus 2026](https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a8c61be34b70/klh-korporasi-bisa-dimintai-tanggung-jawab-atas-karhutla-meski-tak-sengaja)). Pembacaan resmi ini sejalan dengan subbagian 3.2: setelah UU 6/2023, Pasal 88 tetap dibaca sebagai tanggung jawab tanpa kesalahan.
+4. **Setoran Rp500 miliar dan empat gugatan baru.** Pada Juli 2026, kementerian melaporkan setoran sekitar Rp500 miliar ke kas negara dari perkara karhutla yang sudah berkekuatan hukum tetap, dan mengajukan empat gugatan baru ([Katadata, 10 Juli 2026](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a509b470e11a/kasus-karhutla-setor-rp500-m-ke-negara-klh-gugat-empat-perusahaan-lagi)). Angka itu adalah PNBP, bukan luas lahan yang pulih; cara membacanya dibahas di [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]], subbagian 3.6.
+5. **Kerugian lingkungan dalam perkara timah dipisahkan.** Menurut pemberitaan, Mahkamah Agung mengoreksi kerugian keuangan negara dalam perkara korupsi tata niaga timah menjadi sekitar Rp28,93 triliun, dan memisahkan kerugian lingkungan sekitar Rp271,06 triliun sebagai persoalan hukum lingkungan ([Katadata](https://katadata.co.id/amp/berita/nasional/6a7a940a3089f/alasan-ma-koreksi-kerugian-negara-kasus-korupsi-timah-dari-rp-300-t-jadi-rp-29-t)). Teks putusannya perlu dibaca sebelum dikutip lebih jauh. Bila pemberitaan itu tepat, kerugian ekologis tidak otomatis menjadi kerugian keuangan negara; pemulihannya harus ditempuh dengan instrumen lingkungan, misalnya gugatan Pasal 90 yang dapat mendalilkan Pasal 88.
+6. **Putusan pidana Cesium-137 di Cikande.** Pada 3 November 2026, PN Serang menjatuhkan denda Rp2 miliar kepada PT Peter Metal Technology dan pidana penjara 3 tahun serta denda Rp50 juta kepada direkturnya, atas dasar Pasal 59 jo. Pasal 116 ayat (1) huruf a jo. Pasal 118 UU 32/2009. Jaksa juga menuntut biaya bioremediasi sekitar Rp4,38 miliar ([CNA Indonesia, 5 November 2026](https://www.cna.id/indonesia/limbah-radioaktif-cs137-cikande-denda-52696)). Perkara ini menunjukkan bahwa kontaminasi radioaktif dari kegiatan industri ditangani dengan rezim limbah B3, bukan rezim kerugian nuklir UU 10/1997. Biaya pemulihan bagi warga dan lingkungan tetap dapat dituntut secara perdata melalui Pasal 88.
+
 ---
 
 ## C. PENUTUP
@@ -281,6 +360,8 @@ Tanggung jawab mutlak adalah tanggung jawab tanpa pembuktian kesalahan, bukan ta
 
 UU 6/2023 menghapus frasa "tanpa perlu pembuktian unsur kesalahan", mempertahankan frasa "bertanggung jawab mutlak", dan menambahkan unsur kausal "dari usaha dan/atau kegiatannya". Tanggung jawab mutlak bertahan pada frasa batang tubuh, bukan pada Penjelasan. Perkara karhutla, dari Kallista Alam sampai Kumai Sentosa, menunjukkan bahwa negara memenangkan sebagian besar perkara, tetapi juga bahwa mahasiswa harus memeriksa siapa yang menang (SPS kalah; SPS 2 perkara pemulihan) dan membedakan kemenangan di pengadilan dari pemulihan di lapangan.
 
+Tanggung jawab mutlak berada di luar tangga derajat kesalahan. Sengaja, kelalaian berat, dan kelalaian sama-sama memenuhi unsur kesalahan dalam gugatan perdata Pasal 87 dan Pasal 1365 KUHPerdata, dan kelalaian dibuktikan dengan standar kehati-hatian seperti SOP. Pasal 88 tidak menanyakan sikap batin sama sekali, dan ia tetap ketentuan perdata, bukan pidana. Kerugian nuklir punya rezim tersendiri dalam UU 10/1997, dengan pembelaan yang lebih sempit dan batas jumlah ganti rugi.
+
 ### 2. Latihan / Soal Diskusi
 
 1. Mengapa tanggung jawab mutlak diterapkan hanya untuk kegiatan tertentu, bukan untuk semua pencemaran?
@@ -289,6 +370,8 @@ UU 6/2023 menghapus frasa "tanpa perlu pembuktian unsur kesalahan", mempertahank
 4. Bagaimana membuktikan hubungan kausal dalam kasus pencemaran yang kompleks, misalnya ketika beberapa pabrik membuang limbah ke sungai yang sama?
 5. Seorang rekan menulis bahwa "pemerintah memenangkan perkara PT Surya Panen Subur dan kini dalam proses eksekusi". Apa yang keliru, dan bagaimana Anda memeriksanya?
 6. Mengapa gugatan WALHI dalam perkara Lapindo tidak menghasilkan putusan tentang tanggung jawab mutlak? Apa pelajarannya bagi penyusun surat gugatan menurut Pasal 501 PP 22/2021?
+7. Kementerian Lingkungan Hidup menggugat enam perusahaan atas banjir di Sumatera Utara dengan dalil tanggung jawab mutlak. Apa saja yang harus dibuktikan kementerian berdasarkan Pasal 88 sebagaimana diubah UU 6/2023? Dapatkah tergugat berdalih bahwa banjir disebabkan curah hujan ekstrem? Gunakan Pasal 501 ayat (5) PP 22/2021 dan cara pengadilan menafsirkan keadaan memaksa.
+8. Tempatkan setiap kejadian berikut pada tangga derajat kesalahan atau di luarnya, lalu sebutkan dasar gugatannya: (a) pengemudi yang mengantuk menabrak pagar rumah; (b) pengepul aki bekas yang membakar aki di lahan terbuka sehingga sumur tetangga tercemar timbal; (c) dokter yang tidak mencuci tangan sebelum operasi; (d) pemilik pabrik yang sengaja membuang limbah pada malam hari agar tidak terpantau.
 
 ### 3. Studi Kasus
 
@@ -314,6 +397,9 @@ Pertanyaan analisis:
 - [UU 41/1999 tentang Kehutanan](https://peraturan.go.id/id/uu-no-41-tahun-1999), sebagaimana diubah dengan UU 6/2023, Pasal 49.
 - [PP 22/2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/pp-no-22-tahun-2021), Pasal 501 dan Penjelasannya.
 - [Perpres 14/2007 tentang Badan Penanggulangan Lumpur Sidoarjo](https://peraturan.go.id/id/perpres-no-14-tahun-2007).
+- [UU 10/1997 tentang Ketenaganukliran](https://peraturan.go.id/id/uu-no-10-tahun-1997), Pasal 28, 29, 32, 33, dan 34.
+- [Perpres 74/2012 tentang Pertanggungjawaban Kerugian Nuklir](https://peraturan.go.id/id/perpres-no-74-tahun-2012).
+- KUHPerdata, Pasal 1243 dan 1365.
 - *Rylands v Fletcher* (1866) LR 1 Ex 265; (1868) LR 3 HL 330.
 - Putusan: 49/Pdt.G/2003/PN.Bdg dan 1794 K/Pdt/2004 (Mandalawangi); 651 K/Pdt/2015 dan 1 PK/Pdt/2017 (Kallista Alam); 2905 K/Pdt/2015 (PT Surya Panen Subur); 690 PK/Pdt/2018 (PT Surya Panen Subur 2); 456/Pdt.G-LH/2016/PN.Jkt.Sel dan 805 PK/PDT/2019 (Waringin Agro Jaya); 3067 K/PDT/2018 (National Sago Prima); 39/Pdt.G/LH/2020/PN Pbu, 102/Pdt.G-LH/2021/PT PLK, 527 PK/Pdt/2023, dan 297 PK/Pdt/2024 (Kumai Sentosa); 284/Pdt.G/2007/PN.Jak.Sel (WALHI v. Lapindo Brantas).
 
@@ -326,6 +412,13 @@ Pertanyaan analisis:
 - Wibisana, A.G. (2021). [Undang-Undang Cipta Kerja dan Strict Liability](https://celcj.law.ui.ac.id/undang-undang-cipta-kerja-dan-strict-liability/). CELCJ FH UI.
 - Wibisana, A.G. [Undang-Undang Cipta Kerja dan Strict Liability](https://bhl-jurnal.or.id/index.php/bhl/article/view/174). *Bina Hukum Lingkungan*.
 - Pemberitaan eksekusi: [betahita.id tentang banding Kumai Sentosa](https://www.betahita.id/berita/6972/kalah-banding-perkara-karhutla-pt-ks-klhk-nyatakan-kasasi); [betahita.id tentang cicilan Kallista Alam](https://betahita.id/news/detail/9312/cicilan-ganti-rugi-karhutla-pt-kallista-alam-menuai-kritik.html); [Waspada Aceh, Juni 2025](https://waspadaaceh.com/kasus-rawa-tripa-aktivis-kritik-lambannya-eksekusi-putusan-ma/); [ValidNews, Agustus 2023](https://validnews.id/nasional/klhk-gugat-22-perusahaan-penyebab-karhutla); [Forest Insights](https://forestinsights.id/pt-national-sago-prima-bayar-lunas-ganti-rugi-lingkungan-akibat-karhutla-total-rp31916-m/).
+- Pemberitaan 2026: [Kementerian LH, 15 Januari 2026](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan); [Kompas, 15 Januari 2026](https://lestari.kompas.com/read/2026/01/15/210513286/klh-gugat-6-perusahaan-rp-48-triliun-terkait-banjir-sumatera-utara); [Katadata, 10 Juli 2026](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a509b470e11a/kasus-karhutla-setor-rp500-m-ke-negara-klh-gugat-empat-perusahaan-lagi); [Katadata, 4 Agustus 2026](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang); [Katadata, 24 Agustus 2026](https://katadata.co.id/ekonomi-hijau/ekonomi-sirkular/6a8c61be34b70/klh-korporasi-bisa-dimintai-tanggung-jawab-atas-karhutla-meski-tak-sengaja); [CNA Indonesia, 5 November 2026](https://www.cna.id/indonesia/limbah-radioaktif-cs137-cikande-denda-52696).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- CELCJ FH UI. [*Strict Liability dan PMH: Mengulik Hukum Perdata dalam Hukum Lingkungan*, Bincang Hijau #7](https://www.youtube.com/watch?v=ByKDJ3ideZ0) (video). Diskusi akademisi tentang putusan yang mendasarkan tanggung jawab semata-mata pada Pasal 88 dan menilai sifat "sangat berbahaya" kegiatan tergugat; pendamping lisan yang baik untuk bagian 1.5 dan 2.
+- Wardana, Agung. (2023). [*Governing Through Courts? Law and the Political-Economy of Climate Change Litigation in Indonesia*](https://ir.lib.ugm.ac.id/id/eprint/11146/). *Verfassung und Recht in Übersee* 56(2). Catatan kakinya merinci gugatan pemerintah atas karhutla terhadap Kallista Alam dan Bumi Mekar Hijau, dan analisisnya menimbang batas kemampuan pengadilan sebagai alat kebijakan lingkungan; berguna untuk membaca tabel di bagian 4.3 secara kritis.
+- Mackie, Colin. (2021). [*Environmental Due Diligence in Global Value Chains*](https://eprints.whiterose.ac.uk/id/eprint/175789/). White Rose Research Online. Membandingkan dua rezim tanggung jawab dalam *Environmental Liability Directive* Uni Eropa, termasuk tanggung jawab tanpa kesalahan bagi "operator" kegiatan berbahaya; cermin perbandingan untuk golongan kegiatan dalam Pasal 88.
 
 ### 5. Tautan Terkait
 

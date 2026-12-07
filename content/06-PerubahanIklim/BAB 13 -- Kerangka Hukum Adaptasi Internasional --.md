@@ -53,7 +53,7 @@ graph LR
     B --> D[BAB 15: Loss & Damage]
 ```
 
-Bab ini merupakan pendalaman dari [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5: Hukum Adaptasi Perubahan Iklim]] dengan fokus pada kerangka internasional. Pemahaman ini menjadi fondasi untuk [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14]] tentang implementasi sektoral di Indonesia dan [[Buku-Ajar-Hukum-06-PerubahanIklim-15-Loss-and-Damage_BAB-15|BAB 15]] tentang kerugian yang melampaui kapasitas adaptasi.
+Bab ini merupakan pendalaman dari [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5: Hukum Adaptasi Perubahan Iklim]] dengan fokus pada kerangka internasional. Pemahaman ini menjadi fondasi untuk [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]] tentang implementasi sektoral di Indonesia dan [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]] tentang kerugian yang melampaui kapasitas adaptasi.
 
 ### 5. Peta Konsep Bab
 
@@ -258,13 +258,18 @@ Setelah bertahun-tahun perdebatan tentang bagaimana mengoperasionalisasikan GGA,
 
 **Keputusan 2/CMA.5** menetapkan kerangka kerja yang mencakup:[^6]
 
-1. **Tujuh Dimensi Tematik** dengan target terukur
-2. **Siklus Dua Tahun** untuk pelaporan dan tinjauan
-3. **Indikator** untuk mengukur kemajuan
+1. **Tujuh target tematik** (air, pangan dan pertanian, kesehatan, ekosistem, infrastruktur, kemiskinan dan penghidupan, warisan budaya)
+2. **Empat target dimensional** yang mengikuti siklus kebijakan adaptasi: asesmen risiko, perencanaan, implementasi, serta pemantauan, evaluasi, dan pembelajaran (MEL), sebagian besar dengan tenggat 2030
+3. **Program kerja dua tahun UAE–Belém** untuk menyusun indikator pengukur kemajuan
 4. **Integrasi** dengan Global Stocktake
 
 > [!tip] **Kotak Pengayaan: Perdebatan Target Adaptasi**
 > Tidak seperti mitigasi yang memiliki target suhu global (1.5°C/2°C), menetapkan target global untuk adaptasi sangat sulit karena sifatnya yang lokal dan kontekstual. Apa yang menjadi adaptasi "berhasil" di Belanda (perlindungan dari kenaikan muka laut) berbeda dengan di Sahel (ketahanan terhadap kekeringan). UAE Framework mencoba mengatasi ini dengan menetapkan *dimensi* bersama sambil membiarkan *target spesifik* ditentukan secara nasional.
+
+> [!example] Dari ruang kelas: Mitigasi itu sama, adaptasi itu berbeda di tiap tempat
+> Pengajar membedakan dua jenis kewajiban dengan cara yang sederhana. Kewajiban mitigasi bersifat internasional dan pada dasarnya sama untuk semua negara: setiap negara harus mengurangi emisi gas rumah kaca sesuai kemampuannya, sebagaimana ditegaskan pendapat nasihat Mahkamah Internasional 2025. Kewajiban adaptasi bersifat lokal dan berbeda menurut tempat. Pesisir utara Jawa menghadapi rob dan penurunan tanah, sehingga adaptasinya menyangkut tanggul dan tata ruang pantai. Orang yang tinggal di daerah pegunungan menghadapi longsor atau krisis air, sehingga adaptasinya berupa waduk di hulu atau pembatasan perumahan di lereng. Di kota pesisir yang air tanahnya mulai asin, adaptasinya menyangkut pasokan air perpipaan.
+>
+> Pembedaan ini menjelaskan mengapa rezim internasional sulit menetapkan satu angka untuk adaptasi seperti angka 1,5 derajat untuk mitigasi. Yang dapat disepakati secara global hanyalah bidang yang harus diperhatikan dan tahapan kebijakan yang harus ditempuh. Isi konkretnya, dari tanggul sampai waduk, ditentukan di tingkat nasional dan daerah. Contoh sektoral Indonesia dibahas di [[06-PerubahanIklim/BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]].
 
 ---
 
@@ -292,6 +297,9 @@ Perlu dicatat bahwa sebagian besar kewajiban adaptasi menggunakan kata "*should*
 #### 3.2 UAE Framework: Tujuh Dimensi GGA
 
 UAE Framework menetapkan tujuh dimensi tematik yang menjadi kerangka bersama untuk aksi adaptasi global. Setiap dimensi memiliki target dan indikator yang akan dikembangkan lebih lanjut:[^17]
+
+> [!note] Catatan istilah: target tematik dan target dimensional
+> Judul sub-bab ini memakai kata "dimensi" untuk tujuh bidang di bawah ini. Dalam teks Keputusan 2/CMA.5, ketujuh bidang itu disebut **target tematik** (paragraf 9). Istilah **target dimensional** dipakai untuk empat tahap siklus kebijakan adaptasi (paragraf 10): asesmen dampak, kerentanan, dan risiko; perencanaan; implementasi; serta pemantauan, evaluasi, dan pembelajaran. Kedua jenis target bekerja bersama. Contohnya, target tematik air tidak tercapai bila tahap asesmen risiko di sektor air belum dilakukan. Bila membaca dokumen UNFCCC atau menulis makalah, gunakan istilah resmi agar tidak tertukar.
 
 **1. Air (*Water*)**
 - Target: Ketahanan sumber daya air untuk semua
@@ -340,15 +348,9 @@ UAE Framework menetapkan tujuh dimensi tematik yang menjadi kerangka bersama unt
 
 #### 3.3 Siklus Pelaporan dan Global Stocktake
 
-UAE Framework menetapkan siklus dua tahun untuk pelaporan kemajuan adaptasi, yang terintegrasi dengan siklus lima tahun Global Stocktake:
+Versi awal bab ini menggambarkan "siklus pelaporan dua tahun" khusus adaptasi. Gambaran itu perlu diluruskan. Yang berjangka dua tahun dalam UAE Framework adalah **program kerja UAE–Belém** (2024 sampai 2025) untuk menyusun indikator; program itu berakhir di COP30 Belém dengan daftar 59 indikator. Pelaporan kemajuan adaptasi sendiri berjalan melalui jalur yang sudah ada: bab adaptasi dalam *Biennial Transparency Report* (BTR) di bawah Pasal 13 Persetujuan Paris, komunikasi adaptasi menurut Pasal 7 ayat 10 dan 11, dan dokumen NAP.
 
-```
-2024: Baseline assessment
-2025: Pelaporan nasional pertama
-2026: Sintesis regional
-2027: Input ke GST ke-2
-2028: Global Stocktake ke-2
-```
+Semua informasi itu bermuara ke Global Stocktake lima tahunan. Global Stocktake kedua dimulai di COP31 Antalya (November 2026) dan dijadwalkan selesai pada 2028. Satu hal yang belum pasti adalah masukan ilmiahnya: jadwal Laporan Penilaian Ketujuh (AR7) IPCC belum disepakati, sehingga belum jelas apakah laporan itu tersedia tepat waktu untuk GST kedua (lihat sub-bab 7).
 
 **Komunikasi Adaptasi (*Adaptation Communications*):**
 
@@ -416,9 +418,13 @@ graph TB
 
 **Tabel 13.5.** Elemen dan kegiatan utama proses NAP
 
+![Siklus proses NAP dengan empat elemen pedoman LEG, empat target dimensional UAE Framework, dan posisi NAP Indonesia 2026-2030](hpi-bab-13-siklus-nap.svg)
+
+*Gambar 13.4 — Empat elemen proses NAP menurut pedoman teknis LEG, kaitannya dengan empat target dimensional UAE Framework, dan NAP Indonesia yang disampaikan pada 13 November 2025.*
+
 **Status Global NAP:**
 
-Hingga 2024, lebih dari 50 negara berkembang telah menyampaikan NAP mereka kepada UNFCCC. Indonesia sendiri telah mengintegrasikan adaptasi dalam RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim), meski belum menyampaikan NAP formal ke UNFCCC.
+Hingga 2024, lebih dari 50 negara berkembang telah menyampaikan NAP mereka kepada UNFCCC. Selama sekitar satu dekade Indonesia mengandalkan RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim), dokumen perencanaan yang disusun Bappenas pada 2014. Pada 13 November 2025 Indonesia menyampaikan NAP formal pertamanya, *National Adaptation Plan 2026-2030, On the Pathway Toward 2035* ([NAP Indonesia](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf); ringkasan di [Climate Policy Radar](https://climate-laws.org/documents/2026-2030-national-adaptation-plan-nap-of-indonesia-on-the-pathway-toward-2035_c208)). Dengan itu Indonesia masuk ke dalam siklus NAP yang digambarkan di atas. Pertanyaan hukumnya bergeser: bukan lagi apakah Indonesia punya NAP, tetapi apakah NAP itu dijalankan dan diikat ke dalam perencanaan pembangunan dan anggaran.
 
 #### 4.3 Nairobi Work Programme (NWP)
 
@@ -455,6 +461,7 @@ Adaptation Fund dibentuk di bawah Protokol Kyoto pada COP7 Marrakech (2001) dan 
 
 - **2% dari CER (Certified Emission Reductions):** Levy dari proyek CDM
 - **Kontribusi sukarela:** Dari negara-negara maju
+- **5% bagi hasil (*share of proceeds*) dari mekanisme Pasal 6.4 Persetujuan Paris:** ditetapkan dalam Keputusan 3/CMA.3 (Glasgow 2021), sehingga setiap unit kredit dari mekanisme pengganti CDM ikut mengisi Adaptation Fund ([Keputusan 3/CMA.3](https://unfccc.int/sites/default/files/resource/cma2021_10_add1_adv.pdf)).
 
 **Fitur Inovatif:**
 
@@ -474,21 +481,21 @@ Adaptation Fund dibentuk di bawah Protokol Kyoto pada COP7 Marrakech (2001) dan 
 
 #### 5.2 Green Climate Fund (GCF) - Adaptation Window
 
-GCF adalah mekanisme keuangan utama di bawah Paris Agreement dengan target pendanaan USD 100 miliar per tahun.[^14] Untuk adaptasi:
+GCF adalah entitas operasional mekanisme keuangan UNFCCC yang juga melayani Paris Agreement.[^14] Angka USD 100 miliar per tahun yang sering dikaitkan dengan GCF sebenarnya adalah janji kolektif negara maju untuk seluruh pendanaan iklim, bukan target pendanaan GCF. Untuk adaptasi:
 
 - **Target Alokasi:** 50:50 antara mitigasi dan adaptasi
 - **Enhanced Direct Access:** Mekanisme untuk adaptasi berbasis komunitas
 - **Readiness Programme:** Dukungan persiapan untuk mengakses pendanaan
 
 **Akumulasi Pendanaan GCF untuk Adaptasi:**
-- Total portofolio: ~USD 50 miliar (dengan co-financing)
+- Total portofolio: 379 proyek dan program dengan pendanaan GCF USD 22,3 miliar, atau USD 87,3 miliar bila pembiayaan pendamping dihitung (setelah rapat Dewan ke-46, 2026; [GCF](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver))
 - Porsi adaptasi: ~35-40% (di bawah target 50%)
 - Tantangan: Proposal adaptasi lebih sulit memenuhi kriteria "bankability"
 
 #### 5.3 LDCF dan SCCF
 
 **Least Developed Countries Fund (LDCF):**
-- Khusus untuk 46 LDCs
+- Khusus untuk negara-negara kurang berkembang (LDCs); jumlahnya berubah karena beberapa negara telah "lulus" dari kategori ini
 - Mendanai implementasi NAPA dan NAP
 - Total alokasi: ~USD 2 miliar sejak 2001
 
@@ -496,6 +503,17 @@ GCF adalah mekanisme keuangan utama di bawah Paris Agreement dengan target penda
 - Untuk negara berkembang non-LDC
 - Fokus: adaptasi, transfer teknologi, sektor ekonomi tertentu
 - Dikelola oleh GEF
+
+> [!example] Dari ruang kelas: Tiga pintu dana dan pertanyaan klasifikasi
+> Pengajar meminta mahasiswa membayangkan diri bekerja di instansi yang membangun tanggul laut panjang di pesisir utara Jawa. Proyek sebesar itu memerlukan pinjaman atau hibah dari luar negeri, dan salah satu sumbernya adalah dana iklim. Paling tidak ada tiga pintu yang dapat diketuk: Global Environment Facility (GEF), Green Climate Fund (GCF), dan Adaptation Fund. Pertanyaan pertama yang harus dijawab seorang ahli hukum bukan "berapa uangnya", melainkan "apakah proyek ini dapat dikategorikan sebagai adaptasi, dan menurut kriteria siapa?"
+>
+> Setiap dana punya persyaratan sendiri: entitas pelaksana yang terakreditasi, analisis bahwa proyek benar-benar menjawab risiko iklim dan bukan sekadar pembangunan biasa, serta perlindungan lingkungan dan sosial. Karena itu mahasiswa diminta membaca dokumen persyaratan tiap dana, lalu menyampaikan nasihat kepada atasannya. Nasihat pengajar sendiri: pertimbangkan pilihan selain beton, karena pembuatan beton mengeluarkan banyak CO₂, sedangkan bakau dapat menahan gelombang dan menjadi tempat hidup ikan. Kesimpulannya, proyek yang tidak "hijau" akan makin sulit mendapat dana. Perbandingan beton dan bakau di pesisir Indonesia dibahas di [[06-PerubahanIklim/BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]]; arsitektur dana iklim secara umum di [[06-PerubahanIklim/BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6]].
+
+> [!question]- Pertanyaan dari kelas: Kalau dana iklim tersedia, mengapa tidak otomatis sampai ke daerah yang terdampak?
+> Pertanyaan ini muncul ketika kelas membahas kebakaran hutan dan anggaran iklim. Dana adaptasi internasional tidak dibagikan seperti transfer anggaran. Dana itu bekerja berdasarkan permintaan: harus ada proposal, entitas pelaksana yang terakreditasi, analisis risiko iklim, dan kesanggupan mengelola dana sesuai standar pengaman. Banyak pemerintah daerah dan organisasi lokal tidak punya kapasitas menyusun proposal semacam itu, sehingga dana yang tersedia tidak terserap. Itulah alasan Adaptation Fund mengembangkan akses langsung dan GCF menyediakan dukungan kesiapan (*readiness*). Pelajaran bagi mahasiswa hukum: kemampuan memahami persyaratan dana, menyusun kontrak, dan merancang kelembagaan penerima termasuk keterampilan hukum adaptasi.
+
+> [!question]- Pertanyaan dari kelas: Berapa janji pendanaan iklim negara maju, dan apakah janji itu mengikat?
+> Pengajar menanyakan ini ketika menyebut COP15 Kopenhagen. Pada 2009 negara maju menjanjikan mobilisasi USD 100 miliar per tahun pada 2020 untuk mitigasi dan adaptasi di negara berkembang. Janji itu lahir dari Copenhagen Accord yang hanya "dicatat" oleh COP, lalu dimasukkan ke Keputusan Cancun 2010. Angka itu janji kolektif untuk seluruh pendanaan iklim, bukan anggaran GCF. Persetujuan Paris Pasal 9 ayat 1 memakai kata *shall* (wajib), tetapi tidak menyebut angka dan tidak membagi beban per negara. Di COP29 Baku (2024) para pihak menyepakati tujuan baru, yaitu sekurang-kurangnya USD 300 miliar per tahun pada 2035. Jadi kewajibannya ada, tetapi sulit ditegakkan terhadap satu negara tertentu.
 
 #### 5.4 Kesenjangan Pendanaan Adaptasi
 
@@ -512,6 +530,8 @@ GCF adalah mekanisme keuangan utama di bawah Paris Agreement dengan target penda
 | **Tren** | Kesenjangan meningkat |
 
 **Tabel 13.7.** Kesenjangan pendanaan adaptasi global
+
+Angka dalam tabel berasal dari edisi 2023. *Adaptation Gap Report* 2026 memperkirakan kebutuhan adaptasi negara berkembang sekitar USD 305 miliar per tahun pada 2035, sedangkan aliran pendanaan publik internasional untuk adaptasi pada 2024 baru USD 28,2 sampai 31,7 miliar. Menurut laporan itu, bahkan bila pendanaan dilipatgandakan tiga kali, hanya sekitar 20 sampai 29 persen kebutuhan yang tertutup ([UNEP, 4 November 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)).
 
 **Implikasi Hukum:**
 
@@ -558,14 +578,36 @@ GST pertama di COP28 Dubai menghasilkan penilaian komprehensif tentang status ad
 
 #### 6.3 Outcome dan Implikasi Hukum
 
-GST pertama menghasilkan beberapa keputusan penting untuk adaptasi:
+Bersamaan dengan GST pertama (Keputusan 1/CMA.5), COP28 menghasilkan beberapa keputusan penting untuk adaptasi:
 
-1. **Adopsi UAE Framework:** Operasionalisasi GGA dengan 7 dimensi
-2. **Siklus Pelaporan:** Dua tahun untuk adaptasi
-3. **Indikator:** Pengembangan indikator terukur
-4. **Pendanaan:** Penggandaan pendanaan adaptasi hingga 2025
+1. **Adopsi UAE Framework (Keputusan 2/CMA.5):** Operasionalisasi GGA dengan tujuh target tematik dan empat target dimensional
+2. **Pelaporan:** Kemajuan adaptasi dilaporkan melalui BTR, komunikasi adaptasi, dan NAP
+3. **Indikator:** Program kerja dua tahun UAE–Belém untuk menyusun indikator terukur
+4. **Pendanaan:** Penegasan seruan Glasgow untuk sekurang-kurangnya menggandakan pendanaan adaptasi dari tingkat 2019 pada 2025
 
 Meski tidak mengikat secara hukum keras (*hard law*), keputusan-keputusan ini membentuk ekspektasi dan norma yang akan mempengaruhi perilaku negara dan akuntabilitas politik.
+
+### 7. Perkembangan Terkini (per Desember 2026)
+
+Bagian ini mencatat perkembangan rezim adaptasi internasional sampai awal Desember 2026. Konsep dasar adaptasi dibahas di [[06-PerubahanIklim/BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5]]; pelaksanaannya di Indonesia di [[06-PerubahanIklim/BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]].
+
+1. **Indikator GGA dan gugus tugas baru.** Program kerja UAE–Belém berakhir di COP30 dengan daftar 59 indikator untuk mengukur target UAE Framework. Laporan atas hasil COP31 menyebut bahwa para pihak membentuk mekanisme lanjutan untuk mengoperasionalkan indikator itu, tetapi rinciannya masih harus dibahas ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Artinya: indikator sudah ada di atas kertas, tetapi cara negara melaporkannya belum seragam.
+
+2. **Bonn menunda.** Pada sidang badan subsider Juni 2026 di Bonn, pembahasan tindak lanjut GGA tidak selesai dan diteruskan ke COP31 ([Carbon Brief, Bonn Juni 2026](https://www.carbonbrief.org/bonn-climate-talks-key-outcomes-from-the-june-2026-un-climate-conference)). Artinya: pola "ditunda ke sidang berikutnya" yang menandai GGA sejak 2015 masih berlangsung.
+
+3. **Target pelipatgandaan pendanaan adaptasi hilang dari teks akhir COP31.** Seruan untuk melipatgandakan pendanaan adaptasi tidak dimuat dalam teks akhir COP31 Antalya ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Artinya: kewajiban Pasal 7 ayat 13 dan Pasal 9 tetap ada, tetapi tanpa angka baru yang dapat dijadikan ukuran.
+
+4. **Kesenjangan pendanaan makin lebar.** *Adaptation Gap Report* 2026 memperkirakan kebutuhan negara berkembang sekitar USD 305 miliar per tahun pada 2035, dibandingkan aliran publik internasional 2024 sebesar USD 28,2 sampai 31,7 miliar ([UNEP](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)). Artinya: rasio kesenjangan pada Tabel 13.7 sudah usang.
+
+5. **Adaptation Fund diperkuat.** Hasil COP31 memuat pengaturan bagi hasil dari mekanisme Pasal 6.4 untuk Adaptation Fund dan kuota kursi Dewan Adaptation Fund menurut kawasan ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Dasar bagi hasil 5 persen sendiri sudah ada sejak Keputusan 3/CMA.3 (sub-bab 5.1). Artinya: Adaptation Fund makin terikat pada Persetujuan Paris, bukan lagi pada Protokol Kyoto.
+
+6. **Dukungan NAP bagi LDCs.** Menurut laporan yang sama, COP31 juga menyepakati wadah dukungan pelaksanaan NAP bagi negara-negara kurang berkembang; bentuk dan pendanaannya masih harus dirinci ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Artinya: fokus rezim bergeser dari menyusun NAP ke melaksanakannya.
+
+7. **Rekor persetujuan GCF.** Rapat Dewan GCF ke-46 menyetujui 21 proyek senilai USD 1,97 miliar; total persetujuan 2026 mencapai USD 3,3 miliar, rekor tahunan baru, dan 34 persen dana rapat itu dikelola entitas akses langsung ([GCF](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver)). Artinya: angka portofolio lama dalam banyak bahan ajar perlu diperbarui.
+
+8. **Global Stocktake kedua dimulai.** GST kedua diluncurkan di COP31 dan berjalan sampai 2028, sementara jadwal AR7 IPCC belum disepakati ([Carbon Brief, COP31](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Artinya: komponen adaptasi GST kedua kemungkinan bergantung pada laporan nasional dan indikator GGA lebih dari pada penilaian IPCC yang baru.
+
+9. **Indonesia masuk siklus NAP.** NAP 2026-2030 disampaikan ke UNFCCC pada 13 November 2025 ([NAP Indonesia](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)). Artinya: studi kasus di bawah harus dibaca dengan fakta baru ini.
 
 ---
 
@@ -577,11 +619,11 @@ Meski tidak mengikat secara hukum keras (*hard law*), keputusan-keputusan ini me
 
 Indonesia adalah negara kepulauan terbesar di dunia dengan lebih dari 17.000 pulau dan 108.000 km garis pantai. Sebagai negara yang sangat rentan terhadap dampak perubahan iklim—mulai dari kenaikan muka laut hingga perubahan pola curah hujan—Indonesia memiliki kepentingan strategis dalam implementasi GGA.
 
-Pada 2023, Indonesia menyampaikan *Updated Nationally Determined Contribution* (NDC) yang mencakup komponen adaptasi. Namun, Indonesia belum menyampaikan National Adaptation Plan (NAP) formal kepada UNFCCC, meski telah memiliki RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim) secara domestik.
+Pada 2022, Indonesia menyampaikan *Enhanced Nationally Determined Contribution* (NDC) yang mencakup komponen adaptasi. Selama bertahun-tahun Indonesia belum menyampaikan National Adaptation Plan (NAP) formal kepada UNFCCC dan mengandalkan RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim) secara domestik. Pada 13 November 2025 Indonesia akhirnya menyampaikan NAP 2026-2030.
 
 **Fakta Hukum:**
 
-1. RAN-API ditetapkan melalui Peraturan Menteri PPN/Bappenas
+1. RAN-API (2014) adalah dokumen perencanaan yang disusun Bappenas, bukan peraturan perundang-undangan; NAP 2026-2030 juga berbentuk dokumen perencanaan
 2. Indonesia telah menetapkan target adaptasi dalam NDC
 3. Belum ada undang-undang khusus tentang adaptasi perubahan iklim
 4. Regulasi adaptasi tersebar di berbagai sektor (pesisir, air, pertanian, kesehatan)
@@ -596,7 +638,7 @@ Bagaimana tujuh dimensi GGA dalam UAE Framework dapat diterjemahkan ke dalam ker
 
 1. **Analisis:** Identifikasi regulasi Indonesia yang sudah ada untuk masing-masing dari tujuh dimensi GGA. Di dimensi mana regulasi sudah memadai, dan di mana masih ada kesenjangan?
 
-2. **Evaluasi:** Bandingkan kekuatan hukum RAN-API (Peraturan Menteri) dengan National Adaptation Plan negara lain yang ditetapkan melalui undang-undang. Apa implikasinya untuk implementasi?
+2. **Evaluasi:** Bandingkan kekuatan hukum RAN-API dan NAP 2026-2030 (keduanya dokumen perencanaan) dengan National Adaptation Plan negara lain yang ditetapkan melalui undang-undang. Apa implikasinya untuk implementasi?
 
 3. **Sintesis:** Rancang kerangka hukum adaptasi yang ideal untuk Indonesia, dengan mempertimbangkan hierarki peraturan perundang-undangan dan pembagian kewenangan pusat-daerah.
 
@@ -651,6 +693,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari informasi tentang proyek Adaptation Fund di Indonesia dan evaluasi efektivitasnya!
 
+6. Baca ringkasan NAP Indonesia 2026-2030. Untuk tiga dari tujuh target tematik UAE Framework, tunjukkan bagian NAP yang menjawabnya. Lalu tentukan target dimensional mana (asesmen, perencanaan, implementasi, atau MEL) yang menurut Anda paling lemah dalam NAP itu, dan jelaskan alasannya!
+
+7. Anda penasihat hukum pemerintah daerah pesisir yang ingin mengajukan proyek perlindungan pantai ke salah satu dana iklim internasional. Susun daftar periksa singkat: syarat kelembagaan, bukti bahwa proyek adalah adaptasi, dan risiko maladaptasi yang harus dijelaskan dalam proposal!
+
 ---
 
 ### 3. Tes Formatif
@@ -683,7 +729,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
    - c. LDCF saja
    - d. World Bank
 
-5. Kesenjangan antara kebutuhan dan ketersediaan pendanaan adaptasi global saat ini adalah sekitar:
+5. Menurut *Adaptation Gap Report* 2023, kesenjangan antara kebutuhan dan ketersediaan pendanaan adaptasi global adalah sekitar:
    - a. 2-3 kali lipat
    - b. 5-7 kali lipat
    - c. 10-18 kali lipat
@@ -697,7 +743,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 8. Adaptation Fund mendapat sumber dana dari 2% Certified Emission Reductions (CER) dari proyek CDM. (B/S)
 
-9. Indonesia telah menyampaikan National Adaptation Plan formal kepada UNFCCC. (B/S)
+9. Sampai akhir 2026 Indonesia belum pernah menyampaikan National Adaptation Plan formal kepada UNFCCC. (B/S)
 
 10. UAE Framework diadopsi pada COP28 Dubai 2023 untuk mengoperasionalisasikan Global Goal on Adaptation. (B/S)
 
@@ -705,7 +751,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-b, 4-b, 5-c, 6-S, 7-S, 8-B, 9-S, 10-B
 
@@ -717,7 +763,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -757,8 +803,16 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 **Sumber Pendukung:**
 
 - Milly, P. C. D. et al. (2008). "Stationarity is Dead: Whither Water Management?" *Science*, 319(5863), 573-574.
-- Green Climate Fund. (2024). *Portfolio Dashboard*. https://www.greenclimate.fund/
-- Adaptation Fund. (2024). *Project Database*. https://www.adaptation-fund.org/
+- Green Climate Fund. (2024). *Portfolio Dashboard*. [greenclimate.fund](https://www.greenclimate.fund/)
+- Adaptation Fund. (2024). *Project Database*. [adaptation-fund.org](https://www.adaptation-fund.org/)
+
+**Bacaan lanjutan pilihan pengajar**
+
+- [Keputusan 2/CMA.5 tentang UAE Framework for Global Climate Resilience](https://unfccc.int/sites/default/files/resource/cma2023_16a01_adv_.pdf). Teks primer yang menjadi dasar sub-bab 2.5 dan 3.2; baca paragraf 9 dan 10 untuk membedakan target tematik dan target dimensional.
+- [NAP Indonesia 2026-2030 di Climate Policy Radar](https://climate-laws.org/documents/2026-2030-national-adaptation-plan-nap-of-indonesia-on-the-pathway-toward-2035_c208). Ringkasan dan tautan dokumen NAP pertama Indonesia; bahan langsung untuk studi kasus dan Latihan 6.
+- [Adaptation Fund, akses langsung](https://www.adaptation-fund.org/about/direct-access/). Penjelasan resmi tentang entitas pelaksana nasional dan akses langsung; berguna untuk memahami mengapa dana tidak otomatis sampai ke daerah.
+- [GCF, hasil rapat Dewan ke-46](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver). Angka portofolio terbaru dan porsi entitas akses langsung; bandingkan dengan angka lama di sub-bab 5.2.
+- [UNEP, Adaptation Gap Report 2023](https://www.unep.org/resources/adaptation-gap-report-2023). Sumber Tabel 13.7; bab metodologinya menjelaskan cara kebutuhan adaptasi diperkirakan.
 
 ---
 
@@ -803,9 +857,9 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ---
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-12-Masa-Depan-Hukum-Iklim_BAB-12|BAB 12: Masa Depan Hukum Perubahan Iklim]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14: Hukum Adaptasi Sektoral Indonesia]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 12 -- Masa Depan Hukum Perubahan Iklim --|BAB 12: Masa Depan Hukum Perubahan Iklim]]
+- → [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14: Hukum Adaptasi Sektoral Indonesia]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 

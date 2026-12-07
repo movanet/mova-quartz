@@ -972,15 +972,14 @@ Sebagai generasi muda yang akan mewarisi bumi ini, mahasiswa memiliki tanggung j
 
 #### 1. Website Resmi Pemerintah
 
-**Kementerian Lingkungan Hidup dan Kehutanan (KLHK):**
-- Website: https://www.menlhk.go.id
-- Portal Informasi Lingkungan Indonesia (SIPPEL): https://sippel.menlhk.go.id
+**Kementerian Lingkungan Hidup / Badan Pengendalian Lingkungan Hidup (dahulu bagian dari KLHK):**
+- Laman resmi: [kemenlh.go.id](https://kemenlh.go.id) (laman lama menlhk.go.id dan sippel.menlhk.go.id sudah tidak dapat diakses)
 - Database Peraturan Perundang-undangan Lingkungan
 - Dokumen KLHS, Status Lingkungan Hidup Indonesia (SLHI)
 
 **Database Peraturan:**
-- JDIH Kementerian Lingkungan Hidup: https://jdih.kemenlh.go.id (laman lama jdih.menlhk.go.id sudah tidak dapat diakses)
-- Peraturan.go.id: https://peraturan.go.id
+- [JDIH Kementerian Lingkungan Hidup](https://jdih.kemenlh.go.id) (laman lama jdih.menlhk.go.id sudah tidak dapat diakses)
+- [Peraturan.go.id](https://peraturan.go.id)
 - Hukumonline.com (berlangganan)
 
 **Badan Pusat Statistik (BPS):**
@@ -990,19 +989,19 @@ Sebagai generasi muda yang akan mewarisi bumi ini, mahasiswa memiliki tanggung j
 #### 2. Portal Akademis
 
 **Perpustakaan Nasional:**
-- Indonesian OneSearch: https://onesearch.id
+- Indonesian OneSearch: [onesearch.id](https://onesearch.id)
 - Akses ke koleksi jurnal dan buku elektronik
 
 **Portal Internasional:**
-- Google Scholar: https://scholar.google.com
-- DOAJ (Directory of Open Access Journals): https://doaj.org
-- ResearchGate: https://www.researchgate.net
+- Google Scholar: [scholar.google.com](https://scholar.google.com)
+- DOAJ (Directory of Open Access Journals): [doaj.org](https://doaj.org)
+- ResearchGate: [researchgate.net](https://www.researchgate.net)
 
 #### 3. Organisasi Lingkungan
 
 **Lembaga Swadaya Masyarakat (LSM):**
-- WALHI (Wahana Lingkungan Hidup Indonesia): https://www.walhi.or.id
-- ICEL (Indonesian Center for Environmental Law): https://icel.or.id
+- WALHI (Wahana Lingkungan Hidup Indonesia): [walhi.or.id](https://www.walhi.or.id)
+- ICEL (Indonesian Center for Environmental Law): [icel.or.id](https://icel.or.id)
 - YLBHI (Yayasan Lembaga Bantuan Hukum Indonesia)
 
 **Relevansi:** LSM sering mempublikasikan laporan pemantauan kualitas lingkungan, analisis kasus, dan kajian kebijakan yang dapat menjadi bahan pembelajaran.
@@ -1010,8 +1009,8 @@ Sebagai generasi muda yang akan mewarisi bumi ini, mahasiswa memiliki tanggung j
 #### 4. Media Massa
 
 **Portal Berita Lingkungan:**
-- Mongabay Indonesia: https://www.mongabay.co.id
-- The Conversation Indonesia (kategori Environment): https://theconversation.com/id
+- Mongabay Indonesia: [mongabay.co.id](https://www.mongabay.co.id)
+- The Conversation Indonesia (kategori Environment): [theconversation.com/id](https://theconversation.com/id)
 - Tempo.co, Kompas.com (rubrik Lingkungan)
 
 **Relevansi:** Kasus-kasus aktual yang diberitakan media dapat menjadi bahan diskusi untuk memahami penerapan konsep daya dukung, daya tampung, dan pencemaran dalam konteks nyata.

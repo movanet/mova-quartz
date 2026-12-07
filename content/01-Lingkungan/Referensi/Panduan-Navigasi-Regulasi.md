@@ -14,8 +14,7 @@ tags:
 ---
 
 > [!info] Cara Menggunakan
-> File ini berisi referensi ke dokumen regulasi lengkap di vault `regulationvault`.
-> Path dasar: `C:/Users/mova/obsidian/regulationvault/05_ACTIVE/`
+> Halaman ini memetakan peraturan lingkungan utama per bab dan pasal. Teks resminya dapat dibaca di [peraturan.go.id](https://peraturan.go.id) atau [JDIH Kementerian Lingkungan Hidup](https://jdih.kemenlh.go.id).
 
 ---
 
@@ -43,7 +42,6 @@ tags:
 | BAB XIV | Penyidikan dan Pembuktian | Ps 94-96 | 08_Penegakan_Hukum |
 | BAB XV | Ketentuan Pidana | Ps 97-120 | 08_Penegakan_Hukum |
 
-**Path:** `regulationvault/05_ACTIVE/UU/2009/UU_32_2009/`
 
 ---
 
@@ -51,7 +49,6 @@ tags:
 
 Mengubah ketentuan AMDAL menjadi "Persetujuan Lingkungan"
 
-**Path:** `regulationvault/05_ACTIVE/UU/2020/UU_11_2020/`
 
 **Relevan untuk:** 05_AMDAL_Perizinan
 
@@ -61,7 +58,6 @@ Mengubah ketentuan AMDAL menjadi "Persetujuan Lingkungan"
 
 Pengesahan Paris Agreement to the UNFCCC
 
-**Path:** `regulationvault/05_ACTIVE/UU/2016/UU_16_2016/`
 
 **Relevan untuk:** 02_Perubahan_Iklim, 09_Internasional, 10_Kontemporer
 
@@ -90,7 +86,6 @@ Pengesahan Paris Agreement to the UNFCCC
 - Lampiran XII: Standar TCLP Limbah B3
 - Lampiran XIII: Baku Mutu Tanah Tercemar
 
-**Path:** `regulationvault/05_ACTIVE/PP/2021/PP_22_2021/`
 
 ---
 
@@ -98,7 +93,6 @@ Pengesahan Paris Agreement to the UNFCCC
 
 Klasifikasi kelas air (Kelas I-IV)
 
-**Path:** `regulationvault/05_ACTIVE/PP/2001/PP_82_2001/`
 
 **Relevan untuk:** 04_Pengendalian_Pencemaran, 11_Studi_Kasus (Citarum)
 
@@ -123,7 +117,6 @@ Klasifikasi kelas air (Kelas I-IV)
 2. Pembayaran Berbasis Kinerja (Results-Based Payment)
 3. Pungutan Atas Karbon (Carbon Levy)
 
-**Path:** `regulationvault/05_ACTIVE/PERPRES/2025/PERPRES_110_2025/`
 
 **Relevan untuk:** 02_Perubahan_Iklim, 10_Isu_Kontemporer
 
@@ -151,7 +144,6 @@ Percepatan Pengendalian Pencemaran dan Kerusakan DAS Citarum
 | XLVI | Domestik | BOD, TSS, pH |
 | XLVII | Industri Belum Ada Baku Mutu | BOD, COD, TSS |
 
-**Path:** `regulationvault/05_ACTIVE/PERMENLHK/PERMENLHK_5_2014/`
 
 **Relevan untuk:** 04_Pengendalian_Pencemaran, 11_Studi_Kasus
 
@@ -169,7 +161,6 @@ Percepatan Pengendalian Pencemaran dan Kerusakan DAS Citarum
 | Amoniak | mg/L | 10 |
 | Total Coliform | MPN/100mL | 3000 |
 
-**Path:** `regulationvault/05_ACTIVE/PERMENLHK/2016/PERMENLHK_68_2016/`
 
 ---
 
@@ -177,7 +168,6 @@ Percepatan Pengendalian Pencemaran dan Kerusakan DAS Citarum
 
 Tata Cara Penerbitan Persetujuan Teknis dan Surat Kelayakan Operasional
 
-**Path:** `regulationvault/05_ACTIVE/PERMENLHK/2021/PERMENLHK_5_2021/`
 
 **Relevan untuk:** 05_AMDAL_Perizinan
 
@@ -194,7 +184,6 @@ Penerapan Keuangan Berkelanjutan bagi Lembaga Jasa Keuangan, Emiten, dan Perusah
 - Laporan Keberlanjutan tahunan
 - Prinsip keuangan berkelanjutan
 
-**Path:** `regulationvault/03_OUTPUT/FULL_PROCESSED/LAYER_A_EXTRACTED/POJK_51_2017/`
 
 **Relevan untuk:** 10_Isu_Kontemporer
 
@@ -258,13 +247,9 @@ Penerapan Keuangan Berkelanjutan bagi Lembaga Jasa Keuangan, Emiten, dan Perusah
 
 ## 9. Catatan Penggunaan
 
-### Cross-Vault Link Format
+### Format Rujukan
 
-Untuk merujuk ke regulationvault dari file topik:
-
-```markdown
-Lihat [UU 32/2009 Pasal 88](obsidian://open?vault=regulationvault&file=05_ACTIVE%2FUU%2F2009%2FUU_32_2009%2FBAB_XIII)
-```
+Dalam tulisan, sebut peraturan dengan jenis, nomor, dan tahunnya, lalu tautkan ke laman resminya di peraturan.go.id. Contoh: [UU 32/2009](https://peraturan.go.id/id/uu-no-32-tahun-2009) Pasal 88.
 
 ### Alias Pendek
 

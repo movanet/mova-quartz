@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 860" width="960" height="860" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Empat jalur gugatan lingkungan: siapa menggugat siapa</title>
+<desc id="d">Tabel empat kolom: perwakilan kelompok, organisasi lingkungan, warga negara, dan pemerintah. Baris: penggugat, tergugat, dasar hukum, yang dapat dituntut, dan contoh perkara. Catatan di bawah membedakan gugatan tata usaha negara dan uji materi.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="860" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Empat jalur gugatan lingkungan: siapa menggugat siapa</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Perkara udara Jakarta adalah gugatan warga negara, bukan gugatan perwakilan kelompok. Perbedaannya terletak pada penggugat, tergugat,</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">dan isi tuntutan.</text>
+<rect x="172" y="108" width="186" height="76" rx="6" class="box"/>
+<text x="188" y="139" class="ink" font-size="14" font-weight="600" text-anchor="start">Perwakilan</text>
+<text x="188" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">kelompok</text>
+<text x="188" y="173" class="mut" font-size="11" font-weight="400" text-anchor="start">class action</text>
+<rect x="362" y="108" width="186" height="76" rx="6" class="box"/>
+<text x="378" y="139" class="ink" font-size="14" font-weight="600" text-anchor="start">Organisasi</text>
+<text x="378" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">lingkungan</text>
+<text x="378" y="173" class="mut" font-size="11" font-weight="400" text-anchor="start">legal standing</text>
+<rect x="552" y="108" width="186" height="76" rx="6" class="box"/>
+<text x="568" y="139" class="ink" font-size="14" font-weight="600" text-anchor="start">Warga negara</text>
+<text x="568" y="154" class="mut" font-size="11" font-weight="400" text-anchor="start">citizen lawsuit</text>
+<rect x="742" y="108" width="186" height="76" rx="6" class="acc"/>
+<text x="758" y="139" class="acct" font-size="14" font-weight="600" text-anchor="start">Pemerintah</text>
+<text x="758" y="154" class="mut" font-size="11" font-weight="400" text-anchor="start">hak gugat Pasal 90</text>
+<text x="32" y="214" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Penggugat</text>
+<rect x="172" y="192" width="186" height="128" rx="6" class="plain"/>
+<text x="188" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Wakil kelompok korban</text>
+<text x="188" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang menderita kerugian</text>
+<text x="188" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">serupa</text>
+<rect x="362" y="192" width="186" height="128" rx="6" class="plain"/>
+<text x="378" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Organisasi berbadan</text>
+<text x="378" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hukum, beranggaran</text>
+<text x="378" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dasar lingkungan,</text>
+<text x="378" y="272" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berkegiatan nyata</text>
+<text x="378" y="289" class="ink" font-size="12.5" font-weight="400" text-anchor="start">paling singkat dua</text>
+<text x="378" y="306" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tahun</text>
+<rect x="552" y="192" width="186" height="128" rx="6" class="plain"/>
+<text x="568" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Setiap warga negara</text>
+<text x="568" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Indonesia, atas nama</text>
+<text x="568" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kepentingan umum</text>
+<rect x="742" y="192" width="186" height="128" rx="6" class="plain"/>
+<text x="758" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Instansi pemerintah dan</text>
+<text x="758" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pemerintah daerah yang</text>
+<text x="758" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bertanggung jawab di</text>
+<text x="758" y="272" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bidang lingkungan hidup</text>
+<text x="32" y="350" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Tergugat</text>
+<rect x="172" y="328" width="186" height="112" rx="6" class="plain"/>
+<text x="188" y="357" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Umumnya pencemar atau</text>
+<text x="188" y="374" class="ink" font-size="12.5" font-weight="400" text-anchor="start">perusak; dapat juga</text>
+<text x="188" y="391" class="ink" font-size="12.5" font-weight="400" text-anchor="start">instansi pemerintah</text>
+<rect x="362" y="328" width="186" height="112" rx="6" class="plain"/>
+<text x="378" y="357" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pihak yang mencemari</text>
+<text x="378" y="374" class="ink" font-size="12.5" font-weight="400" text-anchor="start">atau merusak lingkungan</text>
+<text x="378" y="391" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hidup</text>
+<rect x="552" y="328" width="186" height="112" rx="6" class="plain"/>
+<text x="568" y="357" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemerintah, lembaga</text>
+<text x="568" y="374" class="ink" font-size="12.5" font-weight="400" text-anchor="start">negara, dan/atau pihak</text>
+<text x="568" y="391" class="ink" font-size="12.5" font-weight="400" text-anchor="start">swasta yang lalai</text>
+<text x="568" y="408" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menjalankan kewajiban</text>
+<text x="568" y="425" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hukum</text>
+<rect x="742" y="328" width="186" height="112" rx="6" class="plain"/>
+<text x="758" y="357" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Usaha atau kegiatan</text>
+<text x="758" y="374" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang menimbulkan</text>
+<text x="758" y="391" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kerugian lingkungan</text>
+<text x="758" y="408" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hidup</text>
+<text x="32" y="470" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Dasar hukum</text>
+<rect x="172" y="448" width="186" height="80" rx="6" class="plain"/>
+<text x="188" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 91 UU 32/2009;</text>
+<text x="188" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perma 1/2002</text>
+<rect x="362" y="448" width="186" height="80" rx="6" class="plain"/>
+<text x="378" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 92 UU 32/2009;</text>
+<text x="378" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perma 1/2023</text>
+<rect x="552" y="448" width="186" height="80" rx="6" class="plain"/>
+<text x="568" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perma 1/2023; didahului</text>
+<text x="568" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">notifikasi</text>
+<rect x="742" y="448" width="186" height="80" rx="6" class="plain"/>
+<text x="758" y="477" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 90 UU 32/2009;</text>
+<text x="758" y="494" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 88 bila</text>
+<text x="758" y="511" class="ink" font-size="12.5" font-weight="400" text-anchor="start">didalilkan</text>
+<text x="32" y="558" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Yang dapat dituntut</text>
+<rect x="172" y="536" width="186" height="96" rx="6" class="plain"/>
+<text x="188" y="565" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Ganti rugi bagi anggota</text>
+<text x="188" y="582" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kelompok dan tindakan</text>
+<text x="188" y="599" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tertentu</text>
+<rect x="362" y="536" width="186" height="96" rx="6" class="plain"/>
+<text x="378" y="565" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tindakan tertentu;</text>
+<text x="378" y="582" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tanpa ganti rugi</text>
+<text x="378" y="599" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kecuali biaya atau</text>
+<text x="378" y="616" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengeluaran riil</text>
+<rect x="552" y="536" width="186" height="96" rx="6" class="plain"/>
+<text x="568" y="565" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perintah menjalankan</text>
+<text x="568" y="582" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kewajiban, misalnya</text>
+<text x="568" y="599" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memperketat baku mutu</text>
+<rect x="742" y="536" width="186" height="96" rx="6" class="plain"/>
+<text x="758" y="565" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Ganti rugi kerugian</text>
+<text x="758" y="582" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lingkungan hidup dan</text>
+<text x="758" y="599" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tindakan tertentu,</text>
+<text x="758" y="616" class="ink" font-size="12.5" font-weight="400" text-anchor="start">termasuk pemulihan</text>
+<text x="32" y="662" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Contoh</text>
+<rect x="172" y="640" width="186" height="96" rx="6" class="plain"/>
+<text x="188" y="669" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mandalawangi (1794</text>
+<text x="188" y="686" class="ink" font-size="12.5" font-weight="400" text-anchor="start">K/Pdt/2004); Sukoharjo</text>
+<text x="188" y="703" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(4441 K/Pdt/2024)</text>
+<rect x="362" y="640" width="186" height="96" rx="6" class="plain"/>
+<text x="378" y="669" class="ink" font-size="12.5" font-weight="400" text-anchor="start">WALHI v. Lapindo</text>
+<text x="378" y="686" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Brantas, PN Jakarta</text>
+<text x="378" y="703" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Selatan 284/Pdt.G/2007</text>
+<rect x="552" y="640" width="186" height="96" rx="6" class="plain"/>
+<text x="568" y="669" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Udara Jakarta: PN</text>
+<text x="568" y="686" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Jakarta Pusat</text>
+<text x="568" y="703" class="ink" font-size="12.5" font-weight="400" text-anchor="start">374/Pdt.G/LH/2019;</text>
+<text x="568" y="720" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kasasi 2560 K/Pdt/2023</text>
+<rect x="742" y="640" width="186" height="96" rx="6" class="plain"/>
+<text x="758" y="669" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Gugatan karhutla,</text>
+<text x="758" y="686" class="ink" font-size="12.5" font-weight="400" text-anchor="start">misalnya Kallista Alam;</text>
+<text x="758" y="703" class="ink" font-size="12.5" font-weight="400" text-anchor="start">gugatan banjir Sumatera</text>
+<text x="758" y="720" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Utara 2026</text>
+<rect x="32" y="752" width="896" height="60" rx="6" class="box"/>
+<text x="48" y="781" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Gugatan tata usaha negara atas izin, dan uji materi peraturan di Mahkamah Agung atau undang-undang di Mahkamah Konstitusi, adalah</text>
+<text x="48" y="798" class="ink" font-size="12.5" font-weight="400" text-anchor="start">forum lain: yang digugat keputusan atau norma, bukan kerugian.</text>
+<text x="32" y="840" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 8 bagian 3.4, 5, 6, dan 7; UU 32/2009 Pasal 90 sampai 92; Perma 1/2002; Perma 1/2023.</text>
+</svg>

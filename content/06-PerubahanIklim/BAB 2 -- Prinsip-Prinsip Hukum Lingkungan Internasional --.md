@@ -55,7 +55,7 @@ graph LR
     B --> E[BAB 5: Hukum Adaptasi]
 ```
 
-Bab ini merupakan kelanjutan dari [[Buku-Ajar-Hukum-06-PerubahanIklim-01-Pengantar-Hukum-06-PerubahanIklim_BAB-01|BAB 1 tentang Pengantar]] dan menjadi fondasi normatif untuk memahami [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|Arsitektur Rezim Iklim Internasional]] dan bab-bab selanjutnya.
+Bab ini merupakan kelanjutan dari [[BAB 1 -- Pengantar Hukum Perubahan Iklim --|BAB 1 tentang Pengantar]] dan menjadi fondasi normatif untuk memahami [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|Arsitektur Rezim Iklim Internasional]] dan bab-bab selanjutnya.
 
 ### 5. Peta Konsep Bab
 
@@ -170,7 +170,7 @@ Prinsip 7 Deklarasi Rio memperkenalkan konsep yang menjadi sangat penting dan se
 > [!info] **Definisi**
 > **CBDR** (*Common But Differentiated Responsibilities and Respective Capabilities*): Prinsip yang menyatakan bahwa semua negara memiliki tanggung jawab bersama untuk melindungi lingkungan global, namun kontribusi masing-masing berbeda sesuai dengan tanggung jawab historis dan kapasitas saat ini.
 
-Prinsip CBDR bertumpu pada dua justifikasi yang saling melengkapi dan membentuk dasar moral serta praktis untuk diferensiasi kewajiban. Justifikasi pertama bersifat historis dan korektif: negara-negara maju, melalui proses industrialisasi yang dimulai sejak abad ke-18, telah menyumbangkan porsi terbesar dari emisi gas rumah kaca kumulatif yang kini berada di atmosfer. Data menunjukkan bahwa negara-negara Annex I bertanggung jawab atas sekitar 79% emisi CO2 kumulatif dari sektor energi antara tahun 1850-2011, sementara populasi mereka hanya sekitar 20% dari populasi global.[^20] Berdasarkan prinsip keadilan korektif, mereka yang telah menyebabkan masalah memiliki tanggung jawab lebih besar untuk memperbaikinya.
+Prinsip CBDR bertumpu pada dua justifikasi yang saling melengkapi dan membentuk dasar moral serta praktis untuk diferensiasi kewajiban. Justifikasi pertama bersifat historis dan korektif: negara-negara maju, melalui proses industrialisasi yang dimulai sejak abad ke-18, telah menyumbangkan porsi terbesar dari emisi gas rumah kaca kumulatif yang kini berada di atmosfer. Analisis Carbon Brief atas emisi CO₂ kumulatif 1850-2021, termasuk emisi dari perubahan penggunaan lahan dan kehutanan, menempatkan Amerika Serikat di urutan pertama dengan sekitar 20 persen dari total dunia, jauh di atas negara mana pun.[^20] Berdasarkan prinsip keadilan korektif, mereka yang telah menyebabkan masalah memiliki tanggung jawab lebih besar untuk memperbaikinya.
 
 Justifikasi kedua bersifat kapasitas dan distributif: negara-negara maju memiliki sumber daya finansial, teknologi, dan institusional yang jauh lebih besar untuk mengambil tindakan. Berdasarkan prinsip keadilan distributif, mereka yang lebih mampu seharusnya memikul beban yang lebih besar. Kedua justifikasi ini saling memperkuat dan membentuk dasar bagi arsitektur diferensiasi dalam rezim lingkungan internasional.
 
@@ -181,6 +181,30 @@ Justifikasi kedua bersifat kapasitas dan distributif: negara-negara maju memilik
 
 **Tabel 2.2.** Dua justifikasi prinsip CBDR
 
+Data yang sama memuat temuan yang sering mengejutkan mahasiswa: Indonesia berada di urutan kelima.
+
+| Urutan | Negara | Bagian emisi CO₂ kumulatif 1850-2021 |
+|--------|--------|--------------------------------------|
+| 1 | Amerika Serikat | 20,3% |
+| 2 | Tiongkok | 11,4% |
+| 3 | Rusia | 6,9% |
+| 4 | Brasil | 4,5% |
+| 5 | **Indonesia** | **4,1%** |
+| 6 | Jerman | 3,5% |
+| 7 | India | 3,4% |
+| 8 | Inggris | 3,0% |
+| 9 | Jepang | 2,7% |
+| 10 | Kanada | 2,6% |
+
+**Sepuluh negara dengan emisi CO₂ kumulatif terbesar, termasuk emisi lahan dan kehutanan** (sumber: [Carbon Brief, 2021](https://www.carbonbrief.org/analysis-which-countries-are-historically-responsible-for-climate-change/))
+
+Posisi Indonesia hampir seluruhnya berasal dari deforestasi dan kebakaran gambut, bukan dari bahan bakar fosil. Bila hanya emisi fosil yang dihitung, Indonesia tidak masuk sepuluh besar, dan bila dibagi per kapita, posisinya jauh di bawah negara-negara industri. Cara menghitung (lahan dimasukkan atau tidak, total atau per kapita, sejak 1850 atau sejak 1990) dengan demikian ikut menentukan siapa yang tampak "bertanggung jawab". Itulah sebabnya angka-angka ini selalu diperdebatkan di meja perundingan.
+
+> [!example] Dari ruang kelas: Dari mesin uap ke mobil Ford
+> Perkuliahan menelusuri akar tanggung jawab historis ke revolusi industri. Mesin uap yang disempurnakan James Watt pada akhir abad ke-18 membuat batu bara menjadi tenaga penggerak pabrik, kapal, dan kereta api, dan kota industri seperti London tumbuh di atas pembakaran batu bara. Seabad kemudian Karl Benz membuat mobil bermesin bensin (1886), dan Henry Ford membuat mobil terjangkau bagi banyak orang lewat produksi massal Model T (mulai 1908). Sejak itu minyak menyusul batu bara.
+>
+> Pesannya untuk hukum: CO₂ yang dilepas pada masa itu sebagian masih berada di atmosfer sekarang. Karena itu Inggris, dengan penduduk yang relatif kecil, tetap tercatat sekitar 3 persen dari emisi kumulatif dunia. Emisi bersifat kumulatif, sehingga tanggung jawab tidak bisa diukur hanya dari emisi tahun ini.
+
 #### 3.2 CBDR dalam Rezim Iklim
 
 Prinsip CBDR telah menjadi tulang punggung arsitektur rezim iklim internasional, meskipun penerapannya telah berevolusi seiring waktu mencerminkan pergeseran geopolitik dan ekonomi global. Dalam UNFCCC yang diadopsi pada tahun 1992, diferensiasi diwujudkan melalui pembagian negara ke dalam dua kategori: negara-negara Annex I (negara maju dan ekonomi transisi) yang memikul kewajiban lebih berat untuk mengurangi emisi dan menyediakan bantuan finansial dan teknologi, serta negara-negara non-Annex I (negara berkembang) yang kewajibannya lebih ringan.[^21]
@@ -188,6 +212,17 @@ Prinsip CBDR telah menjadi tulang punggung arsitektur rezim iklim internasional,
 Protokol Kyoto pada tahun 1997 membawa diferensiasi ini ke tingkat yang lebih konkret dengan hanya mewajibkan negara-negara Annex I untuk memenuhi target pengurangan emisi yang mengikat secara hukum, sementara negara-negara berkembang tidak memiliki kewajiban pengurangan kuantitatif. Pendekatan ini, meskipun konsisten dengan prinsip CBDR, akhirnya menjadi salah satu faktor yang menyebabkan Amerika Serikat menolak meratifikasi protokol tersebut dengan alasan tidak adanya partisipasi negara-negara berkembang utama seperti China dan India.
 
 Persetujuan Paris 2015 menandai pergeseran paradigma dalam penerapan CBDR dengan menerapkan pendekatan yang lebih fleksibel dan dinamis. Semua negara, termasuk negara berkembang, kini berkontribusi melalui Nationally Determined Contributions (NDC), namun diferensiasi tetap dipertahankan melalui bahasa "in the light of different national circumstances" dan fleksibilitas yang diberikan kepada negara berkembang dalam menentukan sifat dan ambisi kontribusi mereka.[^22]
+
+![Lima tonggak CBDR dari Deklarasi Rio 1992, UNFCCC, Protokol Kyoto, Persetujuan Paris, sampai Pendapat Penasihat ICJ 2025, beserta dua alasan pembedaan](hpi-bab-02-cbdr-rio-paris.svg)
+*CBDR bertahan sejak 1992, tetapi cara membedakannya bergeser dari daftar negara yang tetap ke kontribusi yang ditentukan sendiri oleh semua negara.*
+
+> [!example] Dari ruang kelas: Indonesia, Timor Leste, atau Australia?
+> Untuk menguji pemahaman CBDR, perkuliahan mengajukan pertanyaan sederhana: di antara Indonesia, Timor Leste, dan Australia, siapa yang semestinya memikul tanggung jawab paling besar? Jawaban yang diharapkan adalah Australia, dengan dua alasan CBDR. Dari sisi kemampuan, Australia adalah negara berpendapatan tinggi dan tercantum dalam Annex I sekaligus Annex II UNFCCC, sehingga wajib membantu pendanaan negara berkembang. Dari sisi kontribusi, emisi per kapita Australia jauh lebih tinggi daripada Indonesia, apalagi Timor Leste yang termasuk negara kurang berkembang.
+>
+> Namun data emisi kumulatif di atas menambah satu lapis: bila emisi lahan dan kehutanan dihitung, total emisi historis Indonesia justru lebih besar daripada Australia, karena Indonesia tercatat sekitar 4 persen sedangkan Australia tidak masuk sepuluh besar. Jadi jawabannya bergantung pada ukuran yang dipakai. CBDR tidak memberi jawaban otomatis; ia memaksa kita menjelaskan ukuran mana yang adil.
+
+> [!question]- Pertanyaan dari kelas: Karena Indonesia bukan negara Annex I, bolehkah Indonesia tetap mencemari?
+> Tidak. Status non-Annex I membedakan tingkat dan jenis kewajiban, tetapi tidak membebaskan. Pasal 4 ayat (1) UNFCCC memuat kewajiban umum bagi semua Pihak, misalnya menyusun inventarisasi emisi dan program mitigasi. Pasal 4 ayat (2) Persetujuan Paris mewajibkan setiap Pihak, termasuk Indonesia, menyiapkan, menyampaikan, dan mempertahankan NDC. Pendapat Penasihat ICJ 2025 juga menegaskan bahwa kewajiban uji tuntas (*due diligence*) untuk mencegah kerusakan sistem iklim berlaku bagi semua negara; CBDR hanya memengaruhi seberapa berat standar itu bagi masing-masing negara. Selain itu, sebagai salah satu penyumbang emisi lahan terbesar, Indonesia sulit meyakinkan siapa pun dengan argumen "bukan Annex I".
 
 > [!example] **Contoh: Indonesia dan CBDR**
 > Indonesia, sebagai negara berkembang, menggunakan argumen CBDR untuk menuntut pendanaan dari negara maju untuk aksi iklim domestik, transfer teknologi rendah karbon yang terjangkau, fleksibilitas dalam mencapai target NDC termasuk dukungan internasional untuk target kondisional, serta bantuan untuk adaptasi dan kompensasi *loss and damage*.
@@ -263,6 +298,14 @@ Penerapan prinsip pencemar membayar dalam konteks perubahan iklim telah mengambi
 
 Dimensi yang lebih kontroversial dari prinsip pencemar membayar dalam konteks iklim muncul dalam negosiasi tentang *loss and damage*. Negara-negara berkembang, khususnya negara-negara kepulauan kecil yang paling rentan, berpendapat bahwa prinsip ini mengharuskan negara-negara maju sebagai emitter historis utama untuk memberikan kompensasi atas kerusakan yang telah dan akan terjadi akibat perubahan iklim. Pembentukan Loss and Damage Fund pada COP27 di Sharm el-Sheikh pada tahun 2022 merupakan pengakuan parsial terhadap argumen ini, meskipun negara-negara maju terus menolak penggunaan bahasa "kompensasi" atau "tanggung jawab hukum."[^32]
 
+> [!example] Dari ruang kelas: Pajak karbon bekerja seperti cukai rokok
+> Perkuliahan membandingkan pajak karbon dengan cukai rokok. Cukai rokok tidak dimaksudkan untuk membayar biaya pengobatan setiap perokok; tujuannya membuat rokok lebih mahal sehingga orang mengurangi konsumsinya. Pajak karbon bekerja dengan logika serupa: ia memberi harga pada setiap ton emisi agar pencemar mencari cara produksi yang lebih bersih. Pajak ini masuk ke kas negara dan tidak otomatis dipakai untuk memulihkan kerusakan tertentu.
+>
+> Di Indonesia, pajak karbon diperkenalkan oleh Pasal 13 [UU No. 7 Tahun 2021 tentang Harmonisasi Peraturan Perpajakan](https://peraturan.go.id/id/uu-no-7-tahun-2021) dengan tarif paling rendah Rp30 per kilogram CO₂ ekuivalen. Namun hingga akhir 2026 pajak itu belum dipungut. Kementerian Keuangan menyatakan pajak karbon hanya ditunda, bukan dibatalkan ([Kontan, September 2026](https://nasional.kontan.co.id/news/kemenkeu-tegaskan-pajak-karbon-hanya-ditunda-bukan-dibatalkan)).
+
+> [!question]- Pertanyaan dari kelas: Kalau pencemar sudah membayar pajak karbon, apakah ia bebas dari tanggung jawab atas kerusakan?
+> Tidak. Pajak karbon adalah instrumen fiskal untuk mengubah perilaku, bukan ganti rugi. Pembayaran pajak tidak menghapus tanggung jawab perdata. Dalam hukum Indonesia, setiap orang yang melakukan perbuatan melanggar hukum berupa pencemaran atau perusakan lingkungan yang menimbulkan kerugian tetap wajib membayar ganti rugi menurut Pasal 87 [UU No. 32 Tahun 2009](https://peraturan.go.id/id/uu-no-32-tahun-2009). Dengan kata lain, prinsip pencemar membayar punya dua wajah: membayar harga emisinya di depan (pajak atau izin emisi), dan membayar kerusakan yang ditimbulkannya di belakang (ganti rugi). Yang pertama tidak menggantikan yang kedua.
+
 > [!tip] **Kotak Pengayaan: Siapa "Pencemar" dalam Perubahan Iklim?**
 > Pertanyaan siapa yang seharusnya menanggung biaya dalam konteks perubahan iklim sangat kompleks dan memiliki implikasi kebijakan yang signifikan. Apakah tanggung jawab harus dibebankan pada negara-negara yang emisinya tinggi, pada perusahaan-perusahaan fosil yang memproduksi dan memasarkan bahan bakar, atau pada konsumen individu yang mengonsumsi energi dan produk?
 >
@@ -303,6 +346,16 @@ Permasalahan *discount rate* atau tingkat diskonto juga menimbulkan perdebatan y
 >
 > Putusan ini merupakan contoh sukses litigasi berbasis keadilan antargenerasi dan telah menginspirasi kasus-kasus serupa di berbagai yurisdiksi.
 
+### 7. Perkembangan Terkini (per Desember 2026)
+
+Prinsip-prinsip dalam bab ini kini banyak ditafsirkan oleh pengadilan dan badan internasional. Berikut perkembangan yang relevan sampai Desember 2026.
+
+1. **Tiga pendapat penasihat dalam dua tahun.** Sebelum ICJ, [ITLOS](https://www.itlos.org/en/main/cases/list-of-cases/request-for-an-advisory-opinion-submitted-by-the-commission-of-small-island-states-on-climate-change-and-international-law-request-for-advisory-opinion-submitted-to-the-tribunal/) pada 21 Mei 2024 menyatakan emisi gas rumah kaca adalah pencemaran laut menurut UNCLOS, dan negara wajib mengambil semua langkah yang perlu dengan uji tuntas yang ketat. Ini adalah prinsip *no harm* (sub-bab 1.2) dan kehati-hatian (sub-bab 4) yang dipakai dalam rezim hukum laut.
+2. **Mahkamah HAM Antar-Amerika.** Pendapat Penasihat OC-32/25, yang diumumkan Juli 2025 atas permintaan Chile dan Kolombia, mengaitkan perubahan iklim dengan hak atas lingkungan yang sehat dan memperketat standar uji tuntas negara. Bagian yang paling diperdebatkan adalah perlakuannya terhadap larangan kerusakan lingkungan yang masif dan tak terpulihkan sebagai norma *jus cogens* ([Verfassungsblog](https://verfassungsblog.de/climate-change-and-the-environment-at-iacthr/)). Bagi bab ini, pendapat tersebut memperlihatkan keadilan antargenerasi (sub-bab 6) yang dibaca melalui hak asasi manusia.
+3. **Mahkamah Afrika belum berpendapat.** Permintaan pendapat penasihat iklim yang diajukan Pan African Lawyers Union pada Mei 2025 ke Mahkamah HAM Afrika masih dalam proses ([Verfassungsblog](https://verfassungsblog.de/african-court-on-human-and-peoples-rights-climate-advisory-opinion/)). Jangan menyebutnya sebagai pendapat yang sudah ada.
+4. **Majelis Umum PBB menindaklanjuti Pendapat ICJ.** Pada 20 Mei 2026 Majelis Umum mengadopsi resolusi yang diajukan sebagai rancangan A/80/L.65 dengan 141 suara setuju, 8 menolak, dan 28 abstain. Resolusi ini antara lain meminta Sekretaris Jenderal melaporkan langkah negara-negara untuk mematuhi kewajiban yang diuraikan ICJ ([EJIL: Talk!](https://www.ejiltalk.org/from-opinion-to-action-the-general-assembly-votes-to-operationalize-the-icjs-climate-advisory-opinion/)). Pendapat yang tidak mengikat itu dengan demikian mulai masuk ke mekanisme politik PBB.
+5. **Pencemar membayar di Indonesia masih menunggu.** Pajak karbon menurut UU HPP belum dipungut dan pemerintah menyatakan hanya menundanya ([Kontan](https://nasional.kontan.co.id/news/kemenkeu-tegaskan-pajak-karbon-hanya-ditunda-bukan-dibatalkan)). Instrumen yang berjalan adalah perdagangan karbon, yang dasar hukumnya kini [Perpres No. 110 Tahun 2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025); lihat [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]].
+
 ---
 
 ## C. STUDI KASUS
@@ -313,7 +366,9 @@ Permasalahan *discount rate* atau tingkat diskonto juga menimbulkan perdebatan y
 
 Pada 29 Maret 2023, Majelis Umum PBB mengadopsi resolusi yang meminta Mahkamah Internasional (ICJ) memberikan pendapat hukum (*advisory opinion*) tentang kewajiban negara terkait perubahan iklim. Resolusi ini diprakarsai oleh Vanuatu dan didukung oleh lebih dari 100 negara.
 
-Pada tahun 2025, ICJ mengeluarkan *advisory opinion* yang bersejarah, menegaskan bahwa prinsip *no harm* Stockholm/Rio berlaku dalam konteks perubahan iklim.
+Pada 23 Juli 2025, ICJ dengan suara bulat menyampaikan *advisory opinion* yang bersejarah, menegaskan bahwa prinsip *no harm* Stockholm/Rio berlaku dalam konteks perubahan iklim.
+
+Beberapa pokok pendapat itu yang paling banyak dibahas para komentator adalah sebagai berikut. Pertama, perjanjian iklim (UNFCCC, Protokol Kyoto, dan Persetujuan Paris) tidak menyingkirkan hukum kebiasaan internasional; kewajiban mencegah kerusakan lingkungan yang signifikan dan kewajiban bekerja sama tetap berlaku berdampingan. Kedua, kewajiban itu dijalankan dengan uji tuntas yang ketat, dan tingkat ketatnya dipengaruhi oleh kemampuan masing-masing negara, sehingga CBDR ikut membentuk isi kewajiban. Ketiga, Mahkamah membaca batas 1,5°C sebagai tujuan utama yang disepakati Para Pihak Persetujuan Paris. Keempat, pelanggaran kewajiban ini dapat menjadi perbuatan yang salah secara internasional, dan Mahkamah menyebut bahwa kegagalan mengambil langkah yang patut, termasuk melalui produksi, pemberian izin, atau subsidi bahan bakar fosil, dapat termasuk di dalamnya. Pendapat ini tidak mengikat, tetapi berwibawa sebagai penafsiran hukum yang berlaku. Untuk kritik atas apa yang tidak dijawab Mahkamah, lihat Odermatt di Bacaan lanjutan.
 
 **Fakta Kunci:**
 1. Vanuatu adalah negara kepulauan kecil yang sangat rentan terhadap kenaikan muka laut
@@ -390,6 +445,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari satu kasus litigasi iklim yang menggunakan argumen keadilan antargenerasi dan identifikasi penerapan prinsip-prinsip yang dipelajari dalam bab ini!
 
+6. Dengan memakai data emisi kumulatif pada sub-bab 3.1, susun dua argumen: satu yang membela posisi Indonesia sebagai negara berkembang, dan satu yang menuntut Indonesia berbuat lebih banyak. Ukuran apa (total, per kapita, dengan atau tanpa emisi lahan) yang dipakai masing-masing argumen?
+
+7. Sebuah perusahaan berargumen bahwa karena kelak membayar pajak karbon, ia tidak dapat digugat atas kerusakan akibat emisinya. Tanggapi argumen ini dengan prinsip pencemar membayar dan hukum Indonesia!
+
 ---
 
 ### 3. Tes Formatif
@@ -444,7 +503,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-b, 4-c, 5-b, 6-S, 7-B, 8-S, 9-B, 10-S
 
@@ -456,7 +515,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|BAB 3]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -486,8 +545,8 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- Declaration of the United Nations Conference on the Human Environment (Stockholm Declaration), 1972. [[01-Traktat_Stockholm_Declaration_1972]]
-- Rio Declaration on Environment and Development, 1992. [[01-Traktat_Rio_Declaration_1992]]
+- Declaration of the United Nations Conference on the Human Environment (Stockholm Declaration), 1972. Deklarasi Stockholm 1972
+- Rio Declaration on Environment and Development, 1992. [Deklarasi Rio 1992](https://www.un.org/en/conferences/environment/rio1992)
 
 **Sumber Sekunder:**
 - Sands, P. & Peel, J. (2018). *Principles of International Environmental Law*. 4th ed. Cambridge: CUP.
@@ -495,23 +554,29 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 - Weiss, E. B. (1989). *In Fairness to Future Generations*. Tokyo: UNU.
 
 **Sumber Pendukung:**
-- ICJ Advisory Opinion on Climate Change, 2025. [[02-Yurisprudensi-Internasional_ICJ_Climate_AO_2025]]
+- ICJ Advisory Opinion on Climate Change, 2025. [Pendapat Nasihat ICJ tentang Perubahan Iklim (2025)](https://www.icj-cij.org/case/187)
 - Heede, R. (2014). "Tracing anthropogenic carbon dioxide and methane emissions to fossil fuel and cement producers." *Climatic Change*.
+
+**Bacaan lanjutan pilihan pengajar**
+- International Law Commission (2001). [Draft Articles on Prevention of Transboundary Harm from Hazardous Activities, with commentaries](https://legal.un.org/ilc/texts/instruments/english/commentaries/9_7_2001.pdf). Dibaca untuk menelusuri akar prinsip pencegahan dari *Trail Smelter* ke Prinsip 21 Stockholm dan Prinsip 2 Rio.
+- Odermatt, J. (2025). ["What the Court Didn't Say"](https://verfassungsblog.de/what-the-court-didnt-say/). *Verfassungsblog*, 30 Juli 2025. Dibaca sebagai penyeimbang Studi Kasus: apa saja yang sengaja tidak dijawab ICJ.
+- Tan, F. (2025). ["New Standards in Government Framework Litigation"](https://verfassungsblog.de/new-standards-in-government-framework-litigation/). *Verfassungsblog*, 5 Agustus 2025. Dibaca untuk melihat bagaimana standar uji tuntas ICJ dapat dipakai dalam gugatan terhadap kebijakan iklim pemerintah, lanjutan dari contoh Urgenda dan Neubauer.
+- Pelapor Khusus PBB tentang Perubahan Iklim dan HAM (2024). [Laporan A/79/168 tentang kerugian dan kerusakan](https://undocs.org/A/79/168). Dibaca untuk melihat prinsip pencemar membayar dan *loss and damage* dari sudut hak asasi manusia.
 
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[01-Traktat_Stockholm_Declaration_1972]] - Teks Deklarasi Stockholm
-- [[01-Traktat_Rio_Declaration_1992]] - Teks Deklarasi Rio
-- [[01-Traktat_UNFCCC_1992]] - Konvensi yang mengadopsi prinsip-prinsip Rio
-- [[02-Yurisprudensi-Internasional_ICJ_Climate_AO_2025]] - Penerapan prinsip-prinsip dalam yurisprudensi
+- Deklarasi Stockholm 1972 - Teks Deklarasi Stockholm
+- [Deklarasi Rio 1992](https://www.un.org/en/conferences/environment/rio1992) - Teks Deklarasi Rio
+- [UNFCCC 1992](https://unfccc.int/resource/docs/convkp/conveng.pdf) - Konvensi yang mengadopsi prinsip-prinsip Rio
+- [Pendapat Nasihat ICJ tentang Perubahan Iklim (2025)](https://www.icj-cij.org/case/187) - Penerapan prinsip-prinsip dalam yurisprudensi
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-01-Pengantar-Hukum-06-PerubahanIklim_BAB-01|BAB 1: Pengantar Hukum Perubahan Iklim]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|BAB 3: Arsitektur Rezim Iklim Internasional]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 1 -- Pengantar Hukum Perubahan Iklim --|BAB 1: Pengantar Hukum Perubahan Iklim]]
+- → [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3: Arsitektur Rezim Iklim Internasional]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 
@@ -559,7 +624,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 [^19]: Christopher D Stone, 'Common but Differentiated Responsibilities in International Law' (2004) 98 AJIL 276.
 
-[^20]: [Intergovernmental Panel on Climate Change](https://www.ipcc.ch/report/ar6/syr/), *Climate Change 2014: Mitigation of Climate Change* (CUP 2015) 126-127.
+[^20]: Simon Evans, '[Analysis: Which countries are historically responsible for climate change?](https://www.carbonbrief.org/analysis-which-countries-are-historically-responsible-for-climate-change/)' *Carbon Brief* (5 October 2021).
 
 [^21]: [United Nations Framework Convention on Climate Change](https://unfccc.int/process-and-meetings/what-is-the-united-nations-framework-convention-on-climate-change) (adopted 9 May 1992, entered into force 21 March 1994) 1771 UNTS 107, arts 4(1)-(2).
 

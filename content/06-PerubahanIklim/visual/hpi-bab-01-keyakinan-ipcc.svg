@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 652" width="960" height="652" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Keyakinan ilmiah naik bersama konsentrasi CO2</title>
+<desc id="d">Enam kartu laporan IPCC dari 1990 sampai 2021 dengan bahasa keyakinan masing-masing dan batang yang meninggi, di bawahnya konsentrasi CO2 tahunan di Mauna Loa pada tahun yang sama: 354, 361, 371, 384, 397, dan 416 ppm.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="652" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Keyakinan ilmiah naik bersama konsentrasi CO2</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Dari 1990 ke 2021 bahasa IPCC bergeser dari "belum dapat dideteksi" ke "tidak diragukan". Dalam rentang yang sama konsentrasi CO2</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">naik sekitar 60 ppm.</text>
+<text x="32" y="116" class="mut" font-size="11.5" font-weight="600" text-anchor="start">BAHASA KEYAKINAN LAPORAN PENILAIAN IPCC (KELOMPOK KERJA I)</text>
+<rect x="32" y="132" width="140" height="236" rx="6" class="plain"/>
+<text x="48" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">1990</text>
+<text x="48" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">FAR</text>
+<text x="48" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemanasan</text>
+<text x="48" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">konsisten dengan</text>
+<text x="48" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">model, tetapi</text>
+<text x="48" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">belum dapat</text>
+<text x="48" y="263" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dideteksi tegas</text>
+<text x="48" y="280" class="ink" font-size="12.5" font-weight="400" text-anchor="start">di atas variasi</text>
+<text x="48" y="297" class="ink" font-size="12.5" font-weight="400" text-anchor="start">alami</text>
+<text x="48" y="316" class="mut" font-size="11" font-weight="400" text-anchor="start">belum ada angka</text>
+<rect x="52" y="410" width="100" height="10" rx="4" class="mk"/>
+<rect x="183" y="132" width="140" height="236" rx="6" class="plain"/>
+<text x="199" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">1995</text>
+<text x="199" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">SAR</text>
+<text x="199" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">"Balance of</text>
+<text x="199" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">evidence"</text>
+<text x="199" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menunjukkan</text>
+<text x="199" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengaruh manusia</text>
+<text x="199" y="263" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang dapat</text>
+<text x="199" y="280" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dilihat</text>
+<text x="199" y="299" class="mut" font-size="11" font-weight="400" text-anchor="start">belum ada angka</text>
+<rect x="203" y="402" width="100" height="18" rx="4" class="mk"/>
+<rect x="334" y="132" width="140" height="236" rx="6" class="box"/>
+<text x="350" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">2001</text>
+<text x="350" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">TAR</text>
+<text x="350" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Sebagian besar</text>
+<text x="350" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pemanasan 50</text>
+<text x="350" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tahun terakhir</text>
+<text x="350" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">"likely" akibat</text>
+<text x="350" y="263" class="ink" font-size="12.5" font-weight="400" text-anchor="start">gas rumah kaca</text>
+<text x="350" y="282" class="mut" font-size="11" font-weight="400" text-anchor="start">&gt; 66 persen</text>
+<rect x="354" y="384" width="100" height="36" rx="4" class="mk"/>
+<rect x="485" y="132" width="140" height="236" rx="6" class="box"/>
+<text x="501" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">2007</text>
+<text x="501" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">AR4</text>
+<text x="501" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">"Very likely"</text>
+<text x="501" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">akibat kenaikan</text>
+<text x="501" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">gas rumah kaca</text>
+<text x="501" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">buatan manusia</text>
+<text x="501" y="265" class="mut" font-size="11" font-weight="400" text-anchor="start">&gt; 90 persen</text>
+<rect x="505" y="366" width="100" height="54" rx="4" class="mk"/>
+<rect x="636" y="132" width="140" height="236" rx="6" class="box"/>
+<text x="652" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">2013</text>
+<text x="652" y="178" class="ink" font-size="14" font-weight="600" text-anchor="start">AR5</text>
+<text x="652" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">"Extremely</text>
+<text x="652" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">likely" pengaruh</text>
+<text x="652" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">manusia penyebab</text>
+<text x="652" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dominan</text>
+<text x="652" y="265" class="mut" font-size="11" font-weight="400" text-anchor="start">&gt; 95 persen</text>
+<rect x="656" y="350" width="100" height="70" rx="4" class="mk"/>
+<rect x="787" y="132" width="140" height="236" rx="6" class="acc"/>
+<text x="803" y="159" class="mut" font-size="11" font-weight="600" text-anchor="start">2021</text>
+<text x="803" y="178" class="acct" font-size="14" font-weight="600" text-anchor="start">AR6</text>
+<text x="803" y="195" class="ink" font-size="12.5" font-weight="400" text-anchor="start">"Unequivocal":</text>
+<text x="803" y="212" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengaruh manusia</text>
+<text x="803" y="229" class="ink" font-size="12.5" font-weight="400" text-anchor="start">telah</text>
+<text x="803" y="246" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menghangatkan</text>
+<text x="803" y="263" class="ink" font-size="12.5" font-weight="400" text-anchor="start">atmosfer, laut,</text>
+<text x="803" y="280" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan daratan</text>
+<text x="803" y="299" class="mut" font-size="11" font-weight="400" text-anchor="start">tidak diragukan</text>
+<rect x="807" y="334" width="100" height="86" rx="4" class="accsolid"/>
+<line x1="32" y1="420" x2="928" y2="420" class="axis"/>
+<text x="32" y="438" class="mut" font-size="11" font-weight="400" text-anchor="start">Tinggi batang: kekuatan bahasa keyakinan (ilustratif, bukan skala angka).</text>
+<text x="32" y="472" class="mut" font-size="11.5" font-weight="600" text-anchor="start">KONSENTRASI CO2 RATA-RATA TAHUNAN DI MAUNA LOA PADA TAHUN LAPORAN (ppm)</text>
+<rect x="32" y="484" width="140" height="40" rx="6" class="plain"/>
+<text x="102.0" y="510" class="ink" font-size="14" font-weight="600" text-anchor="middle">354 ppm</text>
+<rect x="183" y="484" width="140" height="40" rx="6" class="plain"/>
+<text x="253.0" y="510" class="ink" font-size="14" font-weight="600" text-anchor="middle">361 ppm</text>
+<rect x="334" y="484" width="140" height="40" rx="6" class="plain"/>
+<text x="404.0" y="510" class="ink" font-size="14" font-weight="600" text-anchor="middle">371 ppm</text>
+<rect x="485" y="484" width="140" height="40" rx="6" class="plain"/>
+<text x="555.0" y="510" class="ink" font-size="14" font-weight="600" text-anchor="middle">384 ppm</text>
+<rect x="636" y="484" width="140" height="40" rx="6" class="plain"/>
+<text x="706.0" y="510" class="ink" font-size="14" font-weight="600" text-anchor="middle">397 ppm</text>
+<rect x="787" y="484" width="140" height="40" rx="6" class="acc"/>
+<text x="857.0" y="510" class="acct" font-size="14" font-weight="600" text-anchor="middle">416 ppm</text>
+<rect x="32" y="548" width="896" height="60" rx="6" class="box"/>
+<text x="48" y="577" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Sebelum IPCC: pengukuran Keeling dimulai 1958 (rata-rata 1959: 316 ppm). Laporan internal Exxon 1982 sudah memproyeksikan</text>
+<text x="48" y="594" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pemanasan akibat CO2. Sesudah AR6: 424,6 ppm pada 2024 dan 427,4 ppm pada 2025.</text>
+<text x="32" y="632" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 1 bagian 1.2; laporan penilaian IPCC FAR sampai AR6 (WG I); NOAA GML, rata-rata tahunan Mauna Loa.</text>
+</svg>

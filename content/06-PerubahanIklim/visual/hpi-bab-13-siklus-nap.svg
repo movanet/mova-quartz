@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 712" width="960" height="712" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Siklus NAP: empat elemen yang terus berputar</title>
+<desc id="d">Lingkaran empat elemen proses NAP (meletakkan dasar, persiapan, strategi pelaksanaan, pelaporan dan peninjauan) mengelilingi lingkaran pusat. Di bawahnya kaitan dengan target dimensional UAE Framework dan NAP Indonesia 2026-2030.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="712" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Siklus NAP: empat elemen yang terus berputar</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Pedoman teknis LEG membagi proses rencana adaptasi nasional ke dalam empat elemen. Elemen D mengembalikan pelajaran ke elemen A.</text>
+<circle cx="480" cy="316" r="78" class="acc"/>
+<text x="480" y="310" class="acct" font-size="16" font-weight="600" text-anchor="middle">Proses NAP</text>
+<text x="480" y="330" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">berulang, bukan</text>
+<text x="480" y="346" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">sekali jadi</text>
+<rect x="344" y="112" width="272" height="116" rx="6" class="box"/>
+<text x="360" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">ELEMEN A</text>
+<text x="360" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Meletakkan dasar</text>
+<text x="360" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mandat nasional, penilaian</text>
+<text x="360" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kapasitas, kesenjangan informasi.</text>
+<rect x="612" y="258" width="272" height="116" rx="6" class="box"/>
+<text x="628" y="285" class="mut" font-size="11" font-weight="600" text-anchor="start">ELEMEN B</text>
+<text x="628" y="304" class="ink" font-size="14" font-weight="600" text-anchor="start">Persiapan</text>
+<text x="628" y="321" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Sintesis informasi, kajian</text>
+<text x="628" y="338" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kerentanan, opsi adaptasi.</text>
+<rect x="344" y="424" width="272" height="116" rx="6" class="box"/>
+<text x="360" y="451" class="mut" font-size="11" font-weight="600" text-anchor="start">ELEMEN C</text>
+<text x="360" y="470" class="ink" font-size="14" font-weight="600" text-anchor="start">Strategi pelaksanaan</text>
+<text x="360" y="487" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Prioritas, rencana pelaksanaan,</text>
+<text x="360" y="504" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mobilisasi sumber daya.</text>
+<rect x="76" y="258" width="272" height="116" rx="6" class="box"/>
+<text x="92" y="285" class="mut" font-size="11" font-weight="600" text-anchor="start">ELEMEN D</text>
+<text x="92" y="304" class="ink" font-size="14" font-weight="600" text-anchor="start">Pelaporan, pemantauan,</text>
+<text x="92" y="323" class="ink" font-size="14" font-weight="600" text-anchor="start">peninjauan</text>
+<text x="92" y="340" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Belajar dari hasil, lalu</text>
+<text x="92" y="357" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memperbarui rencana.</text>
+<path d="M616.0 170.0 Q748.0 170.0 748.0 254.0" class="lna" marker-end="url(#ha)"/>
+<path d="M748.0 374.0 Q748.0 482.0 620.0 482.0" class="lna" marker-end="url(#ha)"/>
+<path d="M344.0 482.0 Q212.0 482.0 212.0 378.0" class="lna" marker-end="url(#ha)"/>
+<path d="M212.0 258.0 Q212.0 170.0 340.0 170.0" class="lna" marker-end="url(#ha)"/>
+<rect x="32" y="572" width="440" height="96" rx="6" class="plain"/>
+<text x="48" y="599" class="mut" font-size="11" font-weight="600" text-anchor="start">UAE FRAMEWORK 2023</text>
+<text x="48" y="618" class="ink" font-size="14" font-weight="600" text-anchor="start">Empat target dimensional</text>
+<text x="48" y="635" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Asesmen risiko, perencanaan, pelaksanaan, serta pemantauan</text>
+<text x="48" y="652" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan evaluasi. Siklusnya sama dengan empat elemen di atas.</text>
+<rect x="488" y="572" width="440" height="96" rx="6" class="plain"/>
+<text x="504" y="599" class="mut" font-size="11" font-weight="600" text-anchor="start">INDONESIA</text>
+<text x="504" y="618" class="ink" font-size="14" font-weight="600" text-anchor="start">NAP 2026-2030</text>
+<text x="504" y="635" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Disampaikan ke UNFCCC pada 13 November 2025, sebelumnya</text>
+<text x="504" y="652" class="ink" font-size="12.5" font-weight="400" text-anchor="start">adaptasi ditempuh lewat RAN-API.</text>
+<text x="32" y="692" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 13 bagian 4.2; pedoman teknis LEG 2012; Keputusan 2/CMA.5; NAP Indonesia 2026-2030.</text>
+</svg>

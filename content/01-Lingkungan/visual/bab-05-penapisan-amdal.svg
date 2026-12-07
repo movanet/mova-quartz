@@ -64,8 +64,9 @@ text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
 <rect x="56" y="520" width="288" height="108" rx="6" class="box"/>
 <text x="72" y="551" class="ink" font-size="14" font-weight="600" text-anchor="start">SPPL</text>
 <text x="72" y="568" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pernyataan kesanggupan</text>
-<text x="72" y="585" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(self-declaration), didaftarkan ke</text>
-<text x="72" y="602" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dinas LH. Bukan hasil kajian.</text>
+<text x="72" y="585" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(self-declaration), terintegrasi</text>
+<text x="72" y="602" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dengan NIB lewat OSS (Pasal 35). Bukan</text>
+<text x="72" y="619" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hasil kajian.</text>
 <rect x="520" y="520" width="408" height="64" rx="6" class="box"/>
 <text x="536" y="551" class="ink" font-size="14" font-weight="600" text-anchor="start">Persetujuan Lingkungan</text>
 <text x="536" y="568" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menggantikan Izin Lingkungan sejak UU Cipta Kerja.</text>

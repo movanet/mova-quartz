@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 432" width="960" height="432" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Lini masa rancangan undang-undang iklim</title>
+<desc id="d">Lini masa tujuh butir tentang status RUU iklim Indonesia, Oktober 2025 sampai Desember 2026.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="432" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Lini masa rancangan undang-undang iklim</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Dari Perpres 110/2025 sampai Prolegnas Prioritas 2027. Titik hijau: tonggak status; titik berongga dengan garis putus-putus: hanya</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">dari pemberitaan.</text>
+<path d="M64 236 L896 236" class="axis"/>
+<circle cx="64.0" cy="236" r="6" class="mk"/>
+<path d="M64.0 228 L64.0 203" class="ln"/>
+<text x="64.0" y="147" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Okt 2025</text>
+<text x="64.0" y="165" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Perpres 110/2025</text>
+<text x="64.0" y="180" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">berlaku, mencabut</text>
+<text x="64.0" y="195" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Perpres 98/2021</text>
+<circle cx="182.85714285714286" cy="236" r="6" class="mk"/>
+<path d="M182.85714285714286 244 L182.85714285714286 264" class="ln"/>
+<text x="182.85714285714286" y="280" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">27 Okt 2025</text>
+<text x="182.85714285714286" y="298" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Second NDC</text>
+<text x="182.85714285714286" y="313" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">disampaikan ke</text>
+<text x="182.85714285714286" y="328" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">UNFCCC</text>
+<circle cx="301.7142857142857" cy="236" r="6" class="accsolid"/>
+<path d="M301.7142857142857 228 L301.7142857142857 203" class="ln"/>
+<text x="301.7142857142857" y="147" class="acct" font-size="12.5" font-weight="600" text-anchor="middle">4 Feb 2026</text>
+<text x="301.7142857142857" y="165" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Baleg DPR menunda</text>
+<text x="301.7142857142857" y="180" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">harmonisasi RUU</text>
+<text x="301.7142857142857" y="195" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">iklim</text>
+<circle cx="420.57142857142856" cy="236" r="6" class="bg"/>
+<circle cx="420.57142857142856" cy="236" r="6" class="ln dash"/>
+<path d="M420.57142857142856 244 L420.57142857142856 264" class="ln dash"/>
+<text x="420.57142857142856" y="280" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Mar 2026</text>
+<text x="420.57142857142856" y="298" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Perdebatan:</text>
+<text x="420.57142857142856" y="313" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">digabung dengan</text>
+<text x="420.57142857142856" y="328" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">RUU lain atau</text>
+<text x="420.57142857142856" y="343" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">berdiri sendiri</text>
+<circle cx="539.4285714285714" cy="236" r="6" class="bg"/>
+<circle cx="539.4285714285714" cy="236" r="6" class="ln dash"/>
+<path d="M539.4285714285714 228 L539.4285714285714 203" class="ln dash"/>
+<text x="539.4285714285714" y="147" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Sep 2026</text>
+<text x="539.4285714285714" y="165" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Rancangan</text>
+<text x="539.4285714285714" y="180" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">tersendiri disebut</text>
+<text x="539.4285714285714" y="195" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">sedang disiapkan</text>
+<circle cx="658.2857142857143" cy="236" r="6" class="mk"/>
+<path d="M658.2857142857143 244 L658.2857142857143 264" class="ln"/>
+<text x="658.2857142857143" y="280" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">6 Okt 2026</text>
+<text x="658.2857142857143" y="298" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Draf final RUU</text>
+<text x="658.2857142857143" y="313" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">PPIB (157 pasal)</text>
+<text x="658.2857142857143" y="328" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">diterima Komisi</text>
+<text x="658.2857142857143" y="343" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">XII</text>
+<circle cx="777.1428571428571" cy="236" r="6" class="bg"/>
+<circle cx="777.1428571428571" cy="236" r="6" class="ln dash"/>
+<path d="M777.1428571428571 228 L777.1428571428571 203" class="ln dash"/>
+<text x="777.1428571428571" y="132" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">25 Nov 2026</text>
+<text x="777.1428571428571" y="150" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Prolegnas</text>
+<text x="777.1428571428571" y="165" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Prioritas 2027</text>
+<text x="777.1428571428571" y="180" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">tanpa RUU iklim</text>
+<text x="777.1428571428571" y="195" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">tersendiri</text>
+<circle cx="896.0" cy="236" r="6" class="accsolid"/>
+<path d="M896.0 244 L896.0 264" class="ln"/>
+<text x="896.0" y="280" class="acct" font-size="12.5" font-weight="600" text-anchor="middle">Des 2026</text>
+<text x="896.0" y="298" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">RUU iklim masih</text>
+<text x="896.0" y="313" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">rancangan</text>
+<path d="M64 384 L104 384" class="ln"/>
+<text x="112" y="388" class="mut" font-size="11.5" font-weight="400" text-anchor="start">sumber resmi</text>
+<path d="M240 384 L280 384" class="ln dash"/>
+<text x="288" y="388" class="mut" font-size="11.5" font-weight="400" text-anchor="start">hanya pemberitaan</text>
+<text x="32" y="412" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: peraturan.go.id; UNFCCC NDC Registry; dpr.go.id; mpr.go.id; Mongabay, Katadata, Kompas. Disusun untuk BAB 7.</text>
+</svg>

@@ -100,6 +100,9 @@ Para sarjana, terutama David Schlosberg dalam [*Defining Environmental Justice*]
 
 Tiga dimensi ini berguna sebagai alat analisis. Untuk setiap kasus lingkungan, ajukan ketiga pertanyaan itu secara berurutan, dan Saudara akan menemukan bahwa kasus yang tampak teknis sering menyimpan persoalan keadilan.
 
+> [!example] Dari ruang kelas: Membagi beban seperti membagi pekerjaan rumah
+> Untuk menjelaskan keadilan distributif, dosen mengajak kelas membicarakan pembagian kewajiban dalam rumah tangga: mencari nafkah, memasak, mengasuh anak. Kesimpulan diskusinya bukan bahwa semua harus dibagi lima puluh lima puluh, melainkan bahwa beban dibagi secara adil menurut kemampuan dan manfaat yang diterima, dan tidak boleh ada satu pihak yang terus memikul semuanya. Keadilan distributif dalam lingkungan bekerja dengan logika yang sama: pertanyaannya bukan apakah setiap orang menghirup polusi dalam jumlah persis sama, melainkan apakah ada kelompok yang terus menanggung beban sementara kelompok lain menikmati manfaatnya. Untuk keadilan prosedural, dosen memberi contoh yang lebih pribadi: ia tidak pernah diundang ketika pabrik di sekitar tempat tinggalnya didirikan. Kebanyakan warga mengalami hal yang sama, dan itulah sebabnya hak atas partisipasi dalam Pasal 65 ayat (2) UU 32/2009 terasa jauh dari kenyataan.
+
 ### 2. Distribusi Beban Lingkungan
 
 #### 2.1 Pola umum ketidakadilan distributif
@@ -112,6 +115,9 @@ Tiga dimensi ini berguna sebagai alat analisis. Untuk setiap kasus lingkungan, a
 | **Generasi mendatang** | Kerusakan yang tidak dapat dipulihkan, limbah B3 yang bertahan lama, sumber daya yang habis |
 
 Baris terakhir menunjukkan bahwa ketidakadilan juga dapat terjadi antarwaktu. Generasi mendatang tidak dapat bersuara dalam keputusan hari ini, padahal mereka mewarisi akibatnya. Baris ketiga mengingatkan bahwa ketidakadilan juga terjadi antarnegara; itulah sebabnya hukum internasional membatasi perdagangan limbah B3, yang dibahas di [[01-Lingkungan/BAB 2 -- Pengelolaan B3 dan Limbah B3 --|BAB 2]] dan [[01-Lingkungan/BAB 9 -- Hukum Lingkungan Internasional --|BAB 9]].
+
+> [!question]- Pertanyaan dari kelas: Mengapa limbah elektronik dan plastik dari negara maju bisa sampai ke pelabuhan Indonesia?
+> Pertanyaan ini muncul ketika kelas melihat pemberitaan tentang kontainer limbah elektronik yang tertahan di pelabuhan. Jawabannya ada pada selisih biaya dan celah aturan. Mengolah limbah dengan standar ketat di negara maju mahal, sedangkan biaya di negara berkembang lebih murah, sehingga ada dorongan ekonomi untuk mengirimnya keluar. Konvensi Basel menjawab dorongan itu dengan prosedur persetujuan atas dasar informasi awal, dan Amandemen Larangan (*Ban Amendment*), yang disahkan Indonesia dengan [Perpres 47/2005](https://peraturan.go.id/id/perpres-no-47-tahun-2005), melarang ekspor limbah berbahaya dari negara OECD, Uni Eropa, dan Liechtenstein ke negara lain. Sejak 1 Januari 2025 seluruh limbah elektronik juga tunduk pada prosedur persetujuan Basel. Celahnya ada di dalam negeri: limbah non-B3 tertentu masih boleh diimpor sebagai bahan baku industri, sehingga kiriman yang tercampur dapat lolos dengan dokumen yang tampak sah. Dari sudut bab ini, polanya adalah ketidakadilan distributif antarnegara: manfaat konsumsi dinikmati di satu tempat, bebannya dipindahkan ke tempat lain. Uraian hukumnya ada di [[01-Lingkungan/BAB 9 -- Hukum Lingkungan Internasional --|BAB 9]] bagian 6.1.
 
 #### 2.2 Contoh Indonesia: kabut asap kebakaran hutan dan lahan
 
@@ -167,6 +173,17 @@ Hak prosedural lingkungan biasa digambarkan dengan tiga pilar yang berasal dari 
 
 Indonesia bukan pihak Konvensi Aarhus, yang merupakan perjanjian regional Eropa. Namun ketiga pilar itu diterima dalam Pasal 65 ayat (2) UU 32/2009, yang secara eksplisit menyebut akses informasi, akses partisipasi, dan akses keadilan. Ketiganya saling bergantung: partisipasi tanpa informasi hanya formalitas, dan informasi tanpa akses keadilan tidak dapat dipaksakan. Ketika lingkaran orang yang dilibatkan dalam AMDAL dipersempit menjadi "masyarakat yang terkena dampak langsung", sebagaimana dibahas di [[01-Lingkungan/BAB 5 -- AMDAL dan Perizinan Lingkungan --|BAB 5]], yang dipertaruhkan adalah pilar kedua.
 
+#### 3.4 Pengakuan internasional dan tanggung jawab korporasi
+
+Hak atas lingkungan yang sehat juga diakui di tingkat global. Pada 28 Juli 2022 Majelis Umum PBB mengadopsi [Resolusi 76/300](https://docs.un.org/en/A/RES/76/300), yang mengakui hak atas lingkungan yang bersih, sehat, dan berkelanjutan sebagai hak asasi manusia. Resolusi Majelis Umum tidak mengikat seperti perjanjian, dan sampai Desember 2026 belum ada perjanjian global yang menjadikan hak ini kewajiban. Nilainya terletak pada pengakuan politik yang luas dan pada dalil yang dapat dipakai di pengadilan nasional. Bagi Indonesia, hak itu sudah lebih dulu tertulis dalam Pasal 28H ayat (1) UUD 1945, sehingga resolusi tersebut lebih berguna sebagai penguat tafsir daripada sebagai sumber hak baru.
+
+Pertanyaan berikutnya: siapa pengemban kewajibannya? Negara, tentu, tetapi banyak kerusakan dilakukan perusahaan. [Prinsip-Prinsip Panduan PBB tentang Bisnis dan Hak Asasi Manusia](https://docs.un.org/en/A/HRC/17/31) (*UN Guiding Principles on Business and Human Rights*, UNGP), yang [disahkan Dewan HAM PBB pada 2011](https://docs.un.org/en/A/HRC/RES/17/4), menyusun pembagian tugas dalam tiga pilar: negara wajib **melindungi** (*protect*) dari pelanggaran oleh pihak ketiga, perusahaan bertanggung jawab **menghormati** (*respect*) hak asasi dengan uji tuntas, dan korban berhak atas **pemulihan** (*remedy*). UNGP bukan perjanjian, tetapi ia menjadi rujukan bagi undang-undang uji tuntas di sejumlah negara dan bagi kebijakan investor.
+
+Ketika jalur nasional buntu, korban kadang menggugat perusahaan di negara tempat perusahaan itu berkantor pusat. Contoh yang dekat dengan Indonesia adalah gugatan warga Pulau Pari terhadap Holcim di Swiss, yang dibahas dalam mata kuliah [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|Hukum Perubahan Iklim, BAB 16]]. Dari sudut bab ini, gugatan semacam itu adalah upaya keadilan prosedural lintas batas: orang yang menanggung beban mencari forum yang mau mendengarnya.
+
+> [!question]- Pertanyaan dari kelas: Apa dasar hukum hak atas lingkungan yang sehat, dan apakah perusahaan ikut terikat?
+> Dasar terkuatnya di Indonesia adalah Pasal 28H ayat (1) UUD 1945, Pasal 9 ayat (3) UU 39/1999, dan Pasal 65 ayat (1) UU 32/2009. Di tingkat internasional, Resolusi Majelis Umum PBB 76/300 (2022) mengakuinya sebagai hak asasi, tetapi tidak mengikat. Perusahaan tidak menjadi pihak dalam instrumen HAM internasional, sehingga kewajibannya terutama lahir dari hukum nasional: UU 32/2009 mewajibkan setiap orang yang berusaha menjaga fungsi lingkungan dan menaati baku mutu (Pasal 67 dan 68), dan mewajibkan ganti rugi bila mencemari (Pasal 87). UNGP menambahkan tanggung jawab menghormati yang bersifat normatif dan menjadi semakin mengikat ketika negara memasukkannya ke undang-undang uji tuntas.
+
 ### 4. Pengakuan: Masyarakat Adat dan Konflik Tenurial
 
 Dimensi pengakuan paling jelas terlihat dalam persoalan **masyarakat hukum adat**. UUD 1945 mengakui mereka dalam dua pasal. Pasal 18B ayat (2) menyatakan bahwa negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang masih hidup dan sesuai dengan perkembangan masyarakat dan prinsip NKRI. Pasal 28I ayat (3) menyatakan bahwa identitas budaya dan hak masyarakat tradisional dihormati selaras dengan perkembangan zaman dan peradaban.
@@ -176,6 +193,35 @@ Di atas kertas pengakuan itu ada; dalam praktik, ia bergantung pada syarat-syara
 Putusan itu adalah kemenangan pengakuan, tetapi tidak menyelesaikan persoalan. Untuk menikmati haknya, suatu komunitas harus lebih dulu diakui sebagai masyarakat hukum adat melalui produk hukum daerah, lalu hutan adatnya ditetapkan pemerintah. Proses itu panjang, dan selama belum selesai, komunitas tersebut tetap berada dalam posisi tenurial yang lemah. **Konflik tenurial**, yaitu sengketa tentang siapa yang berhak menguasai dan memanfaatkan tanah dan sumber daya di atasnya, karena itu terus muncul, terutama ketika izin perkebunan, kehutanan, atau pertambangan diberikan di atas wilayah yang diklaim komunitas.
 
 Perhatikan bagaimana ketiga dimensi bertaut di sini. Karena tidak **diakui** (pengakuan), komunitas tidak dianggap sebagai pihak yang harus dimintai pendapat (prosedural), sehingga beban kehilangan hutan jatuh kepada mereka sementara hasilnya dinikmati pihak lain (distributif).
+
+#### 4.1 FPIC: persetujuan yang bebas, didahulukan, dan diinformasikan
+
+Bila pengakuan adalah soal siapa yang dihitung, **FPIC** (*free, prior and informed consent*) adalah soal bagaimana mereka dihitung. Istilah ini dapat diterjemahkan sebagai persetujuan atas dasar informasi awal tanpa paksaan. Sumber internasional terpentingnya adalah [Deklarasi PBB tentang Hak-Hak Masyarakat Adat](https://docs.un.org/en/A/RES/61/295) (UNDRIP) tahun 2007, yang didukung Indonesia dalam pemungutan suara di Majelis Umum. Pasal 32 ayat (2) UNDRIP meminta negara berkonsultasi dengan itikad baik untuk memperoleh persetujuan bebas dan didahulukan atas dasar informasi sebelum menyetujui proyek yang memengaruhi tanah atau wilayah masyarakat adat, terutama yang berkaitan dengan mineral dan air. UNDRIP adalah deklarasi, bukan perjanjian, dan hukum Indonesia belum menjadikan FPIC syarat umum perizinan. Unsur-unsurnya tetap dapat ditemukan dalam hak atas informasi dan partisipasi dalam Pasal 65 UU 32/2009, dalam keterlibatan masyarakat dalam penyusunan Amdal, serta dalam asas kearifan lokal dalam Pasal 2 huruf l.
+
+Setiap huruf dalam FPIC adalah uji tersendiri, dan persetujuan gagal bila satu saja tidak terpenuhi (Gambar 6.2).
+
+![Empat uji FPIC: bebas, didahulukan, diinformasikan, dan persetujuan, dibandingkan dengan persetujuan semu](bab-06-uji-fpic.svg)
+
+*Gambar 6.2 — Empat uji FPIC. Persetujuan yang gagal pada satu uji saja adalah persetujuan semu, betapa pun banyaknya tanda tangan yang terkumpul.*
+
+> [!example] Dari ruang kelas: Seperti tanda tangan sebelum operasi
+> Dosen menjelaskan FPIC dengan pengalaman yang hampir semua orang kenal: sebelum operasi, dokter menjelaskan tindakan yang akan dilakukan beserta risikonya, lalu pasien menandatangani persetujuan. Tanda tangan itu bermakna karena pasien diberi penjelasan lebih dulu, tidak dipaksa, dan masih boleh menolak. Proyek di wilayah adat seharusnya mengikuti logika yang sama. Bila sebuah jalan akan dibangun menembus hutan adat, masyarakat harus diberi tahu jalurnya dan dampaknya sebelum pekerjaan dimulai, dan diberi ruang untuk berkata tidak. Praktik yang sering dilaporkan justru sebaliknya: warga diajak berkumpul dan makan bersama, diminta menandatangani daftar, lalu daftar itu dipakai sebagai bukti persetujuan. Belakangan warga mengatakan bahwa waktu itu mereka hanya diajak makan. Di situlah banyak konflik antara masyarakat adat dan perusahaan bermula.
+
+> [!question]- Pertanyaan dari kelas: Apa bedanya persetujuan FPIC dengan tanda tangan di daftar hadir?
+> Daftar hadir membuktikan bahwa seseorang datang; ia tidak membuktikan bahwa orang itu memahami rencana proyek, bebas dari tekanan, atau menyetujuinya. Persetujuan FPIC harus dapat menjawab empat pertanyaan: apakah masyarakat bebas menolak, apakah persetujuan diminta sebelum keputusan diambil dan pekerjaan dimulai, apakah informasinya lengkap dan dapat dipahami dalam bahasa mereka, dan apakah keputusan diambil menurut cara masyarakat itu sendiri memutuskan. Dalam sengketa, hakim akan memeriksa dokumen pelibatan masyarakat. Karena itu, catatan rapat yang hanya berisi daftar nama, tanpa notulen tentang informasi yang disampaikan dan keberatan yang muncul, adalah bukti yang lemah bagi pihak yang mengklaim sudah memperoleh persetujuan.
+
+#### 4.2 Kearifan lokal yang tidak bersertifikat
+
+Kegagalan pengakuan sering terjadi karena negara hanya mengenali bukti tertulis. Masyarakat adat membuktikan haknya dengan cerita turun-temurun, batas alam, dan bekas tanaman leluhur; negara meminta sertifikat dan peta resmi. Di lahan rawa dan gambut Kalimantan, misalnya, dikenal beberapa institusi pengelolaan yang tidak pernah tercatat di kantor pertanahan:
+
+- ***Beje***: kolam ikan tradisional berbentuk persegi panjang yang digali di rawa banjiran, terisi air pada musim hujan, dan dipanen ikannya ketika air surut.
+- ***Handil***: saluran atau parit yang digali dari sungai ke arah daratan. Di desa-desa Dayak di lahan gambut, handil sekaligus menjadi batas lahan, jalur angkut, dan satuan sosial yang dipimpin seorang kepala handil ([Mongabay, 2024](https://mongabay.co.id/2024/06/01/masyarakat-desa-kalawa-kelola-hutan-dengan-tradisi-adat/)).
+- ***Pukung pahewan***: dalam bahasa Dayak Ngaju, kawasan hutan yang dikeramatkan dan tidak boleh diganggu; secara harfiah *pukung* berarti wilayah dan *pahewan* berarti larangan ([Azhari, 2017](https://journal.umpr.ac.id/index.php/mitl/article/view/121)).
+
+Ketiganya adalah aturan pengelolaan sumber daya yang hidup, lengkap dengan larangan dan sanksinya. UU 32/2009 sebenarnya menyediakan pintu masuk: kearifan lokal didefinisikan dalam Pasal 1, dijadikan asas (Pasal 2 huruf l), dan wajib diperhatikan dalam penyusunan RPPLH (Pasal 10), sedangkan Pasal 63 menugasi pemerintah pusat dan daerah menetapkan serta melaksanakan kebijakan tentang tata cara pengakuan keberadaan masyarakat hukum adat, kearifan lokal, dan hak-haknya. Namun selama pengakuan bergantung pada penetapan formal, institusi seperti ini tidak tampak dalam peta izin, dan wilayahnya dapat diberikan kepada pihak lain tanpa ada yang merasa melanggar apa pun.
+
+> [!example] Dari ruang kelas: Hanya yang bersertifikat yang terlihat
+> Ketika membahas keadilan pengakuan, dosen menyebut beberapa institusi tata air dan hutan rawa Kalimantan, lalu bertanya: siapa di antara institusi itu yang diakui negara? Jawabannya hampir tidak ada, karena negara mengakui yang bersertifikat. Kelas kemudian diminta bercerita tentang tanah adat di daerah asal masing-masing, dan cerita yang muncul serupa: batas tanah diingat lewat pohon, sungai, dan kisah orang tua, bukan lewat dokumen. Pelajaran yang ditarik sederhana tetapi penting bagi calon sarjana hukum. Pembuktian adalah soal kekuasaan juga: siapa yang menentukan bentuk bukti yang sah, dialah yang menentukan siapa yang terlihat.
 
 ### 5. Advokasi Lingkungan
 
@@ -223,6 +269,8 @@ Rumusan ini tampak mutlak, tetapi Penjelasannya memberi batas. Menurut Penjelasa
 
 Pelaksanaan pasal ini kemudian diperkuat. Mahkamah Agung menerbitkan [Perma 1/2023 tentang Pedoman Mengadili Perkara Lingkungan Hidup](https://peraturan.go.id/id/peraturan-ma-no-1-tahun-2023). Pasal 48–50 Perma itu mengatur pelindungan hukum bagi pejuang hak atas lingkungan hidup: hakim menilai perjuangan itu dengan sejumlah faktor, dan tergugat yang digugat karena perjuangannya dapat mengajukan eksepsi disertai bukti awal bahwa gugatan tersebut melanggar Pasal 66, yang diperiksa lebih dahulu. Kementerian LHK menerbitkan [Permen LHK 10/2024 tentang Pelindungan Hukum terhadap Orang yang Memperjuangkan Hak atas Lingkungan Hidup yang Baik dan Sehat](https://peraturan.go.id/id/permen-lhk-no-10-tahun-2024), yang mengatur tata cara pemberian pelindungan tersebut.
 
+Mahkamah Konstitusi kemudian memperluas jangkauan perlindungan itu. Dalam Putusan Nomor 119/PUU-XXIII/2025, Mahkamah menyatakan Penjelasan Pasal 66 inkonstitusional bersyarat sepanjang tidak dimaknai melindungi setiap orang, termasuk korban, pelapor, saksi, ahli, dan aktivis lingkungan, dari tindakan pembalasan melalui pemidanaan, gugatan perdata, dan/atau upaya hukum lainnya (lihat juga [[01-Lingkungan/BAB 1 -- Konsep Dasar dan Prinsip Hukum Lingkungan --|BAB 1]] bagian 6.1). Karena itu, uraian Penjelasan Pasal 66 di atas harus selalu dibaca bersama putusan ini. Prosedur menangkis gugatan semacam itu di pengadilan, termasuk eksepsi anti-SLAPP, dibahas di [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]].
+
 #### 6.3 Tantangan pelaksanaan
 
 Meskipun perangkat hukumnya bertambah, pelaksanaannya belum konsisten. Pembela lingkungan masih dilaporkan ke polisi atau digugat, dan perlindungan Pasal 66 sering baru dipertimbangkan setelah proses berjalan jauh, ketika biaya dan tekanan sudah dirasakan. Tiga hal perlu diperkuat: kemampuan aparat penegak hukum mengenali SLAPP sejak tahap laporan, kejelasan tentang siapa yang dianggap "memperjuangkan hak atas lingkungan hidup", dan dukungan bantuan hukum bagi warga yang tidak mampu membayar advokat.
@@ -264,6 +312,15 @@ Dari pembahasan di atas, empat kelompok isu menonjol di Indonesia:
 
 Baris terakhir adalah tambahan dari analisis bagian 4: selama pengakuan bersyarat dan lambat, hak-hak prosedural dan distributif masyarakat adat pun ikut tertunda.
 
+### 9. Perkembangan Terkini (per Desember 2026)
+
+Empat perkembangan sepanjang 2026 memperlihatkan tiga dimensi keadilan lingkungan bekerja di pengadilan dan di parlemen.
+
+1. **Akses informasi atas pencabutan izin tambang di Raja Ampat.** Pemerintah mencabut empat izin usaha pertambangan nikel di Raja Ampat pada Juni 2025, tetapi surat keputusan pencabutannya tidak dibuka. Pada 14 September 2026 PTUN Jakarta [menguatkan putusan Komisi Informasi Pusat](https://www.greenpeace.org/indonesia/siaran-pers/67809/greenpeace-menang-ptun-perintahkan-pemerintah-buka-sk-pencabutan-izin-4-tambang-nikel-di-raja-ampat/) bahwa keputusan itu adalah informasi terbuka. Perkara ini adalah sengketa informasi, bukan pengujian izin, dan justru karena itu ia contoh pilar pertama hak prosedural (bagian 3.3): tanpa dokumen, warga tidak dapat memeriksa apakah pencabutan sungguh berlaku.
+2. **Gugatan masyarakat adat Malind atas jalan di Merauke.** PTUN Jayapura [menolak gugatan lima warga adat Malind](https://www.greenpeace.org/indonesia/siaran-pers/67882/kabar-buruk-dari-papua-ptun-jayapura-menolak-gugatan-jalan-135-km-yang-membelah-hutan-adat/) terhadap keputusan kelayakan lingkungan jalan sepanjang 135 km yang melintasi hutan adat; putusannya dipublikasikan pada September 2026. Menurut tim advokasi penggugat, hakim menilai tahapan Amdal dan konsultasi publik telah dipenuhi, sementara saksi penggugat menyatakan pembukaan hutan mendahului sosialisasi. Perkara ini menguji pertanyaan bagian 4.1: apakah konsultasi yang memenuhi prosedur formal sama dengan persetujuan yang bebas dan didahulukan?
+3. **Pembela lingkungan.** Laporan Global Witness yang terbit 16 September 2026 [mencatat sedikitnya 124 pembela tanah dan lingkungan terbunuh di seluruh dunia pada 2025](https://globalwitness.org/en/press-releases/at-least-124-land-and-environmental-defenders-killed-globally-in-2025/), dan menyebut kriminalisasi pembela sebagai ancaman yang meningkat di Asia, dengan contoh dari Indonesia. Angka ini adalah latar bagi bagian 6: perlindungan anti-SLAPP bukan soal teknis acara, melainkan bagian dari perlindungan orang yang paling berisiko.
+4. **RUU Masyarakat Adat.** Pada 30 November 2026 Badan Legislasi DPR [menyetujui hasil penyusunan RUU Masyarakat Adat sebagai usul inisiatif DPR](https://www.metrotvnews.com/read/KvJCy3yE-baleg-setujui-ruu-masyarakat-adat-jadi-usul-inisiatif-dpr). Rancangan itu belum disahkan dan belum menjadi hukum. Bila kelak disahkan, ia akan menjadi ujian utama bagi dimensi pengakuan: apakah prosedur pengakuan masyarakat adat menjadi lebih sederhana, atau justru menambah syarat baru.
+
 ---
 
 ## C. PENUTUP
@@ -281,6 +338,8 @@ Di Indonesia, hak atas lingkungan hidup yang baik dan sehat dijamin Pasal 28H ay
 3. Apakah hak atas lingkungan hidup yang baik dan sehat dapat dibatasi? Jika ya, dengan syarat apa? Rujuk Pasal 28I ayat (1) dan Pasal 28J ayat (2) UUD 1945.
 4. Seorang warga melaporkan pencemaran sungai oleh pabrik ke dinas lingkungan hidup dan media sosial. Pabrik lalu melaporkannya ke polisi atas pencemaran nama baik. Apakah Pasal 66 UU 32/2009 melindunginya? Apa yang harus dibuktikan?
 5. Mengapa Putusan MK 35/PUU-X/2012 belum cukup untuk mengakhiri konflik tenurial di wilayah adat?
+6. Sebuah perusahaan akan membangun jalan menembus hutan adat di Papua. Ia mengadakan satu pertemuan di balai desa, menyediakan makan bersama, dan mengumpulkan tanda tangan warga yang hadir. Uji proses itu dengan empat unsur FPIC. Unsur mana yang paling mungkin gagal, dan bukti apa yang Saudara minta untuk memeriksanya?
+7. Pilih satu institusi pengelolaan sumber daya adat di daerah Saudara (misalnya aturan tentang hutan keramat, saluran air, atau kolam ikan bersama). Bagaimana institusi itu dapat diakui melalui UU 32/2009 (Pasal 2 huruf l, Pasal 10, dan Pasal 63), dan apa hambatannya bila bukti yang tersedia hanya berupa cerita turun-temurun?
 
 ### 3. Studi Kasus: Gugatan Warga atas Kabut Asap di Kalimantan Tengah
 
@@ -307,6 +366,11 @@ Gugatan itu dikabulkan oleh Pengadilan Negeri Palangka Raya pada 2017 dan dikuat
 - [Permen LHK 10/2024 tentang Pelindungan Hukum terhadap Orang yang Memperjuangkan Hak atas Lingkungan Hidup yang Baik dan Sehat](https://peraturan.go.id/id/permen-lhk-no-10-tahun-2024).
 - [Peraturan Mahkamah Agung Nomor 1 Tahun 2023 tentang Pedoman Mengadili Perkara Lingkungan Hidup](https://peraturan.go.id/id/peraturan-ma-no-1-tahun-2023).
 - [Putusan Mahkamah Konstitusi Nomor 35/PUU-X/2012](https://www.mkri.id/public/content/persidangan/putusan/putusan_sidang_35%20PUU%202012-Kehutanan-telah%20ucap%2016%20Mei%202013.pdf) tentang pengujian UU 41/1999 tentang Kehutanan.
+- Putusan Mahkamah Konstitusi Nomor 119/PUU-XXIII/2025 tentang Penjelasan Pasal 66 UU 32/2009.
+- [Perpres 47/2005 tentang Pengesahan Amandemen atas Konvensi Basel](https://peraturan.go.id/id/perpres-no-47-tahun-2005).
+- Majelis Umum PBB. [Resolusi 61/295 (2007), *United Nations Declaration on the Rights of Indigenous Peoples*](https://docs.un.org/en/A/RES/61/295).
+- Majelis Umum PBB. [Resolusi 76/300 (2022), *The human right to a clean, healthy and sustainable environment*](https://docs.un.org/en/A/RES/76/300).
+- Dewan HAM PBB. [*Guiding Principles on Business and Human Rights*, A/HRC/17/31 (2011)](https://docs.un.org/en/A/HRC/17/31), disahkan dengan [Resolusi 17/4](https://docs.un.org/en/A/HRC/RES/17/4).
 
 **Sumber Sekunder**
 
@@ -315,7 +379,16 @@ Gugatan itu dikabulkan oleh Pengadilan Negeri Palangka Raya pada 2017 dan dikuat
 - Santosa, Mas Achmad. (2016). *Alam pun Butuh Hukum dan Keadilan*. Jakarta: Prima Pustaka.
 - Schlosberg, David. (2007). [*Defining Environmental Justice: Theories, Movements, and Nature*](https://doi.org/10.1093/acprof:oso/9780199286294.001.0001). Oxford University Press.
 - Walker, Gordon. (2012). [*Environmental Justice: Concepts, Evidence and Politics*](https://doi.org/10.4324/9780203610671). Routledge.
+- Azhari, Muhammad. (2017). [Pengaruh Peran Kegiatan Pukung Pahewan Masyarakat Suku Dayak terhadap Rona Lingkungan Alam Kalimantan](https://journal.umpr.ac.id/index.php/mitl/article/view/121). *Media Ilmiah Teknik Lingkungan*, 2(2).
+- Global Witness. (2026). [At least 124 land and environmental defenders killed globally in 2025](https://globalwitness.org/en/press-releases/at-least-124-land-and-environmental-defenders-killed-globally-in-2025/).
+- Mongabay Indonesia. (2024). [Masyarakat Desa Kalawa Kelola Hutan dengan Tradisi Adat](https://mongabay.co.id/2024/06/01/masyarakat-desa-kalawa-kelola-hutan-dengan-tradisi-adat/).
 - Daftar regulasi yang lebih lengkap: [[01-Lingkungan/Referensi/Indeks-Regulasi-Lingkungan|Indeks Regulasi Lingkungan]] dan [[01-Lingkungan/Referensi/Panduan-Navigasi-Regulasi|Panduan Navigasi Regulasi]].
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Elisabeth, Asrida. (2024). [Perjuangan Masyarakat Awyu Menyelamatkan Kehidupan: Menolak Melepas Hutan Adat Papua untuk Perusahaan Sawit](https://projectmultatuli.org/perjuangan-masyarakat-awyu-menyelamatkan-kehidupan-menolak-melepas-hutan-adat-papua-untuk-perusahaan-sawit/). Project Multatuli. Liputan panjang tentang gugatan masyarakat adat Awyu yang kandas karena tenggat 90 hari; contoh nyata bagaimana syarat prosedural dapat menutup pintu bagi kelompok yang belum diakui.
+- Greenpeace. [How corporate SLAPP lawsuits endanger human rights and the planet](https://www.greenpeace.org/aotearoa/story/how-corporate-slapp-lawsuits-endanger-human-rights-planet/). Pengantar ringkas tentang ciri SLAPP dan respons legislasi di Eropa dan Amerika Serikat; ditulis organisasi advokasi, jadi bacalah sebagai satu sudut pandang dan bandingkan dengan Pasal 66 UU 32/2009.
+- Mahkamah Antar-Amerika untuk Hak Asasi Manusia. (2025). [Ringkasan Opini Penasihat OC-32/25, *Climate Emergency and Human Rights*](https://www.corteidh.or.cr/docs/opiniones/resumen_seriea_32_en.pdf). Memuat uraian Mahkamah tentang risiko berlapis yang dihadapi pembela lingkungan dan masyarakat adat; berguna sebagai pembanding standar HAM regional untuk bagian 6 dan 7.
 
 ### 5. Tautan Terkait
 

@@ -142,22 +142,22 @@ flowchart TB
 
 | Part | BAB | Judul | Durasi | Level |
 |------|-----|-------|--------|-------|
-| **I. LANDASAN** | 1 | [[BAB-01\|Pengantar Hukum Perubahan Iklim]] | 90 menit | S1 |
-| | 2 | [[BAB-02\|Prinsip-Prinsip Hukum Lingkungan Internasional]] | 120 menit | S1-S2 |
-| | 3 | [[BAB-03\|Arsitektur Rezim Iklim Internasional]] | 120 menit | S1-S2 |
-| **II. HUKUM INTERNASIONAL** | 4 | [[BAB-04\|Kewajiban Mitigasi dalam Hukum Internasional]] | 150 menit | S2-S3 |
-| | 5 | [[BAB-05\|Hukum Adaptasi Perubahan Iklim]] | 120 menit | S2 |
-| | 6 | [[BAB-06\|Pendanaan dan Mekanisme Iklim]] | 120 menit | S1-S2 |
-| **III. HUKUM INDONESIA** | 7 | [[BAB-07\|Kerangka Hukum Iklim Indonesia]] | 150 menit | S1 |
-| | 8 | [[BAB-08\|Nilai Ekonomi Karbon dan Bursa Karbon]] | 120 menit | S1-S2 |
-| **IV. PERBANDINGAN & SEKTORAL** | 9 | [[BAB-09\|Studi Perbandingan Hukum Iklim]] | 120 menit | S2-S3 |
-| | 10 | [[BAB-10\|Hukum Iklim Sektoral]] | 150 menit | S1-S2 |
-| **V. LITIGASI & MASA DEPAN** | 11 | [[BAB-11\|Litigasi Perubahan Iklim]] | 150 menit | S2-S3 |
-| | 12 | [[BAB-12\|Masa Depan Hukum Perubahan Iklim]] | 90 menit | S2-S3 |
-| **VI. ADAPTASI LANJUTAN & ISU MUTAKHIR** | 13 | [[BAB-13\|Kerangka Hukum Adaptasi Internasional]] | 120 menit | S2-S3 |
-| | 14 | [[BAB-14\|Hukum Adaptasi Sektoral Indonesia]] | 150 menit | S1-S2 |
-| | 15 | [[BAB-15\|Loss and Damage dalam Hukum Iklim]] | 120 menit | S2-S3 |
-| | 16 | [[BAB-16\|Litigasi Perubahan Iklim Lanjutan]] | 150 menit | S2-S3 |
+| **I. LANDASAN** | 1 | [[BAB 1 -- Pengantar Hukum Perubahan Iklim --\|Pengantar Hukum Perubahan Iklim]] | 90 menit | S1 |
+| | 2 | [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --\|Prinsip-Prinsip Hukum Lingkungan Internasional]] | 120 menit | S1-S2 |
+| | 3 | [[BAB 3 -- Arsitektur Rezim Iklim Internasional --\|Arsitektur Rezim Iklim Internasional]] | 120 menit | S1-S2 |
+| **II. HUKUM INTERNASIONAL** | 4 | [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --\|Kewajiban Mitigasi dalam Hukum Internasional]] | 150 menit | S2-S3 |
+| | 5 | [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --\|Hukum Adaptasi Perubahan Iklim]] | 120 menit | S2 |
+| | 6 | [[BAB 6 -- Pendanaan dan Mekanisme Iklim --\|Pendanaan dan Mekanisme Iklim]] | 120 menit | S1-S2 |
+| **III. HUKUM INDONESIA** | 7 | [[BAB 7 -- Kerangka Hukum Iklim Indonesia --\|Kerangka Hukum Iklim Indonesia]] | 150 menit | S1 |
+| | 8 | [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --\|Nilai Ekonomi Karbon dan Bursa Karbon]] | 120 menit | S1-S2 |
+| **IV. PERBANDINGAN & SEKTORAL** | 9 | [[BAB 9 -- Studi Perbandingan Hukum Iklim --\|Studi Perbandingan Hukum Iklim]] | 120 menit | S2-S3 |
+| | 10 | [[BAB 10 -- Hukum Iklim Sektoral --\|Hukum Iklim Sektoral]] | 150 menit | S1-S2 |
+| **V. LITIGASI & MASA DEPAN** | 11 | [[BAB 11 -- Litigasi Perubahan Iklim --\|Litigasi Perubahan Iklim]] | 150 menit | S2-S3 |
+| | 12 | [[BAB 12 -- Masa Depan Hukum Perubahan Iklim --\|Masa Depan Hukum Perubahan Iklim]] | 90 menit | S2-S3 |
+| **VI. ADAPTASI LANJUTAN & ISU MUTAKHIR** | 13 | [[BAB 13 -- Kerangka Hukum Adaptasi Internasional --\|Kerangka Hukum Adaptasi Internasional]] | 120 menit | S2-S3 |
+| | 14 | [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --\|Hukum Adaptasi Sektoral Indonesia]] | 150 menit | S1-S2 |
+| | 15 | [[BAB 15 -- Loss and Damage dalam Hukum Iklim --\|Loss and Damage dalam Hukum Iklim]] | 120 menit | S2-S3 |
+| | 16 | [[BAB 16 -- Litigasi Perubahan Iklim --\|Litigasi Perubahan Iklim Lanjutan]] | 150 menit | S2-S3 |
 
 **Total Durasi Baca:** ± 32 jam (termasuk latihan dan studi kasus)
 
@@ -279,32 +279,32 @@ Tim mahasiswa (4-5 orang) menyusun Naskah Akademik Rancangan Peraturan Daerah te
 | 5 | Minggu 12-13 | BAB 11 | Draft Naskah Akademik |
 | 6 | Minggu 14 | BAB 12 | Presentasi & Finalisasi |
 
-**Rubrik Penilaian Proyek:** Lihat [[Lampiran-05-Rubrik-Proyek]]
+**Rubrik Penilaian Proyek:** Lihat 05 Rubrik Proyek
 
 ---
 
 ## IX. SUMBER BELAJAR UTAMA
 
 ### Traktat & Peraturan
-- [[01-Traktat/UNFCCC_1992|UNFCCC 1992]]
-- [[01-Traktat/Paris_Agreement_2015|Persetujuan Paris 2015]]
-- [[03-Peraturan/Indonesia/NDC_Indonesia|NDC Indonesia]]
-- [[03-Peraturan/Indonesia/Perpres_98_2021_NEK|Perpres 98/2021 NEK]]
+- [UNFCCC 1992](https://unfccc.int/resource/docs/convkp/conveng.pdf)
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement)
+- [NDC Indonesia](https://unfccc.int/NDCREG)
+- Perpres 98/2021 NEK
 
 ### Yurisprudensi Landmark
-- [[02-Yurisprudensi/Internasional/ICJ_Climate_AO_2025|ICJ Climate Advisory Opinion 2025]]
-- [[02-Yurisprudensi/Domestik/Urgenda_v_Netherlands_2019|Urgenda v. Netherlands]]
-- [[02-Yurisprudensi/Domestik/Shell_v_Milieudefensie_2021|Shell v. Milieudefensie]]
+- [ICJ Climate Advisory Opinion 2025](https://www.icj-cij.org/case/187)
+- Urgenda v. Netherlands
+- Shell v. Milieudefensie
 
 ### Referensi Akademik Utama
-- [[04-Akademik/Buku/Bodansky_2017_IntlClimateLaw|Bodansky et al. - International Climate Change Law (2017)]]
-- [[04-Akademik/Buku/Coplan_2021_ClimateChangeLaw|Coplan et al. - Climate Change Law (2021)]]
-- [[04-Akademik/Buku/Mayer_2022_Mitigation|Mayer - Mitigation Obligations (2022)]]
+- Bodansky et al. - International Climate Change Law (2017)
+- Coplan et al. - Climate Change Law (2021)
+- Mayer - Mitigation Obligations (2022)
 
 ### Database & Sumber Online
-- UNFCCC Document Portal: https://unfccc.int
-- Sabin Center Climate Litigation Database: http://climatecasechart.com
-- Climate Action Tracker: https://climateactiontracker.org
+- [UNFCCC Document Portal](https://unfccc.int/documents)
+- Sabin Center Climate Litigation Database: [climatecasechart.com](http://climatecasechart.com)
+- Climate Action Tracker: [climateactiontracker.org](https://climateactiontracker.org)
 
 ---
 
@@ -326,10 +326,10 @@ Pemahaman hukum perubahan iklim membuka peluang karir di bidang:
 ## XI. NAVIGASI BUKU
 
 ### Bagian Awal (*Front Matter*)
-- [[01-Sampul|Sampul]]
-- [[04-Prakata|Prakata]]
-- [[05-Daftar-Isi|Daftar Isi]]
-- [[08-Daftar-Singkatan|Daftar Singkatan]]
+- Sampul
+- Prakata
+- Daftar Isi
+- Daftar Singkatan
 - **→ Anda di sini: Tinjauan Mata Kuliah**
 
 ### Bagian Isi (*Body Matter*)
@@ -339,7 +339,7 @@ Pemahaman hukum perubahan iklim membuka peluang karir di bidang:
 - [[Daftar-Pustaka|Daftar Pustaka]]
 - [[Glosarium|Glosarium]]
 - [[Indeks|Indeks]]
-- [[Lampiran-04-Kunci-Jawaban|Lampiran]]
+- Lampiran
 
 ---
 

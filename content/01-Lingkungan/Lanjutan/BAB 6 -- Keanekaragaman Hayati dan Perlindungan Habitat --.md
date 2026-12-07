@@ -41,17 +41,19 @@ Setelah menyelesaikan bab ini, mahasiswa mampu:
 ### 2. Indikator Pencapaian
 
 - [ ] Mampu menjelaskan mengapa Target 3 KM-GBF (30x30) tidak menimbulkan kewajiban hasil bagi Indonesia, tetapi kewajiban melapor tetap ada.
-- [ ] Mampu menyusun garis waktu UU 32/2024: pengundangan, putusan sela MK, putusan akhir, dan status PP pelaksananya per September 2026.
+- [ ] Mampu menyusun garis waktu UU 32/2024: pengundangan, putusan sela MK, putusan akhir, dan status PP pelaksananya per Desember 2026.
 - [ ] Mampu menunjukkan cacat hierarki dalam rantai P.20/2018 → P.92/2018 → P.106/2018 dengan merujuk Butir 158 Lampiran II UU 12/2011.
 - [ ] Mampu memetakan otoritas CITES di Indonesia (Otoritas Pengelola dan Otoritas Keilmuan) beserta dasar hukumnya.
 - [ ] Mampu membedakan skor METT sebagai ukuran masukan dari ukuran hasil konservasi.
 - [ ] Mampu membandingkan Directive (EU) 2024/825 dengan Pasal 8 UU 8/1999 dalam menghadapi klaim "positif bagi alam".
+- [ ] Mampu membedakan daya ikat Perjanjian BBNJ dari KM-GBF dan menjelaskan bentuk pengesahannya di Indonesia.
+- [ ] Mampu menjelaskan mengapa uji materi di Mahkamah Konstitusi jarang menjadi jalan keluar bagi masalah yang terletak di bawah undang-undang.
 
 ### 3. Deskripsi Singkat
 
-Pada 14 November 2024, tiga bulan setelah UU 32/2024 diundangkan, Mahkamah Konstitusi menjatuhkan putusan sela dalam Perkara 132/PUU-XXII/2024. Isinya jarang ditemui dalam praktik pengujian undang-undang: pemerintah diperintahkan untuk [tidak menerbitkan peraturan pelaksana baru yang berkaitan dengan UU 32/2024](https://www.mkri.id/berita/putusan-sela-uji-uu-ksdahe:-sidang-ditunda,-pemerintah-tidak-boleh-terbitkan-aturan-baru-21844) sampai ada putusan akhir. Para pemohonnya adalah AMAN, WALHI, KIARA, dan seorang petani. Delapan bulan kemudian, uji formil itu ditolak seluruhnya. Pemerintah lalu [menargetkan PP pelaksana selesai dalam setahun](https://www.kehutanan.go.id/news/article-59). Per September 2026, PP itu belum ditemukan, dan kawasan konservasi masih dikelola dengan PP 28/2011.
+Pada 14 November 2024, tiga bulan setelah UU 32/2024 diundangkan, Mahkamah Konstitusi menjatuhkan putusan sela dalam Perkara 132/PUU-XXII/2024. Isinya jarang ditemui dalam praktik pengujian undang-undang: pemerintah diperintahkan untuk [tidak menerbitkan peraturan pelaksana baru yang berkaitan dengan UU 32/2024](https://www.mkri.id/berita/putusan-sela-uji-uu-ksdahe:-sidang-ditunda,-pemerintah-tidak-boleh-terbitkan-aturan-baru-21844) sampai ada putusan akhir. Para pemohonnya adalah AMAN, WALHI, KIARA, dan seorang petani. Delapan bulan kemudian, uji formil itu ditolak seluruhnya. Pemerintah lalu [menargetkan PP pelaksana selesai dalam setahun](https://www.kehutanan.go.id/news/article-59). Per Desember 2026, PP itu masih belum ditemukan, lebih dari enam belas bulan setelah tenggat Pasal 43B lewat, dan kawasan konservasi masih dikelola dengan PP 28/2011.
 
-Peristiwa itu menjadi pintu masuk bab ini. Di tingkat global ada KM-GBF, yang sasarannya ambisius tetapi bentuk hukumnya keputusan COP. Di tingkat nasional ada IBSAP 2025–2045, yang diluncurkan tetapi tidak diundangkan, dan UU 32/2024, yang diundangkan tetapi belum dapat dijalankan sepenuhnya. Di tingkat spesies ada daftar jenis dilindungi yang disusun melalui Peraturan Menteri dengan cara yang dilarang UU 12/2011. Satu-satunya lapisan yang secara konsisten menghasilkan akibat hukum adalah CITES. Bab ini ditutup dengan pembiayaan keanekaragaman hayati dan greenwashing, tempat klaim sukarela perusahaan bertemu dengan hukum perlindungan konsumen.
+Peristiwa itu menjadi pintu masuk bab ini. Di tingkat global ada KM-GBF, yang sasarannya ambisius tetapi bentuk hukumnya keputusan COP. Di tingkat nasional ada IBSAP 2025–2045, yang diluncurkan tetapi tidak diundangkan, dan UU 32/2024, yang diundangkan tetapi belum dapat dijalankan sepenuhnya. Di tingkat spesies ada daftar jenis dilindungi yang disusun melalui Peraturan Menteri dengan cara yang dilarang UU 12/2011. Satu-satunya lapisan yang secara konsisten menghasilkan akibat hukum adalah CITES. Bab ini ditutup dengan pembiayaan keanekaragaman hayati dan greenwashing, tempat klaim sukarela perusahaan bertemu dengan hukum perlindungan konsumen. Edisi Desember 2026 menambahkan dua peristiwa global: tinjauan global pertama KM-GBF di COP17 Yerevan, yang mencatat dunia tertinggal pada 22 dari 23 target, dan berlakunya Perjanjian BBNJ, traktat keanekaragaman hayati laut lepas yang, berbeda dari KM-GBF, mengikat para pihaknya.
 
 ### 4. Relevansi
 
@@ -95,6 +97,26 @@ Perhatikan pilihan kata dalam keputusan yang sama. Alokasi sekurang-kurangnya se
 
 GBF Fund adalah dana terpisah di bawah Global Environment Facility (GEF). Dasar pembentukannya adalah [dokumen Dewan GEF C.64/05/Rev.01](https://www.thegef.org/sites/default/files/documents/2023-07/EN_GEF.C.64.05.REV01_Global%20Biodiversity_Framework_Fund_Establishment%20final%20checked.pdf), dan dana ini diluncurkan pada Agustus 2023. Menurut [halaman resmi GEF](https://www.thegef.org/what-we-do/topics/global-biodiversity-framework-fund), per Juni 2025 janji kontribusinya berjumlah USD 386 juta dari 12 kontributor. Amerika Serikat tidak termasuk di antaranya. Proyek yang disetujui sejak 2024 bernilai lebih dari USD 288 juta. Angka ini perlu dibaca bersama laporan [WWF pada penutupan COP16](https://www.worldwildlife.org/news/press-releases/some-successes-but-cop16-in-cali-ends-in-disappointment-with-crucial-finance-agreements-delayed/), yang menyebut dana itu berjumlah USD 407 juta pada November 2024. Sumbernya tidak menjelaskan selisih itu. Keduanya kecil dibandingkan sasaran Target 19 (bagian 7).
 
+#### 2.5 COP17 Yerevan: tinjauan global pertama
+
+Mekanisme peninjauan yang dibentuk bersama KM-GBF tidak berhenti pada laporan nasional. Ia juga mencakup tinjauan global atas kemajuan kolektif, dan tinjauan pertama dilakukan di COP17 di Yerevan, Armenia, pada 19–31 Oktober 2026. Menurut [Carbon Brief](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan), konferensi itu mengadopsi sekitar 50 keputusan. Tinjauan global mencatat dengan keprihatinan bahwa target 2030 tidak akan tercapai tanpa percepatan: dunia tertinggal pada 22 dari 23 target.
+
+Bacalah hasil itu dengan kerangka tuas dan tangan. Tertinggal pada 22 dari 23 target tidak menimbulkan akibat hukum bagi negara mana pun, karena peninjauannya dirancang fasilitatif dan tidak menghukum. Yang dihasilkan tinjauan global adalah seruan untuk mempercepat, bukan perintah. Inilah wujud konkret pilihan desain yang dibahas di subbagian 2.2: partisipasi yang hampir universal dibeli dengan menanggalkan akibat atas ketidakpatuhan, dan harga pilihan itu kini terlihat dalam angka.
+
+Di bidang pembiayaan, negara maju gagal mencapai sasaran aliran internasional USD 20 miliar per tahun pada 2025 yang diminta Target 19, dan daftar negara kontributor tidak diperluas; negara lain hanya menyatakan minat. Para pihak menyepakati prinsip mekanisme keuangan permanen pasca-2030, tetapi bentuknya ditunda ke COP18 di Quito pada 2028. Cali Fund (subbagian 2.4) memberi ilustrasi paling tajam. Menurut laporan yang sama, janji kontribusinya baru mencapai USD 10.565, dan yang benar-benar disetor kurang dari USD 9.000. Tidak ada perusahaan besar dari sektor pengguna DSI yang menyumbang. Tarif indikatif 1 persen laba atau 0,1 persen pendapatan ditegaskan kembali, tetapi tetap dengan kata *should*.
+
+Angka itu adalah bukti empiris bagi argumen bab ini. Tarif yang jelas, daftar sektor penyumbang, dan peluncuran resmi tidak menghasilkan uang ketika tidak ada pihak yang wajib membayar dan tidak ada lembaga yang menagih. Tuasnya ada di atas kertas; tangannya tidak ada.
+
+#### 2.6 Perjanjian BBNJ: traktat yang mengikat untuk laut lepas
+
+Pada 17 Januari 2026, [Persetujuan berdasarkan UNCLOS tentang konservasi dan pemanfaatan berkelanjutan keanekaragaman hayati laut di wilayah di luar yurisdiksi nasional](https://www.un.org/bbnjagreement/en) (Perjanjian BBNJ) mulai berlaku. Berbeda dari KM-GBF, BBNJ adalah traktat. Kewajibannya mengikat negara pihak dengan sendirinya, tanpa perlu dibaca melalui Pasal 31 Konvensi Wina seperti usul Ekardt. Indonesia mengesahkannya dengan [Perpres 67/2025](https://peraturan.go.id/id/perpres-no-67-tahun-2025).
+
+Perjanjian ini mengatur empat paket: sumber daya genetik laut, termasuk data urutan genetik digital, beserta pembagian manfaatnya; perangkat pengelolaan berbasis kawasan, termasuk kawasan konservasi laut di laut lepas; analisis mengenai dampak lingkungan untuk kegiatan di luar yurisdiksi nasional; serta pengembangan kapasitas dan alih teknologi kelautan.
+
+Dua kaitannya dengan bab ini perlu dicatat. Pertama, Target 3 juga menghitung wilayah laut. Selama ini kawasan konservasi laut hanya dapat ditetapkan di wilayah yurisdiksi negara, sehingga laut lepas, yang mencakup sekitar dua pertiga lautan dunia, berada di luar jangkauan 30x30. BBNJ membuka jalan hukum untuk menetapkan kawasan lindung di sana melalui keputusan Konferensi Para Pihak. Kedua, rezim DSI kini berlapis. Cali Fund mengatur DSI secara umum dengan sumbangan sukarela, sedangkan BBNJ mengatur pembagian manfaat sumber daya genetik laut di luar yurisdiksi nasional dalam bentuk traktat. Bagi lembaga riset dan perusahaan bioteknologi Indonesia yang memakai data genetik laut, pertanyaan rezim mana yang berlaku akan menjadi pertanyaan praktis.
+
+Konferensi Para Pihak pertama dijadwalkan pada 11–22 Januari 2027 di New York ([latar belakang COP-1](https://www.un.org/bbnjagreement/en/COP/background)). Di dalam negeri, [Mongabay Indonesia](https://mongabay.co.id/2026/02/11/menanti-aksi-indonesia-implementasikan-perjanjian-bbnj/) mencatat bahwa langkah pelaksanaan Indonesia masih ditunggu. Bentuk pengesahannya juga patut dicermati. Subbagian 6.1 mencatat bahwa UU 24/2000 mensyaratkan pengesahan dengan undang-undang untuk perjanjian di bidang tertentu, termasuk lingkungan hidup, sementara BBNJ disahkan dengan Perpres. Mahkamah Konstitusi pernah menguji UU 24/2000 dalam [Putusan 13/PUU-XVI/2018](https://s.mkri.id/public/content/persidangan/putusan/13_PUU-XVI_2018.pdf), yang mengabulkan permohonan untuk sebagian. Apakah pilihan Perpres untuk BBNJ sejalan dengan putusan itu dibiarkan terbuka di sini dan diajukan sebagai pertanyaan seminar.
+
 ### 3. IBSAP 2025–2045: Diluncurkan, Tidak Diundangkan
 
 Indonesia menjawab kewajiban Pasal 6 CBD dengan IBSAP 2025–2045. Dokumen ini diluncurkan pada 8 Agustus 2024, sehari setelah UU 32/2024 diundangkan. Menurut [siaran Bappenas](https://www.bappenas.go.id/id/berita/peluncuran-ibsap-2025-2045-panduan-pengelolaan-keanekaragaman-hayati-untuk-wujudkan-visi-indonesia-emas-2045-lq4Ey), "kawasan yang dilindungi di daratan telah mencapai 26,7 persen dan di perairan mencapai 8,9 persen, dengan target 30 persen pada 2045". Arsitekturnya, menurut [pemberitaan ANTARA yang mengutip Bappenas](https://www.antaranews.com/berita/4247087/bappenas-dokumen-ibsap-2025-2045-berisi-3-tujuan-pengelolaan-kehati), terdiri atas 3 tujuan, 13 strategi, 20 target nasional, dan 95 kelompok aksi.
@@ -118,6 +140,9 @@ Beberapa perubahan pokoknya adalah sebagai berikut:
 - **Pasal 41** mempertahankan penetapan KSA dan KPA yang sudah ada.
 - **Pasal 43B** memberi tenggat satu tahun, sampai 7 Agustus 2025, untuk penerbitan peraturan pelaksana.
 
+> [!example] Dari ruang kelas: Keanekaragaman hayati punya undang-undangnya sendiri
+> Ketika memetakan isu mutakhir di awal jalur lanjutan, kelas mencatat bahwa keanekaragaman hayati "punya undang-undangnya sendiri". Catatan ini lebih penting daripada kedengarannya. UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup menyediakan perangkat umum, seperti AMDAL, KLHS, baku mutu, dan hak gugat. Konservasi jenis dan kawasan diatur dalam rezim tersendiri, yaitu UU 5/1990 sebagaimana diubah UU 32/2024 tentang Konservasi Sumber Daya Alam Hayati dan Ekosistemnya (KSDAHE). Singkatan yang tepat adalah KSDAHE, bukan KSDAE; yang terakhir adalah nama direktorat jenderal di kementerian kehutanan. Akibat praktisnya, satu perkara satwa atau kawasan dapat melibatkan dua undang-undang, dua rezim pidana, dan, sejak pemisahan KLHK, dua kementerian. Mahasiswa yang hanya membaca UU 32/2009 akan kehilangan separuh peta.
+
 #### 4.2 Pembela dan pengkritik
 
 Undang-undang ini perlu dinilai secara adil karena kedua pihak punya argumen yang kuat. [Analisis Garda Animalia](https://gardaanimalia.com/uu-32-tahun-2024-kemajuan-atau-kemunduran-pengelolaan-ksdahe/) merangkum kemajuannya. Konservasi kini menjangkau wilayah di luar kawasan hutan, seperti pesisir, pulau kecil, mangrove, karst, dan gambut. Kewenangan PPNS diperluas, dan sanksinya dirancang untuk memulihkan, bukan hanya menghukum. Bagi penegak hukum yang selama ini menghadapi pidana ringan dalam UU 5/1990, perubahan ini nyata.
@@ -125,6 +150,9 @@ Undang-undang ini perlu dinilai secara adil karena kedua pihak punya argumen yan
 Kritiknya datang dari tiga arah. Pertama, **masyarakat adat**. Pasal 37 ayat (3) dan (4) menempatkan masyarakat adat sebagai pihak yang berperan serta, bukan sebagai pemegang hak. Undang-undang ini juga tidak mengatur mekanisme persetujuan atas dasar informasi di awal tanpa paksaan (FPIC). Pasal 9 ayat (3) memungkinkan negara mencabut hak atas tanah, dengan ganti rugi, bila pemegangnya tidak mendukung kegiatan konservasi. Ketentuan ini dapat memicu konflik tenurial, terutama di wilayah adat yang tumpang tindih dengan kawasan yang akan ditetapkan. AMAN menyebut risiko ini sebagai *green grabbing*. Kedua, **kriminalisasi**. Menurut [anotasi hukum Satya Bumi](https://satyabumi.org/wp-content/uploads/2025/08/Anotasi-Hukum-Undang-Undang-Nomor-32-Tahun-2024.pdf), undang-undang ini menghapus pembedaan antara delik kesengajaan dan kelalaian. Dalam UU 5/1990 yang lama, kelalaian diancam pidana jauh lebih ringan. Tanpa pengecualian bagi praktik tradisional, masyarakat yang memanfaatkan hutan secara turun-temurun dapat dipidana. Ketiga, **kelembagaan**. Satya Bumi mencatat bahwa Areal Preservasi, kategori yang paling mungkin menambah luas menuju 30 persen, tidak diberi lembaga pengelola dan hanya dilindungi sanksi administratif. Undang-undang ini juga tidak memuat mandat pemantauan kepatuhan.
 
 Satya Bumi adalah organisasi advokasi, tetapi klaim-klaim di atas dapat diperiksa langsung pada teks pasal. Ketegangan yang layak diperdebatkan: perluasan kawasan (yang dituntut Target 3) dan perlindungan hak tenurial masyarakat adat (yang juga diakui Target 3) ditarik ke arah yang berlawanan dalam undang-undang yang sama.
+
+> [!example] Dari ruang kelas: "Waktu itu hanya makan-makan"
+> Dalam pembahasan hutan adat, kelas mengingat Putusan MK 35/PUU-X/2012, yang menyatakan hutan adat bukan hutan negara, lalu bertanya bagaimana persetujuan masyarakat adat diperoleh dalam praktik. Potret yang muncul akrab bagi siapa pun yang pernah meneliti konflik tenurial: warga diundang berkumpul, dijamu makan, lalu diminta menandatangani daftar hadir. Belakangan daftar itu diajukan sebagai bukti persetujuan, sementara warga mengingatnya sebagai acara makan-makan. FPIC dirancang untuk mencegah hal ini dengan empat ujian: bebas dari tekanan, diberikan sebelum keputusan, didasarkan pada informasi yang cukup, dan memungkinkan penolakan. UU 32/2024 tidak memuat satu pun ujian itu. Pasal 37 menempatkan masyarakat adat sebagai peserta, dan PP pelaksananya belum ada. Selama itu, daftar hadir tetap dapat berfungsi sebagai persetujuan, dan sengketanya akan berpindah ke pengadilan.
 
 #### 4.3 Pembekuan oleh Mahkamah Konstitusi
 
@@ -137,13 +165,19 @@ Sebagian besar jangka waktu yang diberikan Pasal 43B habis dalam masa pembekuan.
 | 17 Juli 2025 | MK menolak uji formil seluruhnya; pembekuan berakhir |
 | 7 Agustus 2025 | Tenggat Pasal 43B lewat, tiga minggu setelah pembekuan berakhir |
 | Pasca-Juli 2025 | Kementerian Kehutanan menargetkan PP selesai dalam setahun |
-| September 2026 | Belum ditemukan PP pelaksana; PP 28/2011 masih berlaku |
+| Juli 2026 | Target satu tahun kementerian lewat tanpa PP pelaksana yang ditemukan |
+| Desember 2026 | Belum ditemukan PP pelaksana; PP 28/2011 masih berlaku |
 
 Pembekuan menghabiskan delapan dari dua belas bulan yang diberikan undang-undang, dan hanya tersisa tiga minggu setelah putusan akhir. Jadi, klaim yang dapat dipertahankan bukan "pemerintah lalai memenuhi tenggat undang-undang", melainkan bahwa tenggat itu praktis tidak dapat dipenuhi karena perintah pengadilan, dan bahwa yang terlewat kemudian adalah [target satu tahun kementerian sendiri](https://www.kehutanan.go.id/news/article-59).
 
 Akibatnya, pengelolaan kawasan konservasi masih bertumpu pada [PP 28/2011](https://peraturan.go.id/id/pp-no-28-tahun-2011) sebagaimana diubah [PP 108/2015](https://peraturan.go.id/id/pp-no-108-tahun-2015). PP ini tidak mengenal Areal Preservasi, sehingga kategori paling baru dalam undang-undang belum dapat dijalankan. ICEL, yang didanai untuk [membantu menyusun peraturan pelaksana](https://www.conservation-litigation.org/news/icel-iwtcf-project), pun masih menulis dalam kala mendatang.
 
-Catatan metodologis: pemekaran KLHK memecah portal JDIH, dan jdih.menlhk.go.id tidak lagi dapat diakses. "Tidak ditemukan" dalam bab ini berarti tidak ada hasil pada peraturan.go.id, jdih.kemenlh.go.id, dan jdih.kehutanan.go.id per September 2026. Peraturan yang sempit cakupannya mungkin sudah terbit tetapi belum terindeks.
+Penelusuran sampai Desember 2026 tidak mengubah gambaran itu. Pada Juli 2025, [Kompas](https://lestari.kompas.com/read/2025/07/23/134159486/kemenhut-bakal-bentuk-pp-turunan-uu-konservasi-sda-masyarakat-adat) memberitakan rencana Kementerian Kehutanan menyusun PP turunan, termasuk yang menyangkut masyarakat adat. Jumlah PP yang disebut berbeda antarsumber: sekitar 15 menurut pemberitaan itu, sekitar 17 menurut catatan PSLH UGM di subbagian 4.1. Sementara itu, kritik masyarakat sipil tidak mereda. Pada Februari 2026, [Mongabay Indonesia](https://mongabay.co.id/2026/02/12/revisi-uu-ksdahe-legalkan-perampasan-ruang-hidup/amp/) memberitakan koalisi organisasi masyarakat sipil yang menilai undang-undang ini melegalkan perampasan ruang hidup, dengan sorotan pada ketentuan pelepasan hak di Areal Preservasi. Dua tahun setelah pengundangan, yang bergerak baru perdebatannya, belum norma pelaksananya.
+
+Catatan metodologis: pemekaran KLHK memecah portal JDIH, dan jdih.menlhk.go.id tidak lagi dapat diakses. "Tidak ditemukan" dalam bab ini berarti tidak ada hasil pada peraturan.go.id, jdih.kemenlh.go.id, dan jdih.kehutanan.go.id per Desember 2026. Peraturan yang sempit cakupannya mungkin sudah terbit tetapi belum terindeks.
+
+> [!question]- Pertanyaan dari kelas: Pernahkah uji materi di Mahkamah Konstitusi berhasil untuk lingkungan?
+> Pernah, tetapi jarang mengubah keadaan di lapangan. MK dapat membatalkan pasal, menyatakannya konstitusional bersyarat, atau memberi tafsir yang mengikat. Uji formil UU Cipta Kerja dalam Putusan 91/PUU-XVIII/2020 berakhir dengan amar inkonstitusional bersyarat, tetapi pembentuk undang-undang menjawabnya dengan Perppu yang kemudian ditetapkan menjadi UU 6/2023. Perkara 132/PUU-XXII/2024 menunjukkan sisi lain: pemohon kalah di pokok perkara, tetapi putusan sela membekukan peraturan pelaksana selama delapan bulan. Ada pula putusan yang mempertahankan perlindungan, seperti [Putusan 35/PUU-XXI/2023](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9707_1710994905.pdf), yang menolak permohonan perusahaan tambang terhadap larangan penambangan mineral di pulau-pulau kecil dalam UU 27/2007 sebagaimana diubah UU 1/2014. Namun, masalah lingkungan lebih sering terletak di bawah undang-undang: PP yang belum terbit, Permen yang cacat hierarki seperti P.20/2018, atau izin yang lengkap hanya di atas kertas. Peraturan di bawah undang-undang diuji di Mahkamah Agung, jalur yang jarang ditempuh, sedangkan izin digugat di PTUN.
 
 ### 5. Perlindungan Habitat dan Spesies
 
@@ -199,7 +233,10 @@ Pasal 40A–40C UU 32/2024 memperberat pidana perdagangan satwa, termasuk perdag
 
 #### 7.1 Kesenjangan pembiayaan
 
-Keputusan 15/4 memuat tiga target pembiayaan. Target 19 menargetkan mobilisasi "at least $200 billion per year by 2030", termasuk aliran internasional USD 20 miliar per tahun pada 2025 dan USD 30 miliar pada 2030. Target ini juga mendorong "biodiversity offsets and credits". Target 18 meminta pengurangan insentif yang merusak sebesar USD 500 miliar per tahun, dan Target 15 meminta perusahaan besar mengungkapkan dampak dan ketergantungannya pada keanekaragaman hayati. Menurut Ekardt dan kawan-kawan, belanja saat ini sekitar USD 100 miliar sementara kebutuhannya mendekati USD 700 miliar, sehingga Target 19 pun *will be insufficient*. WWF mencatat bahwa pada penutupan COP16 negara maju masih tertinggal dari komitmen USD 20 miliar untuk 2025.
+Keputusan 15/4 memuat tiga target pembiayaan. Target 19 menargetkan mobilisasi "at least $200 billion per year by 2030", termasuk aliran internasional USD 20 miliar per tahun pada 2025 dan USD 30 miliar pada 2030. Target ini juga mendorong "biodiversity offsets and credits". Target 18 meminta pengurangan insentif yang merusak sebesar USD 500 miliar per tahun, dan Target 15 meminta perusahaan besar mengungkapkan dampak dan ketergantungannya pada keanekaragaman hayati. Menurut Ekardt dan kawan-kawan, belanja saat ini sekitar USD 100 miliar sementara kebutuhannya mendekati USD 700 miliar, sehingga Target 19 pun *will be insufficient*. WWF mencatat bahwa pada penutupan COP16 negara maju masih tertinggal dari komitmen USD 20 miliar untuk 2025. Tinjauan COP17 pada Oktober 2026 memastikan sasaran itu tidak tercapai (subbagian 2.5).
+
+> [!question]- Pertanyaan dari kelas: Dapatkah anggaran kementerian lingkungan dan kehutanan dinaikkan melalui uji materi?
+> Hampir tidak mungkin. Besaran anggaran ditetapkan dalam UU APBN, dan MK lazim memperlakukan pilihan alokasi sebagai kebijakan hukum terbuka (*open legal policy*) pembentuk undang-undang. Pengecualiannya muncul ketika konstitusi sendiri menetapkan angka, seperti Pasal 31 ayat (4) UUD 1945 yang mewajibkan sekurang-kurangnya 20 persen anggaran untuk pendidikan. Untuk lingkungan hidup tidak ada angka serupa; Pasal 28H ayat (1) menjamin hak, bukan porsi anggaran. Pertanyaan tentang cukup tidaknya anggaran tetap sah, terutama ketika pengawasan harus menjangkau pulau-pulau kecil yang sulit didatangi, tetapi forumnya adalah pembahasan APBN di DPR dan pengawasan kinerja, bukan pengadilan. Bagi bab ini, ketiadaan anggaran yang dapat dituntut adalah contoh lain tuas tanpa tangan: kewajiban konservasi dalam undang-undang tidak membawa jaminan dana untuk menjalankannya.
 
 #### 7.2 Tiga instrumen yang berbeda secara hukum
 
@@ -213,6 +250,8 @@ Perbedaan ini menentukan risiko hukum. Bila offset gagal, kerusakan sudah terjad
 
 Indonesia belum punya kerangka hukum khusus untuk offset atau kredit keanekaragaman hayati. Dana perwalian dan insentif dalam UU 32/2024 menunggu PP yang belum terbit. Klaim kredit keanekaragaman hayati oleh perusahaan di Indonesia karena itu hanya dapat diuji melalui hukum umum.
 
+Perkembangan 2025–2026 perlu dibaca dengan hati-hati. [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional mencabut Perpres 98/2021 dan mengatur perdagangan karbon, pungutan atas karbon, pembayaran berbasis kinerja, dan mekanisme lain. Menurut [Kompas](https://lestari.kompas.com/read/2026/03/10/130200086/bab-baru-nilai-ekonomi-karbon), aturan kredit keanekaragaman hayati sedang disiapkan secara terpisah, dengan rujukan pada KM-GBF dan lebih diarahkan sebagai insentif daripada komoditas. Penelusuran tidak menemukan ketentuan kredit keanekaragaman hayati dalam Perpres 110/2025 itu sendiri. Karena itu, keduanya tidak boleh disamakan: unit karbon diukur dalam ton CO₂e, sedangkan keanekaragaman hayati, seperti dicatat di atas, tidak punya satuan tunggal.
+
 ### 8. Greenwashing: Ketika Klaim Mendahului Kinerja
 
 #### 8.1 Pola umum
@@ -221,7 +260,7 @@ Indonesia belum punya kerangka hukum khusus untuk offset atau kredit keanekaraga
 
 #### 8.2 Uni Eropa: ECGT berlaku, Green Claims Directive terhenti
 
-| Instrumen | Status per September 2026 | Isi pokok |
+| Instrumen | Status per Desember 2026 | Isi pokok |
 |---|---|---|
 | [Directive (EU) 2024/825](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L0825) (ECGT) | Transposisi paling lambat 27 Maret 2026; diterapkan mulai 27 September 2026 | Melarang klaim lingkungan generik tanpa kinerja unggul yang diakui, label keberlanjutan tanpa skema sertifikasi, dan klaim kinerja masa depan tanpa rencana terukur yang diverifikasi pihak independen |
 | Green Claims Directive | [*Blocked* per 1 Agustus 2026](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-substantiating-green-claims), tidak ditarik secara resmi | Verifikasi klaim sebelum dipakai |
@@ -244,6 +283,25 @@ Bila semua lapisan dalam bab ini dijajarkan, tampak dua titik kegagalan yang ber
 
 CITES berdiri sebagai pembanding. Ia bekerja bukan karena lebih "keras" secara abstrak, melainkan karena perdagangan adalah sesuatu yang dibutuhkan sasarannya, dan ada badan yang berwenang menutupnya. Batasnya perlu diingat: riset ini hanya memeriksa satu rantai regulasi dan satu tenggat, sehingga pola "diumumkan tetapi tidak dilengkapi" adalah hipotesis kerja, bukan hukum besi.
 
+Peristiwa 2026 mempertajam kedua titik itu. Di tingkat global, COP17 memperlihatkan harga desain non-punitif dalam angka: tertinggal pada 22 dari 23 target, tanpa akibat. Di tingkat nasional, tenggat Pasal 43B dan target satu tahun kementerian sama-sama lewat. Satu-satunya instrumen baru yang mengikat, Perjanjian BBNJ, adalah traktat, dan ujian berikutnya adalah apakah Indonesia membentuk tangan di dalam negeri untuk menjalankannya.
+
+### 10. Perkembangan Terkini (per Desember 2026)
+
+Bagian ini mencatat perkembangan sampai awal Desember 2026. Status yang tertulis adalah status menurut sumber yang dikutip pada tanggal itu dan perlu diperiksa ulang sebelum dipakai.
+
+![Lini masa 2022 sampai 2027: KM-GBF, Cali Fund, BBNJ, COP17, dan COP-1 BBNJ di atas sumbu; UU 32/2024, IBSAP, putusan sela dan putusan akhir MK, tenggat Pasal 43B, dan status PP di bawah sumbu](lnj-bab-06-lini-masa-kehati.svg)
+*Gambar 6.1. Lini masa keanekaragaman hayati 2022 sampai 2027: kerangka global terus menghasilkan keputusan dan traktat, sedangkan rantai pelaksanaan UU 32/2024 berhenti di PP yang belum ditemukan.*
+
+1. **Tinjauan global pertama KM-GBF.** COP17 di Yerevan (19–31 Oktober 2026) mengadopsi sekitar 50 keputusan dan mencatat dunia tertinggal pada 22 dari 23 target ([Carbon Brief](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan)). Uraiannya ada di subbagian 2.5.
+2. **Keputusan keuangan ditunda.** Sasaran USD 20 miliar per tahun pada 2025 tidak tercapai. Prinsip mekanisme keuangan pasca-2030 disepakati, tetapi bentuknya ditunda ke COP18 di Quito pada 2028 ([Carbon Brief](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan)). Klaim bahwa COP17 menyelesaikan soal keuangan keliru.
+3. **Cali Fund hampir kosong.** Janji kontribusi baru USD 10.565 dan yang disetor kurang dari USD 9.000; tidak ada perusahaan besar pengguna DSI yang menyumbang ([Carbon Brief](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan)).
+4. **Perjanjian BBNJ berlaku.** Perjanjian berlaku sejak 17 Januari 2026 ([PBB](https://www.un.org/bbnjagreement/en)); Indonesia mengesahkannya dengan [Perpres 67/2025](https://peraturan.go.id/id/perpres-no-67-tahun-2025). COP-1 dijadwalkan 11–22 Januari 2027 di New York ([PBB](https://www.un.org/bbnjagreement/en/COP/background)).
+5. **PP pelaksana UU 32/2024 belum ditemukan.** Tenggat Pasal 43B lewat pada 7 Agustus 2025, setelah putusan sela menghabiskan sekitar delapan dari dua belas bulan, dan target satu tahun kementerian yang diberitakan [Kompas](https://lestari.kompas.com/read/2025/07/23/134159486/kemenhut-bakal-bentuk-pp-turunan-uu-konservasi-sda-masyarakat-adat) juga lewat. Ketiadaan temuan bukan bukti bahwa tidak ada peraturan sama sekali (lihat catatan metodologis di subbagian 4.3).
+6. **Kritik masyarakat sipil berlanjut.** Koalisi organisasi masyarakat sipil menilai UU 32/2024 melegalkan perampasan ruang hidup, dengan sorotan pada pelepasan hak di Areal Preservasi ([Mongabay Indonesia](https://mongabay.co.id/2026/02/12/revisi-uu-ksdahe-legalkan-perampasan-ruang-hidup/amp/)).
+7. **Kredit keanekaragaman hayati masih disiapkan.** Aturannya disiapkan terpisah dari [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025), yang mencabut Perpres 98/2021 dan mengatur nilai ekonomi karbon ([Kompas](https://lestari.kompas.com/read/2026/03/10/130200086/bab-baru-nilai-ekonomi-karbon)).
+8. **Raja Ampat.** Pada 10 Juni 2025 pemerintah mencabut empat dari lima izin tambang nikel di Raja Ampat, tetapi mempertahankan izin PT Gag Nikel ([Mongabay](https://news.mongabay.com/2025/06/indonesia-halts-most-nickel-mining-in-raja-ampat-but-allows-one-controversial-permit/)). Putusan pengadilan 2026 tentang perkara ini tidak ditemukan. Bandingkan dengan [Putusan MK 35/PUU-XXI/2023](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9707_1710994905.pdf), yang menolak permohonan perusahaan tambang terhadap larangan penambangan di pulau-pulau kecil.
+9. **ECGT diterapkan, Green Claims Directive tertahan.** Directive (EU) 2024/825 diterapkan sejak 27 September 2026, sedangkan Green Claims Directive berstatus *blocked* ([Parlemen Eropa](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-substantiating-green-claims)). Lihat subbagian 8.2.
+
 ---
 
 ## C. PENUTUP
@@ -252,9 +310,11 @@ CITES berdiri sebagai pembanding. Ia bekerja bukan karena lebih "keras" secara a
 
 KM-GBF adalah keputusan COP, bukan traktat. Target 3 (30 persen darat dan laut pada 2030) tidak wajib dicapai; yang wajib adalah melapor, dengan peninjauan yang fasilitatif dan tidak menghukum. Kontribusi perusahaan ke Cali Fund hanya *should*, dan GBF Fund menghimpun janji sekitar USD 386 juta, jauh di bawah Target 19.
 
-Di Indonesia, CBD mengikat melalui UU 5/1994. IBSAP 2025–2045 menetapkan 30 persen pada 2045, 15 tahun di belakang KM-GBF, dalam bentuk kebijakan, bukan peraturan. UU 32/2024 membawa Areal Preservasi, pidana yang lebih berat, dan sanksi ekologis, tetapi tidak mengatur FPIC dan membuka konflik tenurial. Putusan sela MK (14 November 2024–17 Juli 2025) membekukan peraturan pelaksananya; per September 2026 PP pelaksana belum ditemukan dan PP 28/2011 masih berlaku.
+Di Indonesia, CBD mengikat melalui UU 5/1994. IBSAP 2025–2045 menetapkan 30 persen pada 2045, 15 tahun di belakang KM-GBF, dalam bentuk kebijakan, bukan peraturan. UU 32/2024 membawa Areal Preservasi, pidana yang lebih berat, dan sanksi ekologis, tetapi tidak mengatur FPIC dan membuka konflik tenurial. Putusan sela MK (14 November 2024–17 Juli 2025) membekukan peraturan pelaksananya; per Desember 2026 PP pelaksana belum ditemukan dan PP 28/2011 masih berlaku.
 
 Daftar jenis dilindungi (P.20 → P.92 → P.106/2018) cacat menurut Butir 158 Lampiran II UU 12/2011 dan tidak pernah dikoreksi. CITES adalah tuas yang punya tangan, walaupun jangkauannya sempit. METT mengukur masukan, bukan hasil. Offset, kredit, dan PES berbeda secara hukum. ECGT diterapkan mulai 27 September 2026, sementara Indonesia hanya punya Pasal 8 UU 8/1999 tanpa standar pembuktian klaim.
+
+Peristiwa 2026 menegaskan pola itu. COP17 mencatat dunia tertinggal pada 22 dari 23 target tanpa akibat hukum, sasaran keuangan 2025 tidak tercapai, dan Cali Fund menerima setoran kurang dari USD 9.000. Sebaliknya, Perjanjian BBNJ, yang berlaku sejak 17 Januari 2026 dan disahkan Indonesia dengan Perpres 67/2025, adalah traktat yang mengikat. Kredit keanekaragaman hayati Indonesia masih disiapkan dan tidak diatur dalam Perpres 110/2025.
 
 ### 2. Latihan / Soal Diskusi
 
@@ -264,6 +324,8 @@ Daftar jenis dilindungi (P.20 → P.92 → P.106/2018) cacat menurut Butir 158 L
 2. Apakah tenggat 2045 dalam IBSAP merupakan kejujuran perencanaan atau penghindaran komitmen? Nilai kedua posisi dengan memperhatikan bentuk hukum IBSAP dan ketidakjelasan cakupan darat dan laut dari angka 30 persen.
 3. Perluasan kawasan konservasi dan perlindungan hak tenurial masyarakat adat sama-sama diakui dalam Target 3, tetapi ditarik ke arah yang berlawanan dalam UU 32/2024. Rancang ketentuan PP pelaksana tentang Areal Preservasi yang dapat memenuhi keduanya, termasuk lembaga pengelola dan mekanisme persetujuan.
 4. Mengapa cacat hierarki dalam rantai P.20 → P.106/2018 tidak pernah digugat? Uraikan hambatan kedudukan hukum (*legal standing*) dan insentif para pihak, lalu usulkan jalur pengujian yang realistis.
+5. Perjanjian BBNJ disahkan dengan Perpres 67/2025, padahal UU 24/2000 mensyaratkan pengesahan dengan undang-undang untuk perjanjian di bidang lingkungan hidup (subbagian 6.1). Bacalah Putusan MK 13/PUU-XVI/2018, lalu nilai apakah bentuk Perpres itu dapat dipertahankan. Apa akibatnya, jika ada, bagi daya laku kewajiban BBNJ di dalam negeri?
+6. COP17 mencatat dunia tertinggal pada 22 dari 23 target KM-GBF, dan Cali Fund menerima setoran kurang dari USD 9.000. Dengan kerangka *tuas dan tangan*, rancang satu perubahan pada mekanisme peninjauan atau pembiayaan yang dapat disepakati di COP18 tanpa kehilangan partisipasi negara. Apakah perubahan itu mungkin tanpa mengubah bentuk hukum KM-GBF?
 
 **Tugas riset**
 
@@ -271,7 +333,7 @@ Pilih satu klaim "restorasi", "nol deforestasi", atau "positif bagi alam" dalam 
 
 ### 3. Studi Kasus: Uji Formil UU 32/2024 (Perkara 132/PUU-XXII/2024)
 
-AMAN, WALHI, KIARA, dan seorang petani mengajukan uji formil atas UU 32/2024. Mereka mendalilkan antara lain bahwa partisipasi publik dalam pembentukannya tidak bermakna. Menurut [Garda Animalia](https://gardaanimalia.com/uu-32-tahun-2024-kemajuan-atau-kemunduran-pengelolaan-ksdahe/), hanya dua dari sekitar dua puluh konsultasi yang direncanakan benar-benar terbuka. Karena MK harus memeriksa sengketa Pilkada 2024 dan sidang harus ditunda, pada 14 November 2024 MK menjatuhkan putusan sela yang melarang pemerintah menerbitkan peraturan pelaksana baru. Pada 17 Juli 2025, MK menolak permohonan seluruhnya. [Kementerian Kehutanan](https://www.kehutanan.go.id/news/article-59) kemudian menyatakan akan menyelesaikan PP pelaksana dalam setahun. Per September 2026, PP tersebut belum ditemukan.
+AMAN, WALHI, KIARA, dan seorang petani mengajukan uji formil atas UU 32/2024. Mereka mendalilkan antara lain bahwa partisipasi publik dalam pembentukannya tidak bermakna. Menurut [Garda Animalia](https://gardaanimalia.com/uu-32-tahun-2024-kemajuan-atau-kemunduran-pengelolaan-ksdahe/), hanya dua dari sekitar dua puluh konsultasi yang direncanakan benar-benar terbuka. Karena MK harus memeriksa sengketa Pilkada 2024 dan sidang harus ditunda, pada 14 November 2024 MK menjatuhkan putusan sela yang melarang pemerintah menerbitkan peraturan pelaksana baru. Pada 17 Juli 2025, MK menolak permohonan seluruhnya. [Kementerian Kehutanan](https://www.kehutanan.go.id/news/article-59) kemudian menyatakan akan menyelesaikan PP pelaksana dalam setahun. Per Desember 2026, PP tersebut belum ditemukan.
 
 Pertanyaan analisis:
 
@@ -288,6 +350,7 @@ Pertanyaan analisis:
 4. **Otoritas Keilmuan sesudah LIPI.** Bagaimana kedudukan BRIN sebagai Otoritas Keilmuan, baik untuk CITES maupun untuk penetapan status jenis dilindungi menurut PP 7/1999? Apakah fungsi itu telah dialihkan secara formal?
 5. **Greenwashing lingkungan di Indonesia.** Belum ditemukan perkara berdasarkan Pasal 8 huruf f UU 8/1999. Penelitian dapat memetakan hambatannya, seperti kedudukan hukum, beban pembuktian, dan akses data, serta menguji apakah OJK atau BPKN dapat menjadi tangan yang lebih efektif daripada gugatan konsumen.
 6. **Statistik penegakan pidana satwa sesudah 2024.** Kumpulkan putusan berdasarkan Pasal 40A–40C UU 32/2024 dari Direktori Putusan MA untuk menilai apakah pemberatan pidana mengubah hukuman yang dijatuhkan dan apakah sanksi ekologis benar-benar dilaksanakan.
+7. **Pelaksanaan BBNJ di Indonesia.** Lembaga mana yang akan menjadi titik kontak nasional, bagaimana kewajiban analisis dampak lingkungan untuk kegiatan di laut lepas dihubungkan dengan AMDAL menurut UU 32/2009, dan bagaimana pembagian manfaat sumber daya genetik laut diselaraskan dengan ketentuan akses dan pembagian manfaat dalam UU 32/2024?
 
 ### 5. Daftar Pustaka
 
@@ -309,6 +372,8 @@ Pertanyaan analisis:
 - [UU 12/2011](https://peraturan.go.id/id/uu-no-12-tahun-2011) tentang Pembentukan Peraturan Perundang-undangan.
 - [UU 32/2024](https://peraturan.go.id/id/uu-no-32-tahun-2024) tentang Perubahan atas UU 5/1990 ([naskah](https://pslh.ugm.ac.id/wp-content/uploads/sites/37/UU-Nomor-32-Tahun-2024.pdf)).
 - [Keppres 43/1978](https://peraturan.go.id/id/keppres-no-43-tahun-1978) tentang Pengesahan CITES.
+- [Perpres 67/2025](https://peraturan.go.id/id/perpres-no-67-tahun-2025) tentang Pengesahan Persetujuan di Bawah UNCLOS tentang Konservasi dan Pemanfaatan Keanekaragaman Hayati Laut secara Berkelanjutan di Wilayah di Luar Yurisdiksi Nasional.
+- [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional.
 - [PP 7/1999](https://peraturan.go.id/id/pp-no-7-tahun-1999) tentang Pengawetan Jenis Tumbuhan dan Satwa.
 - [PP 8/1999](https://peraturan.go.id/id/pp-no-8-tahun-1999) tentang Pemanfaatan Jenis Tumbuhan dan Satwa Liar.
 - [PP 60/2007](https://peraturan.go.id/id/pp-no-60-tahun-2007) tentang Konservasi Sumber Daya Ikan.
@@ -318,6 +383,9 @@ Pertanyaan analisis:
 - Bappenas. (2024). [*Peluncuran IBSAP 2025–2045*](https://www.bappenas.go.id/id/berita/peluncuran-ibsap-2025-2045-panduan-pengelolaan-keanekaragaman-hayati-untuk-wujudkan-visi-indonesia-emas-2045-lq4Ey).
 - Mahkamah Konstitusi. (2024). [*Putusan Sela Uji UU KSDAHE: Sidang Ditunda, Pemerintah Tidak Boleh Terbitkan Aturan Baru*](https://www.mkri.id/berita/putusan-sela-uji-uu-ksdahe:-sidang-ditunda,-pemerintah-tidak-boleh-terbitkan-aturan-baru-21844).
 - Kementerian Kehutanan. (2025). [*Usai Putusan MK Menolak Uji Formil Undang-Undang Konservasi SDA*](https://www.kehutanan.go.id/news/article-59).
+- Mahkamah Konstitusi. (2018). [*Putusan Nomor 13/PUU-XVI/2018*](https://s.mkri.id/public/content/persidangan/putusan/13_PUU-XVI_2018.pdf) tentang pengujian UU 24/2000.
+- Mahkamah Konstitusi. (2024). [*Putusan Nomor 35/PUU-XXI/2023*](https://s.mkri.id/public/content/persidangan/putusan/putusan_mkri_9707_1710994905.pdf) tentang pengujian UU 27/2007 sebagaimana diubah UU 1/2014.
+- Perserikatan Bangsa-Bangsa. [*Agreement on Marine Biological Diversity of Areas beyond National Jurisdiction*](https://www.un.org/bbnjagreement/en) dan [*COP-1 background*](https://www.un.org/bbnjagreement/en/COP/background).
 
 **Sumber Sekunder**
 
@@ -337,6 +405,20 @@ Pertanyaan analisis:
 - TRAFFIC. (2023). [*How is CITES sharpening its teeth for better compliance?*](https://www.traffic.org/news/sc77-cites-compliance/).
 - UNEP LEAP / FAOLEX. [*Indonesian Biodiversity Strategy and Action Plan 2025–2045*](https://leap.unep.org/en/countries/id/national-legislation/indonesian-biodiversity-strategy-and-action-plan-ibsap-2025-2045).
 - European Parliament. [*Legislative Train Schedule: Substantiating green claims*](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-substantiating-green-claims).
+- Carbon Brief. (2026). [*COP17: Key outcomes agreed at the UN biodiversity conference in Yerevan*](https://www.carbonbrief.org/cop17-key-outcomes-agreed-at-the-un-biodiversity-conference-in-yerevan).
+- Kompas. (2025, 23 Juli). [*Kemenhut bakal bentuk PP turunan UU Konservasi SDA, masyarakat adat*](https://lestari.kompas.com/read/2025/07/23/134159486/kemenhut-bakal-bentuk-pp-turunan-uu-konservasi-sda-masyarakat-adat).
+- Kompas. (2026, 10 Maret). [*Bab baru nilai ekonomi karbon*](https://lestari.kompas.com/read/2026/03/10/130200086/bab-baru-nilai-ekonomi-karbon).
+- Mongabay Indonesia. (2026, 11 Februari). [*Menanti aksi Indonesia implementasikan Perjanjian BBNJ*](https://mongabay.co.id/2026/02/11/menanti-aksi-indonesia-implementasikan-perjanjian-bbnj/).
+- Mongabay Indonesia. (2026, 12 Februari). [*Revisi UU KSDAHE legalkan perampasan ruang hidup*](https://mongabay.co.id/2026/02/12/revisi-uu-ksdahe-legalkan-perampasan-ruang-hidup/amp/).
+- Mongabay. (2025, Juni). [*Indonesia halts most nickel mining in Raja Ampat but allows one controversial permit*](https://news.mongabay.com/2025/06/indonesia-halts-most-nickel-mining-in-raja-ampat-but-allows-one-controversial-permit/).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Stephens, T. (2023). [The Kunming-Montreal Global Biodiversity Framework](https://www.cambridge.org/core/journals/international-legal-materials/article/kunmingmontreal-global-biodiversity-framework/2B77626E4CA6C7D30AB77652A7EF56E8). *International Legal Materials*. Pengantar hukum atas KM-GBF yang membedakan target yang presisi, seperti Target 3, dari target yang longgar.
+- UNDP. (2023). [*Corporate Sustainability and Environmental Rights in Asia: Conference Report*](https://www.undp.org/sites/g/files/zskgke326/files/2023-11/csera_conference_report_2023_final.pdf). Membahas implikasi hak asasi manusia dari 30x30, termasuk keterlacakan dan pelibatan masyarakat setempat.
+- UNEP FI dan Finance for Biodiversity Foundation. (2024). [*Finance for Nature Positive*](https://www.unepfi.org/wordpress/wp-content/uploads/2024/10/Finance-for-Nature-Positive-3-1.pdf). Memetakan instrumen pembiayaan alam, termasuk kredit keanekaragaman hayati dan prinsip integritasnya, untuk dibaca bersama subbagian 7.
+- Greenfield, P. (2025). ['There is no money': As carbon markets collapse, what happens to the forests they promised to protect?](https://www.theguardian.com/environment/2025/nov/06/carbon-offsetting-market-collapses-what-happens-to-the-forests-they-hoped-to-protect-aoe). *The Guardian*. Peringatan tentang nasib proyek konservasi ketika pasar kredit runtuh, relevan bagi rencana kredit keanekaragaman hayati Indonesia.
+- TNFD. (2023). [*Guidance on the identification and assessment of nature-related issues: The LEAP approach*](https://tnfd.global/wp-content/uploads/2023/08/Guidance_on_the_identification_and_assessment_of_nature-related-issues_The_TNFD_LEAP_approach_v1.pdf). Panduan pengungkapan risiko alam yang sejalan dengan Target 15; berguna untuk menguji klaim perusahaan di subbagian 8.
 
 ### 6. Tautan Terkait
 
