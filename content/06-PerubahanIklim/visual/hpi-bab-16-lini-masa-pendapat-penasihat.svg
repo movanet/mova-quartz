@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 792" width="960" height="792" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Dari pendapat penasihat ke ruang sidang, 2024 sampai 2026</title>
+<desc id="d">Lini masa vertikal April 2024 sampai Desember 2026. Sisi kiri: ITLOS, OC-32/25, ICJ, resolusi Majelis Umum, dan Mahkamah Afrika yang tertunda. Sisi kanan: KlimaSeniorinnen, Lliuya v RWE, Pulau Pari v Holcim, Bonaire, Shell, TotalEnergies, undang-undang Selandia Baru, ING, dan PTUN Padang.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="792" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Dari pendapat penasihat ke ruang sidang, 2024 sampai 2026</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Kiri: tiga pendapat penasihat dan tindak lanjutnya. Kanan: perkara yang mulai bertumpu pada standar baru itu, termasuk perkara warga</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">Indonesia.</text>
+<text x="408" y="116" class="mut" font-size="10.5" font-weight="600" text-anchor="end">PENDAPAT PENASIHAT DAN TINDAK LANJUT</text>
+<text x="552" y="116" class="mut" font-size="10.5" font-weight="600" text-anchor="start">PERKARA TERPILIH</text>
+<path d="M480 132 L480 730" class="ln"/>
+<rect x="434.0" y="136" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="151" class="ink" font-size="11" font-weight="600" text-anchor="middle">9 Apr 2024</text>
+<text x="538.0" y="145" class="ink" font-size="12.5" font-weight="600" text-anchor="start">KlimaSeniorinnen v Swiss</text>
+<text x="538.0" y="162" class="mut" font-size="11.5" font-weight="400" text-anchor="start">ECtHR: Pasal 8 EKHM dilanggar</text>
+<rect x="434.0" y="180" width="92" height="22" rx="8" class="acc"/>
+<text x="480" y="195" class="acct" font-size="11" font-weight="600" text-anchor="middle">21 Mei 2024</text>
+<text x="422.0" y="189" class="acct" font-size="12.5" font-weight="600" text-anchor="end">Pendapat Penasihat ITLOS</text>
+<text x="422.0" y="206" class="mut" font-size="11.5" font-weight="400" text-anchor="end">emisi GRK adalah pencemaran laut menurut UNCLOS</text>
+<rect x="434.0" y="224" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="239" class="ink" font-size="11" font-weight="600" text-anchor="middle">28 Mei 2025</text>
+<text x="538.0" y="233" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Lliuya v RWE</text>
+<text x="538.0" y="250" class="mut" font-size="11.5" font-weight="400" text-anchor="start">OLG Hamm: ditolak, tetapi tanggung jawab emiter diakui</text>
+<rect x="434.0" y="268" width="92" height="22" rx="8" class="acc"/>
+<text x="480" y="283" class="acct" font-size="11" font-weight="600" text-anchor="middle">29 Mei 2025</text>
+<text x="422.0" y="277" class="acct" font-size="12.5" font-weight="600" text-anchor="end">OC-32/25 Mahkamah HAM Inter-Amerika</text>
+<text x="422.0" y="294" class="mut" font-size="11.5" font-weight="400" text-anchor="end">diadopsi; diumumkan 3 Juli 2025</text>
+<rect x="434.0" y="312" width="92" height="22" rx="8" class="acc"/>
+<text x="480" y="327" class="acct" font-size="11" font-weight="600" text-anchor="middle">23 Jul 2025</text>
+<text x="422.0" y="321" class="acct" font-size="12.5" font-weight="600" text-anchor="end">Pendapat Penasihat ICJ</text>
+<text x="422.0" y="338" class="mut" font-size="11.5" font-weight="400" text-anchor="end">bulat; kewajiban di dalam dan di luar traktat iklim</text>
+<rect x="434.0" y="356" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="371" class="ink" font-size="11" font-weight="600" text-anchor="middle">17 Des 2025</text>
+<text x="538.0" y="365" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Warga Pulau Pari v Holcim</text>
+<text x="538.0" y="382" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Kantonsgericht Zug: perkara lanjut ke pokok</text>
+<rect x="434.0" y="400" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="415" class="ink" font-size="11" font-weight="600" text-anchor="middle">28 Jan 2026</text>
+<text x="538.0" y="409" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Bonaire v Belanda</text>
+<text x="538.0" y="426" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Den Haag: target emisi mutlak dalam 18 bulan</text>
+<rect x="434.0" y="444" width="92" height="22" rx="8" class="acc"/>
+<text x="480" y="459" class="acct" font-size="11" font-weight="600" text-anchor="middle">20 Mei 2026</text>
+<text x="422.0" y="453" class="acct" font-size="12.5" font-weight="600" text-anchor="end">Majelis Umum PBB menyambut pendapat ICJ</text>
+<text x="422.0" y="470" class="mut" font-size="11.5" font-weight="400" text-anchor="end">141 setuju, 8 menolak, 28 abstain</text>
+<rect x="434.0" y="488" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="503" class="ink" font-size="11" font-weight="600" text-anchor="middle">22 Mei 2026</text>
+<text x="538.0" y="497" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Milieudefensie v Shell</text>
+<text x="538.0" y="514" class="mut" font-size="11.5" font-weight="400" text-anchor="start">sidang kasasi di Hoge Raad</text>
+<rect x="434.0" y="532" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="547" class="ink" font-size="11" font-weight="600" text-anchor="middle">25 Jun 2026</text>
+<text x="538.0" y="541" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Notre Affaire à Tous v TotalEnergies</text>
+<text x="538.0" y="558" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Paris: Scope 3 masuk kewajiban kewaspadaan</text>
+<rect x="434.0" y="576" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="591" class="ink" font-size="11" font-weight="600" text-anchor="middle">Agu 2026</text>
+<text x="538.0" y="585" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Undang-undang Selandia Baru</text>
+<text x="538.0" y="602" class="mut" font-size="11.5" font-weight="400" text-anchor="start">menutup gugatan tort iklim (Smith v Fonterra)</text>
+<rect x="434.0" y="620" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="635" class="ink" font-size="11" font-weight="600" text-anchor="middle">9 Sep 2026</text>
+<text x="538.0" y="629" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Milieudefensie v ING</text>
+<text x="538.0" y="646" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Amsterdam: gugatan terhadap bank dapat diterima</text>
+<rect x="434.0" y="664" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="679" class="ink" font-size="11" font-weight="600" text-anchor="middle">3 Des 2026</text>
+<text x="538.0" y="673" class="ink" font-size="12.5" font-weight="600" text-anchor="start">Bencana Sumatera Barat</text>
+<text x="538.0" y="690" class="mut" font-size="11.5" font-weight="400" text-anchor="start">PTUN Padang: gugatan warga dikabulkan sebagian</text>
+<rect x="434.0" y="708" width="92" height="22" rx="8" class="plain"/>
+<text x="480" y="723" class="ink" font-size="11" font-weight="600" text-anchor="middle">belum</text>
+<text x="422.0" y="717" class="ink" font-size="12.5" font-weight="600" text-anchor="end">Mahkamah Afrika HAM</text>
+<text x="422.0" y="734" class="mut" font-size="11.5" font-weight="400" text-anchor="end">pendapat penasihat iklim masih ditunggu</text>
+<text x="32" y="772" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 16 bagian 3 dan 11; ITLOS Case No. 31; ICJ (23 Juli 2025); Corte IDH OC-32/25; EJIL:Talk (A/80/L.65); Grantham 2026.</text>
+</svg>

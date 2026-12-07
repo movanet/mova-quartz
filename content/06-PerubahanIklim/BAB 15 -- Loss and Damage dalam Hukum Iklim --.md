@@ -54,7 +54,7 @@ graph LR
     B --> E[BAB 16: Litigasi Iklim]
 ```
 
-Bab ini melengkapi pembahasan adaptasi di [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5]], [[Buku-Ajar-Hukum-06-PerubahanIklim-13-Kerangka-Hukum-Adaptasi-Intl_BAB-13|BAB 13]], dan [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14]] dengan membahas apa yang terjadi ketika adaptasi mencapai batasnya. Konsep *loss and damage* juga terkait erat dengan [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16]] tentang litigasi iklim, karena sebagian kasus litigasi bertujuan untuk menuntut kompensasi atas kerugian dan kerusakan.
+Bab ini melengkapi pembahasan adaptasi di [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5]], [[BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]], dan [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]] dengan membahas apa yang terjadi ketika adaptasi mencapai batasnya. Konsep *loss and damage* juga terkait erat dengan [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]] tentang litigasi iklim, karena sebagian kasus litigasi bertujuan untuk menuntut kompensasi atas kerugian dan kerusakan.
 
 ### 5. Peta Konsep Bab
 
@@ -127,6 +127,9 @@ Keterbatasan yang dapat diatasi dengan sumber daya tambahan, misalnya:
 >
 > Bagaimana mengkompensasi kerugian seperti ini?
 
+> [!example] Dari ruang kelas: ibadah haji dan batas tubuh manusia
+> Contoh kerugian non-ekonomi tidak perlu dicari jauh di Pasifik. Pada musim haji Juni 2024, pemerintah Arab Saudi melaporkan [1.301 jemaah meninggal](https://gulfnews.com/world/gulf/saudi/hajj-2024-saudi-arabia-says-1301-deaths-mostly-unregistered-pilgrims-1.1719169731102) di tengah panas ekstrem, sebagian besar jemaah tanpa izin resmi yang berjalan jauh tanpa naungan. Di kelas, peristiwa ini dipakai untuk menjelaskan konsep *wet-bulb temperature*, yaitu ukuran gabungan panas dan kelembapan. Ketika udara sangat panas dan lembap, keringat tidak lagi dapat menguap untuk mendinginkan tubuh, dan pada titik tertentu tubuh manusia tidak mampu bertahan berapa pun usahanya untuk beradaptasi.[^16] Itulah *hard limit* dalam pengertian yang paling harfiah. Kerugian semacam ini, nyawa, kesehatan, dan kesempatan beribadah, tidak dapat diganti dengan uang, dan sebagian besar terjadi pada orang yang paling sedikit menyumbang emisi. Satu catatan kehati-hatian: kematian massal dalam satu peristiwa tidak otomatis dapat diatribusikan pada perubahan iklim; untuk itu diperlukan kajian atribusi seperti diuraikan di 1.3.
+
 #### 1.3 Atribusi Ilmiah
 
 Untuk menuntut kompensasi atas *loss and damage*, diperlukan bukti kausalitas antara emisi GRK dan kerugian spesifik. **Ilmu atribusi iklim** (*climate attribution science*) telah berkembang pesat:
@@ -142,6 +145,9 @@ Untuk menuntut kompensasi atas *loss and damage*, diperlukan bukti kausalitas an
 
 **Implikasi Hukum:**
 Kemajuan ilmu atribusi memperkuat dasar ilmiah untuk klaim kompensasi dan litigasi iklim. Semakin jelas hubungan kausal antara emisi dan dampak, semakin kuat pula dasar hukum untuk menuntut pertanggungjawaban.
+
+> [!example] Dari ruang kelas: dua lapis pembuktian
+> Penggugat dalam perkara iklim harus menyeberangi dua jembatan. Jembatan pertama: apakah kejadian yang merugikan, misalnya banjir rob atau gelombang panas, memang dibuat lebih mungkin atau lebih parah oleh perubahan iklim? Inilah wilayah *event attribution*, yang biasanya dijawab dengan perbandingan probabilitas: seberapa sering kejadian itu terjadi di dunia dengan dan tanpa pemanasan akibat manusia. Jembatan kedua lebih sulit: mengapa tergugat ini yang harus bertanggung jawab, padahal emisi berasal dari miliaran sumber? Di sinilah *source attribution* masuk, dengan menghitung porsi emisi historis tergugat dari keseluruhan emisi global. Porsinya kecil, sering di bawah satu persen, sehingga penggugat biasanya tidak menuntut seluruh kerugian, melainkan bagian yang sebanding dengan porsi itu. Logika "tanggung jawab proporsional" inilah yang dipakai dalam gugatan warga Pulau Pari terhadap Holcim (lihat 7.2). Kegagalan di salah satu jembatan biasanya berarti gugatan gagal, sekalipun kerugiannya nyata.
 
 ---
 
@@ -236,6 +242,9 @@ Ketentuan ini menggunakan tiga kata kerja kunci: *averting* (menghindari), *mini
 Para ahli hukum internasional seperti Benoit Mayer berpendapat bahwa Paragraf 51 hanya membatasi klaim berdasarkan Pasal 8, namun tidak menutup jalur hukum lain termasuk prinsip *no-harm* dalam hukum kebiasaan internasional.[^10]
 
 ---
+
+![Lini masa loss and damage dari usulan AOSIS 1991, Warsaw International Mechanism 2013, Pasal 8 Persetujuan Paris 2015, Santiago Network 2019, keputusan dana di COP27 2022 dan operasionalisasi di COP28 2023, Advisory Opinion ICJ Juli 2025, resolusi Majelis Umum PBB Mei 2026, sampai hibah pertama FRLD untuk Nepal Oktober 2026](hpi-bab-15-lini-masa-loss-damage.svg)
+*Gambar 15.2. Tiga dekade loss and damage: dari usulan asuransi sampai dana yang mulai membayar. Lajur atas adalah forum negosiasi UNFCCC, lajur bawah adalah perkembangan di luarnya.*
 
 ### 4. Loss and Damage Fund (COP27-28)
 
@@ -380,6 +389,17 @@ Meski Paragraf 51 membatasi klaim berdasarkan Pasal 8, jalur hukum lain tetap te
 
 **Tabel 15.7.** Jalur hukum potensial untuk kompensasi *loss and damage*
 
+Jalur terakhir dalam tabel, gugatan perdata di pengadilan nasional, kini tidak lagi sekadar teori bagi warga Indonesia.
+
+> [!example] Dari ruang kelas: Pulau Pari melawan Holcim
+> Empat warga Pulau Pari di Kepulauan Seribu menggugat Holcim, produsen semen yang berkantor pusat di Swiss, di Pengadilan Kanton Zug. Mereka tidak menggugat negara mana pun, melainkan satu perusahaan swasta, dengan dasar hukum perdata Swiss: perlindungan hak kepribadian (Pasal 28 Kitab Undang-Undang Hukum Perdata Swiss) dan perbuatan melawan hukum (Pasal 41 Kitab Undang-Undang Obligasi Swiss). Tuntutannya tiga: ganti rugi yang sebanding dengan porsi emisi historis Holcim, pengurangan emisi Holcim sebesar 43 persen pada 2030 dan 69 persen pada 2040, serta kontribusi untuk perlindungan banjir di pulau itu. Pada 17 Desember 2025 pengadilan [menyatakan gugatan dapat diterima](https://www.ecchr.eu/en/press-release/zuger-gericht-erklaert-klimaklage-gegen-holcim-fuer-zulaessig/) untuk diperiksa pokok perkaranya; Holcim menyatakan akan mengajukan banding. Putusan itu belum menyatakan Holcim bersalah, tetapi melewati rintangan pertama yang sering menggagalkan gugatan iklim, yaitu pertanyaan apakah pengadilan boleh memeriksa perkara semacam ini. Perkara ini menarik bagi mahasiswa hukum Indonesia karena memperlihatkan pilihan forum: warga Indonesia menggugat di negara tempat perusahaan berkedudukan, bukan di Indonesia.
+
+> [!question]- Pertanyaan dari kelas: Mengapa gugatan iklim begitu sulit dimenangkan?
+> Ada tiga rintangan yang biasanya harus dilewati satu per satu. Pertama, rintangan formal: apakah penggugat berhak menggugat, apakah pengadilan berwenang, dan apakah persoalan iklim tidak seharusnya diserahkan kepada pembentuk undang-undang. Banyak gugatan berhenti di sini, termasuk di Indonesia, misalnya gugatan atas rencana ketenagalistrikan nasional di PTUN Jakarta (perkara 327/G/LH/2025/PTUN.JKT) yang gagal karena alasan formal. Kedua, rintangan kausalitas: dua lapis pembuktian yang diuraikan di 1.3. Ketiga, rintangan pemulihan: kalaupun tanggung jawab terbukti, berapa yang harus dibayar, dan kepada siapa. Karena itu keberhasilan gugatan iklim sering diukur bukan hanya dari putusan akhir, tetapi dari langkah-langkah kecil seperti diterimanya gugatan untuk diperiksa. Uraian lengkapnya ada di [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
+
+> [!question]- Pertanyaan dari kelas: Bisakah perusahaan Indonesia, misalnya Pertamina, digugat dengan cara yang sama?
+> Pandangan pengajar: secara prinsip bisa, karena gugatan perbuatan melawan hukum dikenal dalam hukum perdata Indonesia dan tidak membedakan perusahaan swasta dari badan usaha milik negara. Namun pembelaan yang tersedia bagi tergugat Indonesia berbeda. Tergugat dapat berargumen bahwa Indonesia adalah pihak non-Annex I yang tidak memikul kewajiban penurunan emisi seperti negara maju, bahwa kegiatannya berjalan berdasarkan izin yang sah, dan bahwa ia telah mengikuti target NDC yang ditetapkan pemerintah. Argumen pertama sebenarnya mengatur kewajiban negara, bukan perusahaan, sehingga daya tahannya di pengadilan perdata belum teruji. Argumen kedua dan ketiga lebih kuat, karena memperlihatkan bahwa tergugat bertindak dalam kerangka yang dibuat negara. Inilah sebabnya banyak gugatan iklim di dunia memilih menggugat pemerintah atas kebijakannya, bukan perusahaan atas emisinya.
+
 #### 7.3 ICJ Advisory Opinion 2025
 
 > [!tip] **Kotak Pengayaan: ICJ Advisory Opinion**
@@ -389,7 +409,7 @@ Meski Paragraf 51 membatasi klaim berdasarkan Pasal 8, jalur hukum lain tetap te
 > - Kegagalan memenuhi kewajiban ini dapat menimbulkan tanggung jawab negara
 > - Paris Agreement menciptakan kewajiban hukum yang mengikat
 >
-> Lihat pembahasan lengkap di [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16]].
+> Lihat pembahasan lengkap di [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
 
 ---
 
@@ -442,6 +462,22 @@ Indonesia memerlukan kerangka hukum domestik untuk *loss and damage*:
 
 **Tabel 15.9.** Kebutuhan kerangka domestik *loss and damage*
 
+Kebutuhan pertama dalam tabel bergantung pada undang-undang yang belum ada. Rancangan RUU Pengelolaan Perubahan Iklim yang dapat memuat definisi *loss and damage* belum dibahas lebih lanjut, karena harmonisasinya di Badan Legislasi DPR ditunda pada 4 Februari 2026. Sampai ada undang-undang, kerangka domestik bertumpu pada hukum penanggulangan bencana dan hukum lingkungan yang sudah ada.
+
+### 9. Perkembangan Terkini (per Desember 2026)
+
+Sejak bab ini pertama kali ditulis, *loss and damage* bergerak dari tahap pembentukan lembaga ke tahap pembayaran pertama dan pengujian di pengadilan.
+
+**FRLD menyetujui hibah pertama untuk satu bencana.** Pada 22 Oktober 2026 Dewan Dana untuk menanggapi Kerugian dan Kerusakan (FRLD) dalam rapat luar biasa [menyetujui USD 20 juta untuk Nepal](https://www.myrepublica.nagariknetwork.com/news/loss-and-damage-fund-board-approves-20-million-grant-for-nepal-93-27.html) bagi wilayah terdampak banjir Bhote Koshi, ditambah biaya pengelolaan. Untuk pertama kalinya dana yang dibahas di bagian 4 benar-benar merespons satu bencana tertentu, bukan hanya menyusun prosedur.
+
+**Permintaan jauh melampaui dana.** Jendela pendanaan pertama FRLD, *Barbados Implementation Modalities*, menurut laporan UNEP menerima permintaan sekitar USD 2,8 miliar, sedangkan dana yang tersedia untuk putaran itu hanya sekitar USD 342 juta (lihat [siaran pers UNEP tentang Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)). Angka permohonan berbeda antardokumen, tetapi pesannya sama dengan Tabel 15.5: kesenjangan dana tetap sangat lebar.
+
+**COP31 tidak menambah banyak.** Di [COP31 Antalya](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya) (November 2026) janji baru untuk FRLD terbatas, teks akhir hanya "mencatat" kekurangan pendanaan, dan keputusan tentang tata kelola Warsaw International Mechanism kembali ditunda. Status WIM yang dibahas di bagian 2 karenanya belum berubah.
+
+**Pendapat ICJ mendapat dukungan Majelis Umum.** Pada Mei 2026 Majelis Umum PBB [mengadopsi resolusi A/80/L.65](https://www.ejiltalk.org/from-opinion-to-action-the-general-assembly-votes-to-operationalize-the-icjs-climate-advisory-opinion/) yang menyerukan semua negara mematuhi kewajiban sebagaimana diidentifikasi Mahkamah dalam Advisory Opinion 2025, dengan [141 suara setuju, 8 menolak, dan 28 abstain](https://www.aljazeera.com/news/2026/5/21/un-adopts-resolution-supporting-international-courts-climate-ruling). Resolusi ini tidak membuat pendapat ICJ menjadi mengikat, tetapi memperkuat kedudukannya sebagai rujukan dalam perdebatan tentang tanggung jawab negara (lihat 7.3).
+
+**Gugatan Pulau Pari lolos tahap pertama.** Pengadilan Kanton Zug [menerima gugatan warga Pulau Pari](https://mongabay.co.id/2026/01/14/ketika-pengadilan-swiss-terima-gugatan-iklim-nelayan-pulau-pari/) terhadap Holcim untuk diperiksa pada 17 Desember 2025 (lihat 7.2). Studi kasus di bawah telah disesuaikan dengan perkembangan ini.
+
 ---
 
 ## C. STUDI KASUS
@@ -452,14 +488,14 @@ Indonesia memerlukan kerangka hukum domestik untuk *loss and damage*:
 
 Berdasarkan proyeksi IPCC, kenaikan muka laut global diperkirakan mencapai 0,5-1 meter pada 2100. Bagi Indonesia, ini berarti ribuan pulau kecil terancam tenggelam—sebagian mungkin sudah tidak dapat dihuni pada 2050.
 
-Pulau Pari di Kepulauan Seribu, Jakarta, menjadi simbol ancaman ini. Beberapa warga Pulau Pari telah mengajukan gugatan terhadap Holcim, perusahaan semen Swiss, di pengadilan Swiss, menuntut kompensasi atas kerugian akibat perubahan iklim yang disebabkan emisi perusahaan tersebut.
+Pulau Pari di Kepulauan Seribu, Jakarta, menjadi simbol ancaman ini. Empat warga Pulau Pari telah mengajukan gugatan terhadap Holcim, perusahaan semen Swiss, di Pengadilan Kanton Zug, menuntut kompensasi yang sebanding dengan porsi emisi historis perusahaan tersebut, pengurangan emisinya, dan kontribusi untuk perlindungan banjir.
 
 **Fakta Hukum:**
 
 1. Kenaikan muka laut di perairan Indonesia: ~3-4 mm/tahun (lebih tinggi dari rata-rata global)
 2. Erosi pantai Pulau Pari: signifikan dalam beberapa dekade terakhir
 3. Tidak ada kerangka hukum domestik Indonesia untuk kompensasi *loss and damage* dari perubahan iklim
-4. Gugatan Pari v. Holcim diajukan di Swiss dengan hearing September 2025
+4. Gugatan Pari v. Holcim diajukan di Pengadilan Kanton Zug, Swiss; pada 17 Desember 2025 pengadilan menyatakan gugatan dapat diterima untuk diperiksa, Holcim menyatakan akan banding, dan pokok perkara belum diputus
 5. Indonesia tidak memiliki definisi hukum untuk "pengungsi iklim"
 
 **Isu Hukum:**
@@ -531,6 +567,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Rancang sistem pendataan kerugian iklim untuk Indonesia yang dapat mendukung klaim *loss and damage* di tingkat internasional.
 
+6. Sebuah desa pesisir di Indonesia kehilangan sawah karena intrusi air laut. Uraikan dua lapis pembuktian yang harus dipenuhi bila warga desa itu menggugat sebuah perusahaan penghasil emisi besar, dan jelaskan mengapa tuntutan mereka sebaiknya berupa ganti rugi proporsional, bukan ganti rugi penuh!
+
+7. Bandingkan dua jalan bagi korban dampak iklim: mengajukan permintaan dana melalui FRLD (lewat pemerintahnya) dan menggugat perusahaan di pengadilan asing seperti dalam perkara Pulau Pari. Apa kelebihan dan kelemahan masing-masing bagi korban?
+
 ---
 
 ### 3. Tes Formatif
@@ -585,7 +625,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-c, 2-b, 3-c, 4-c, 5-c, 6-S, 7-B, 8-B, 9-S, 10-B
 
@@ -597,7 +637,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -633,6 +673,14 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 - Doelle, M. (2021). "The Climate Change Regime and the Emergence of Loss and Damage." In *Research Handbook on Climate Change Law and Loss & Damage*. Edward Elgar.
 - Mayer, B. (2021). "Loss and Damage in Climate Litigation." *Journal of Climate Policy*.
 - UNEP. (2023). *Adaptation Gap Report 2023*. Nairobi: UNEP.
+- Sherwood, S.C. & Huber, M. (2010). "An adaptability limit to climate change due to heat stress." *Proceedings of the National Academy of Sciences* 107(21), 9552-9555.
+
+**Bacaan lanjutan pilihan pengajar**
+
+- '[Perang Tak Imbang Warga Pulau Pari Melawan Krisis Iklim](https://www.cnnindonesia.com/nasional/20231022165033-20-1014524/perang-tak-imbang-warga-pulau-pari-melawan-krisis-iklim)' (*CNN Indonesia*, 22 Oktober 2023). Latar sosial gugatan Pulau Pari: penyusutan daratan dan gagalnya mediasi dengan Holcim.
+- '[Developing countries call for $100 billion loss and damage target](https://www.climatechangenews.com/2023/08/30/loss-and-damage-100-billion-target/)' (*Climate Home News*, 30 Agustus 2023). Asal-usul tuntutan negara berkembang atas target dana *loss and damage* sedikitnya USD 100 miliar per tahun pada 2030.
+- Pelapor Khusus PBB tentang Perubahan Iklim, *[Laporan A/79/168](https://docs.un.org/en/A/79/168)* (2024). Dasar argumen bahwa negara dan korporasi penyumbang emisi wajib menanggung kerugian, dari pencemar membayar sampai ketidakadilan historis.
+- UNEP, *[Adaptation Gap Report 2023](https://www.unep.org/resources/adaptation-gap-report-2023)*. Kronologi WIM, Santiago Network, dan dana *loss and damage* dari sudut kesenjangan pendanaan.
 
 **Sumber Pendukung:**
 
@@ -673,12 +721,14 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 [^15]: UNHCR, 'Legal Considerations Regarding Claims for International Protection Made in the Context of the Adverse Effects of Climate Change and Disasters' (1 October 2020) para 6.
 
+[^16]: Steven C Sherwood dan Matthew Huber, 'An adaptability limit to climate change due to heat stress' (2010) 107(21) Proceedings of the National Academy of Sciences 9552.
+
 ---
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14: Hukum Adaptasi Sektoral Indonesia]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16: Litigasi Perubahan Iklim]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14: Hukum Adaptasi Sektoral Indonesia]]
+- → [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16: Litigasi Perubahan Iklim]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 

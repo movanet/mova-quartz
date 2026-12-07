@@ -55,6 +55,7 @@ Pertemuan 7 adalah seminar proposal riset; pertemuan 8 adalah evaluasi akhir.
 - [[01-Lingkungan/Lanjutan/RPS-Hukum-Lingkungan-Lanjutan-usulan|Rencana Pembelajaran (usulan)]]
 - [[01-Lingkungan/Lanjutan/Kuliah-Audio-Lanjutan|Kuliah Audio]]
 - [[01-Lingkungan/Lanjutan/Naskah-Kuliah/index|Naskah Kuliah]]
+- [[01-Lingkungan/Kabar-Terbaru-2026|Kabar Terbaru 2026]] (perkembangan per Desember 2026 untuk keenam bab jalur ini)
 
 ---
 

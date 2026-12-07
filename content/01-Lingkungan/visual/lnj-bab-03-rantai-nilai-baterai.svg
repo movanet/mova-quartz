@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 628" width="960" height="628" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Rantai nilai baterai: dari tambang nikel sampai baterai bekas</title>
+<desc id="d">Empat tahap rantai nilai baterai disusun dari atas ke bawah: tambang nikel, pengolahan, baterai dan kendaraan, baterai bekas. Setiap tahap dipasangkan dengan kewajiban hukum Indonesia dan dengan instrumen Uni Eropa atau standar sukarela. Garis putus-putus menandai bahan daur ulang yang kembali ke pengolahan.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.peat{fill:#e9e4da;stroke:#c5ccd4;stroke-width:1}
+.soil{fill:#f6f6f4;stroke:#c5ccd4;stroke-width:1}
+.water{fill:#e3edf5;stroke:none}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.peat{fill:#2a2721;stroke:#3a434e}
+.soil{fill:#181c22;stroke:#3a434e}
+.water{fill:#16222d}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="628" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Rantai nilai baterai: dari tambang nikel sampai baterai bekas</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Analisis rantai nilai menanyakan kewajiban apa yang melekat pada setiap tahap. Kolom tengah adalah hukum Indonesia; kolom kanan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">menjangkau tambang di Indonesia lewat pembeli, bukan lewat traktat.</text>
+<text x="32" y="112" class="mut" font-size="11" font-weight="600" text-anchor="start">TAHAP RANTAI NILAI</text>
+<text x="272" y="112" class="acct" font-size="11" font-weight="600" text-anchor="start">KEWAJIBAN HUKUM INDONESIA</text>
+<text x="632" y="112" class="mut" font-size="11" font-weight="600" text-anchor="start">UNI EROPA DAN STANDAR SUKARELA</text>
+<rect x="32" y="124" width="216" height="96" rx="6" class="box"/>
+<text x="48" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">TAHAP 1</text>
+<text x="48" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">Tambang nikel</text>
+<rect x="272" y="124" width="336" height="96" rx="6" class="acc"/>
+<circle cx="291" cy="152.5" r="2.2" class="mut"/>
+<text x="302" y="153" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 4/2009 sebagaimana diubah terakhir UU</text>
+<text x="302" y="170" class="ink" font-size="12.5" font-weight="400" text-anchor="start">2/2025: reklamasi dan pascatambang (Pasal</text>
+<text x="302" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">96, 99)</text>
+<circle cx="291" cy="203.5" r="2.2" class="mut"/>
+<text x="302" y="204" class="ink" font-size="12.5" font-weight="400" text-anchor="start">AMDAL dan persetujuan lingkungan</text>
+<rect x="632" y="124" width="296" height="96" rx="6" class="plain"/>
+<circle cx="651" cy="152.5" r="2.2" class="mut"/>
+<text x="662" y="153" class="ink" font-size="12.5" font-weight="400" text-anchor="start">IRMA dan FPIC: sukarela, bergantung</text>
+<text x="662" y="170" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pada pembeli</text>
+<circle cx="651" cy="186.5" r="2.2" class="mut"/>
+<text x="662" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">CRMA Pasal 24: pemetaan asal bahan</text>
+<path d="M250 172.0 L268 172.0" class="ln" marker-end="url(#h)"/>
+<path d="M610 172.0 L628 172.0" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="240" width="216" height="80" rx="6" class="box"/>
+<text x="48" y="267" class="mut" font-size="11" font-weight="600" text-anchor="start">TAHAP 2</text>
+<text x="48" y="286" class="ink" font-size="14" font-weight="600" text-anchor="start">Pengolahan dan</text>
+<text x="48" y="305" class="ink" font-size="14" font-weight="600" text-anchor="start">pemurnian</text>
+<rect x="272" y="240" width="336" height="80" rx="6" class="acc"/>
+<circle cx="291" cy="268.5" r="2.2" class="mut"/>
+<text x="302" y="269" class="ink" font-size="12.5" font-weight="400" text-anchor="start">PP 22/2021: persetujuan teknis, limbah B3,</text>
+<text x="302" y="286" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tailing</text>
+<circle cx="291" cy="302.5" r="2.2" class="mut"/>
+<text x="302" y="303" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tanggung jawab mutlak Pasal 88 UU 32/2009</text>
+<rect x="632" y="240" width="296" height="80" rx="6" class="plain"/>
+<circle cx="651" cy="268.5" r="2.2" class="mut"/>
+<text x="662" y="269" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Uji tuntas rantai pasok Pasal 48</text>
+<text x="662" y="286" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Regulasi Baterai: 18 Agustus 2027</text>
+<path d="M250 280.0 L268 280.0" class="ln" marker-end="url(#h)"/>
+<path d="M610 280.0 L628 280.0" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="340" width="216" height="96" rx="6" class="box"/>
+<text x="48" y="367" class="mut" font-size="11" font-weight="600" text-anchor="start">TAHAP 3</text>
+<text x="48" y="386" class="ink" font-size="14" font-weight="600" text-anchor="start">Baterai dan kendaraan</text>
+<text x="48" y="405" class="ink" font-size="14" font-weight="600" text-anchor="start">listrik</text>
+<rect x="272" y="340" width="336" height="96" rx="6" class="acc"/>
+<circle cx="291" cy="368.5" r="2.2" class="mut"/>
+<text x="302" y="369" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perpres 55/2019 sebagaimana diubah Perpres</text>
+<text x="302" y="386" class="ink" font-size="12.5" font-weight="400" text-anchor="start">79/2023</text>
+<rect x="632" y="340" width="296" height="96" rx="6" class="plain"/>
+<circle cx="651" cy="368.5" r="2.2" class="mut"/>
+<text x="662" y="369" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Paspor baterai elektronik: 18</text>
+<text x="662" y="386" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Februari 2027</text>
+<circle cx="651" cy="402.5" r="2.2" class="mut"/>
+<text x="662" y="403" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dokumentasi kandungan daur ulang:</text>
+<text x="662" y="420" class="ink" font-size="12.5" font-weight="400" text-anchor="start">2028</text>
+<path d="M250 388.0 L268 388.0" class="ln" marker-end="url(#h)"/>
+<path d="M610 388.0 L628 388.0" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="456" width="216" height="96" rx="6" class="box"/>
+<text x="48" y="483" class="mut" font-size="11" font-weight="600" text-anchor="start">TAHAP 4</text>
+<text x="48" y="502" class="ink" font-size="14" font-weight="600" text-anchor="start">Baterai bekas</text>
+<rect x="272" y="456" width="336" height="96" rx="6" class="acc"/>
+<circle cx="291" cy="484.5" r="2.2" class="mut"/>
+<text x="302" y="485" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Lampiran IX PP 22/2021, kode A102d: satu</text>
+<text x="302" y="502" class="ink" font-size="12.5" font-weight="400" text-anchor="start">baris untuk timbal-asam, NiCd, dan</text>
+<text x="302" y="519" class="ink" font-size="12.5" font-weight="400" text-anchor="start">litium-ion</text>
+<circle cx="291" cy="535.5" r="2.2" class="mut"/>
+<text x="302" y="536" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perpres 55/2019 Pasal 32; EPR belum wajib</text>
+<rect x="632" y="456" width="296" height="96" rx="6" class="plain"/>
+<circle cx="651" cy="484.5" r="2.2" class="mut"/>
+<text x="662" y="485" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Efisiensi daur ulang akhir 2025: 75%</text>
+<text x="662" y="502" class="ink" font-size="12.5" font-weight="400" text-anchor="start">timbal-asam, 65% litium</text>
+<circle cx="651" cy="518.5" r="2.2" class="mut"/>
+<text x="662" y="519" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kuota kandungan daur ulang: 2031 dan</text>
+<text x="662" y="536" class="ink" font-size="12.5" font-weight="400" text-anchor="start">2036</text>
+<path d="M250 504.0 L268 504.0" class="ln" marker-end="url(#h)"/>
+<path d="M610 504.0 L628 504.0" class="ln" marker-end="url(#h)"/>
+<path d="M140 221 L140 237" class="lna" marker-end="url(#ha)"/>
+<path d="M140 321 L140 337" class="lna" marker-end="url(#ha)"/>
+<path d="M140 437 L140 453" class="lna" marker-end="url(#ha)"/>
+<path d="M32 504.0 L20 504.0 L20 280.0 L28 280.0" class="ln dash" marker-end="url(#h)"/>
+<text x="14" y="392.0" class="mut" font-size="10.5" font-weight="400" text-anchor="middle" transform="rotate(-90 14 392.0)">daur ulang</text>
+<text x="32" y="593" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 3 bagian 2 sampai 5 jalur Lanjutan; Regulation (EU) 2023/1542 dan 2025/1561; Regulation (EU) 2024/1252; Lampiran IX PP</text>
+<text x="32" y="608" class="mut" font-size="11" font-weight="400" text-anchor="start">22/2021.</text>
+</svg>

@@ -53,7 +53,7 @@ graph LR
     C --> D
 ```
 
-Bab ini merupakan fondasi untuk seluruh materi dalam buku ini. Pemahaman tentang basis ilmiah dan keadilan iklim akan mempermudah Anda memahami [[Buku-Ajar-Hukum-06-PerubahanIklim-02-Prinsip-Hukum-Lingkungan-Internasional_BAB-02|prinsip-prinsip hukum lingkungan]] dan [[Buku-Ajar-Hukum-06-PerubahanIklim-03-Arsitektur-Rezim-Iklim_BAB-03|arsitektur rezim iklim internasional]] di bab-bab selanjutnya.
+Bab ini merupakan fondasi untuk seluruh materi dalam buku ini. Pemahaman tentang basis ilmiah dan keadilan iklim akan mempermudah Anda memahami [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --|prinsip-prinsip hukum lingkungan]] dan [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|arsitektur rezim iklim internasional]] di bab-bab selanjutnya.
 
 ### 5. Peta Konsep Bab
 
@@ -91,20 +91,34 @@ Pada tahun 1896, ilmuwan Swedia Svante Arrhenius pertama kali menghitung bahwa p
 > [!info] **Definisi**
 > **Efek rumah kaca** (*greenhouse effect*): Proses alami di mana gas-gas tertentu di atmosfer (CO₂, CH₄, N₂O, dan lainnya) menyerap dan memancarkan kembali radiasi inframerah, sehingga menghangatkan permukaan bumi.
 
+![Diagram aliran energi: cahaya matahari masuk, sebagian dipantulkan sebagai albedo, permukaan Bumi memancarkan inframerah, dan lapisan gas rumah kaca memancarkan sebagian kembali ke bawah](hpi-bab-01-efek-rumah-kaca.svg)
+*Efek rumah kaca dan albedo: yang tertahan adalah radiasi inframerah dari permukaan Bumi, bukan cahaya matahari yang masuk.*
+
+> [!example] Dari ruang kelas: Mobil yang dijemur dan rumah kaca di kebun raya
+> Untuk menjelaskan istilah "rumah kaca", perkuliahan memakai dua gambaran yang akrab: rumah kaca tempat tanaman dirawat di kebun raya, dan mobil yang diparkir di bawah terik matahari dengan kaca tertutup. Cahaya matahari masuk menembus kaca, memanaskan jok dan dasbor, lalu panas itu sulit keluar sehingga kabin terasa jauh lebih panas daripada udara di luar. Gas rumah kaca di atmosfer diibaratkan sebagai kaca tersebut.
+>
+> Analogi ini berguna, tetapi perlu satu koreksi. Rumah kaca dan mobil menjadi panas terutama karena udara hangat di dalamnya terkurung dan tidak bercampur dengan udara luar. Atmosfer bekerja dengan cara lain: gas rumah kaca menyerap radiasi inframerah yang dipancarkan permukaan Bumi, lalu memancarkan sebagian energinya kembali ke bawah. Sebagian cahaya matahari juga dipantulkan kembali ke angkasa sebelum sempat menghangatkan apa pun. Daya pantul ini disebut albedo, rata-rata sekitar 30 persen untuk Bumi secara keseluruhan menurut [NASA Earth Observatory](https://earthobservatory.nasa.gov/features/EnergyBalance). Es dan salju yang terang memantulkan banyak cahaya; laut dan hutan yang gelap menyerapnya. Karena itu, mencairnya es di kutub mempercepat pemanasan.
+
+> [!question]- Pertanyaan dari kelas: Sebenarnya apa yang "terperangkap" oleh gas rumah kaca?
+> Yang tertahan adalah energi dalam bentuk radiasi inframerah, bukan cahaya matahari yang masuk. Cahaya matahari sebagian besar berupa gelombang pendek yang menembus atmosfer dengan relatif mudah. Setelah diserap daratan dan laut, energi itu dipancarkan kembali sebagai inframerah (gelombang panjang). Molekul seperti CO₂, metana, dan uap air menyerap gelombang panjang ini lalu memancarkannya ke segala arah, termasuk kembali ke permukaan. Makin tinggi konsentrasinya, makin banyak energi yang tertahan di sistem iklim. Jadi gas rumah kaca tidak "menghasilkan" panas; gas itu memperlambat lepasnya panas ke angkasa.
+
 Tahun 1958 menjadi titik balik ketika Charles David Keeling mulai mengukur konsentrasi CO₂ di atmosfer dari Observatorium Mauna Loa, Hawaii.[^6] Data yang dikumpulkannya—kini dikenal sebagai "Kurva Keeling"—menunjukkan peningkatan konsentrasi CO₂ yang konsisten dari tahun ke tahun. Pengukuran Keeling memberikan bukti empiris pertama yang tak terbantahkan bahwa konsentrasi CO₂ atmosfer terus meningkat sebagai akibat langsung dari aktivitas manusia, khususnya pembakaran bahan bakar fosil.[^7] Kurva Keeling telah menjadi salah satu ikon terpenting dalam sejarah ilmu iklim dan kerap dijadikan bukti dalam berbagai litigasi iklim di seluruh dunia.[^8]
 
 ```
-Konsentrasi CO₂ Atmosfer (ppm):
-- 1958: 315 ppm
+Konsentrasi CO₂ Atmosfer di Mauna Loa (rata-rata tahunan, ppm):
+- 1959: 316 ppm (rata-rata tahunan pertama yang lengkap)
 - 1990: 354 ppm
-- 2015: 400 ppm
-- 2024: 424 ppm
+- 2015: 401 ppm
+- 2024: 424,6 ppm
+- 2025: 427,4 ppm
 ```
 
+Angka di atas adalah rata-rata tahunan yang diterbitkan [NOAA Global Monitoring Laboratory](https://gml.noaa.gov/ccgg/trends/). Pengukuran Keeling dimulai pada Maret 1958, sehingga rata-rata tahunan pertama yang lengkap adalah untuk 1959. Kenaikan dari sekitar 316 ke 427 ppm dalam 66 tahun berarti konsentrasi naik lebih dari sepertiga dalam rentang satu umur manusia.
+
 > [!tip] **Kotak Pengayaan: Industri Fosil Sudah Tahu Sejak 1982**
-> Dokumen internal Exxon Corporation yang bocor ke publik menunjukkan bahwa perusahaan minyak terbesar di dunia telah mengetahui dampak perubahan iklim sejak awal 1980-an. Para ilmuwan Exxon bahkan membuat proyeksi pemanasan global yang terbukti sangat akurat. Namun, alih-alih mengambil tindakan, industri fosil justru mendanai kampanye penyangkalan iklim selama puluhan tahun. Dokumen ini kini menjadi bukti kunci dalam berbagai [[Buku-Ajar-Hukum-06-PerubahanIklim-11-Litigasi-06-PerubahanIklim_BAB-11|litigasi iklim]] di seluruh dunia.
+> Dokumen internal Exxon Corporation yang bocor ke publik menunjukkan bahwa perusahaan minyak terbesar di dunia telah mengetahui dampak perubahan iklim sejak awal 1980-an. Para ilmuwan Exxon bahkan membuat proyeksi pemanasan global yang terbukti sangat akurat. Namun, alih-alih mengambil tindakan, industri fosil justru mendanai kampanye penyangkalan iklim selama puluhan tahun. Dokumen ini kini menjadi bukti kunci dalam berbagai [[BAB 11 -- Litigasi Perubahan Iklim --|litigasi iklim]] di seluruh dunia.
 >
-> Lihat: [[05-Laporan_Exxon_Climate_Report_1982]] dan [[05-Laporan_Shell_Greenhouse_Report]]
+> Lihat: Exxon Climate Report 1982 dan Shell Greenhouse Report
 
 #### 1.2 Konsensus Ilmiah: IPCC dan AR6
 
@@ -114,14 +128,19 @@ IPCC tidak melakukan penelitian sendiri, melainkan mengkompilasi dan mengevaluas
 
 | Laporan | Tahun | Temuan Kunci |
 |---------|-------|--------------|
-| FAR (First) | 1990 | Aktivitas manusia *kemungkinan* mempengaruhi iklim |
-| SAR (Second) | 1995 | Ada "pengaruh manusia yang dapat dideteksi" |
-| TAR (Third) | 2001 | Sebagian besar pemanasan *kemungkinan* akibat manusia |
-| AR4 | 2007 | Pemanasan *sangat mungkin* (>90%) akibat manusia |
-| AR5 | 2014 | Pemanasan *amat sangat mungkin* (>95%) akibat manusia |
-| **AR6** | 2021-2023 | Pemanasan **tidak diragukan lagi** akibat manusia |
+| FAR (First) | 1990 | Pemanasan yang teramati konsisten dengan model iklim, tetapi pengaruh manusia belum dapat dideteksi secara tegas di atas variasi alami |
+| SAR (Second) | 1995 | "*Balance of evidence*" menunjukkan pengaruh manusia yang dapat dilihat (*discernible*) |
+| TAR (Third) | 2001 | Sebagian besar pemanasan 50 tahun terakhir *likely* (>66%) akibat kenaikan gas rumah kaca |
+| AR4 | 2007 | *Very likely* (>90%) akibat gas rumah kaca buatan manusia |
+| AR5 | 2013-2014 | *Extremely likely* (>95%) pengaruh manusia menjadi penyebab dominan |
+| **AR6** | 2021-2023 | Pengaruh manusia **tidak diragukan lagi** (*unequivocal*) telah menghangatkan atmosfer, laut, dan daratan |
 
-**Tabel 1.1.** Evolusi kepastian ilmiah dalam laporan-laporan IPCC
+**Tabel 1.1.** Evolusi kepastian ilmiah dalam laporan-laporan IPCC (Kelompok Kerja I)
+
+![Enam laporan IPCC dari 1990 sampai 2021 dengan bahasa keyakinannya, dipasangkan dengan konsentrasi CO2 di Mauna Loa pada tahun laporan](hpi-bab-01-keyakinan-ipcc.svg)
+*Bahasa keyakinan IPCC menguat dari laporan ke laporan, sementara konsentrasi CO₂ naik dari 354 ke 416 ppm.*
+
+Istilah *likely*, *very likely*, dan *extremely likely* bukan bahasa sehari-hari. IPCC memakainya sebagai skala probabilitas yang dibakukan. Bagi ahli hukum, perbedaan ini penting: pengadilan yang menilai pengetahuan negara atau perusahaan pada tahun tertentu dapat merujuk pada tingkat keyakinan ilmiah yang tersedia pada tahun itu. Itu sebabnya pertanyaan "sejak kapan mereka tahu" sering muncul dalam litigasi iklim.
 
 Laporan Sintesis AR6 yang dirilis pada 2023 menyimpulkan beberapa temuan yang memiliki implikasi hukum sangat signifikan. Pertama, pemanasan global telah mencapai 1,1 derajat Celsius di atas tingkat pra-industri, menandakan bahwa separuh dari "anggaran karbon" untuk membatasi pemanasan pada 1,5 derajat Celsius sudah terpakai. Kedua, aktivitas manusia secara "tidak dapat disangkal" (*unequivocally*) menjadi penyebab utama pemanasan tersebut—sebuah pernyataan dengan tingkat kepastian ilmiah tertinggi yang pernah dikeluarkan IPCC.[^13] Ketiga, batas 1,5 derajat Celsius kemungkinan akan terlampaui pada dekade 2030-an kecuali ada pengurangan emisi yang drastis dan segera. Keempat, pengurangan emisi sebesar 43 persen pada tahun 2030 diperlukan untuk tetap berada pada jalur 1,5 derajat Celsius, yang berarti transformasi fundamental terhadap sistem energi, transportasi, dan industri global harus terjadi dalam waktu yang sangat singkat.[^14]
 
@@ -142,6 +161,47 @@ Perubahan iklim bukan lagi ancaman masa depan—dampaknya sudah terasa di seluru
 | Kebakaran hutan | Kabut asap lintas batas | Pencemaran udara, diplomasi |
 
 **Tabel 1.2.** Dampak perubahan iklim dan implikasi hukumnya di Indonesia
+
+#### 1.4 Gas Rumah Kaca Tidak Sama Kuatnya
+
+Gas rumah kaca berbeda dalam dua hal: seberapa kuat setiap molekulnya menahan panas, dan berapa lama ia bertahan di atmosfer. Untuk membandingkannya, ilmu iklim memakai potensi pemanasan global (*global warming potential*, GWP), yaitu kemampuan menahan panas suatu gas selama 100 tahun dibandingkan dengan CO₂ yang diberi nilai 1. Menurut AR6, GWP-100 metana sekitar 27 sampai 30 dan umurnya di atmosfer sekitar 12 tahun; dinitrogen oksida (N₂O) bernilai sekitar 273 dengan umur lebih dari seratus tahun. CO₂ menjadi patokan dan per molekul jauh lebih lemah daripada metana atau N₂O, tetapi jumlahnya paling besar dan sebagian bertahan berabad-abad. Karena itu CO₂ tetap menjadi penentu utama pemanasan jangka panjang.[^39]
+
+Perbedaan ini punya akibat hukum. Protokol Kyoto mengatur sekeranjang gas, yaitu CO₂, CH₄, N₂O, HFC, PFC, dan SF₆; Amandemen Doha menambahkan NF₃. Target emisi dihitung dalam satuan "setara CO₂" (CO₂e) dengan memakai GWP. Pilihan nilai GWP dan jangka waktu perhitungannya dengan demikian ikut menentukan berapa besar emisi suatu negara di atas kertas. Pembahasan rezimnya ada di [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3]].
+
+> [!example] Dari ruang kelas: Metana dari TPA, septic tank, dan biogas
+> Untuk mendekatkan metana ke pengalaman sehari-hari, perkuliahan mengambil contoh tempat pembuangan akhir sampah (TPA) di sekitar Bogor dan septic tank di rumah. Sampah organik dan tinja yang terurai tanpa oksigen (anaerob) menghasilkan metana dan juga hidrogen sulfida, gas yang menimbulkan bau busuk. Itulah sebabnya septic tank diberi pipa udara: gas yang menumpuk perlu dilepaskan, karena metana mudah terbakar dan dapat meledak bila terkumpul di ruang tertutup. Hal yang sama membuat TPA rawan terbakar.
+>
+> Biogas komunal memanfaatkan gas yang sama: metana ditampung lalu dibakar untuk memasak. Pembakaran mengubah metana menjadi CO₂ dan uap air. Ini memang mengurangi dampak pemanasan, tetapi tidak menghapusnya. CO₂ tetap gas rumah kaca; hanya saja daya pemanasnya per molekul jauh lebih kecil daripada metana. Prinsip yang sama berlaku untuk pembakaran gas suar (*flaring*) di lapangan minyak dan gas.
+
+> [!question]- Pertanyaan dari kelas: Apakah semua gas buang, seperti CO, SO₂, dan H₂S, termasuk gas rumah kaca?
+> Tidak. Gas rumah kaca utama adalah uap air, CO₂, metana, N₂O, ozon, dan gas-gas industri berfluor. Karbon monoksida (CO), sulfur dioksida (SO₂), dan hidrogen sulfida (H₂S) adalah pencemar udara yang berbahaya bagi kesehatan, tetapi bukan gas rumah kaca utama. SO₂ malah membentuk partikel aerosol sulfat yang memantulkan cahaya matahari sehingga cenderung mendinginkan. Itu sebabnya mengurangi polusi udara dari batu bara justru sedikit "membuka" pemanasan yang selama ini tertutupi. Secara hukum, pencemar udara diatur terutama oleh rezim baku mutu udara, sedangkan gas rumah kaca oleh rezim iklim; keduanya bertemu pada sumber yang sama, misalnya PLTU.
+
+#### 1.5 Mengapa Setengah Derajat Itu Penting
+
+Persetujuan Paris menetapkan tujuan menahan kenaikan suhu "jauh di bawah" 2°C dan berupaya membatasinya pada 1,5°C. Selisih setengah derajat terdengar kecil, tetapi Laporan Khusus IPCC tentang Pemanasan Global 1,5°C (SR1.5, 2018) menunjukkan bahwa dampaknya jauh berbeda.[^40]
+
+| Dampak | Pada 1,5°C | Pada 2°C |
+|--------|-----------|----------|
+| Penduduk dunia yang terpapar gelombang panas parah setidaknya sekali dalam 5 tahun | 14% | 37% |
+| Kenaikan muka laut rata-rata global pada 2100 | 0,40 m | 0,46 m |
+| Musim panas Arktik tanpa es | sekali dalam 100 tahun | sekali dalam 10 tahun |
+| Terumbu karang yang hilang | 70-90% | lebih dari 99% |
+| Spesies serangga yang kehilangan lebih dari separuh wilayah hidupnya | 6% | 18% |
+
+**Perbandingan dampak pemanasan 1,5°C dan 2°C menurut IPCC SR1.5, sebagaimana dirangkum oleh [World Resources Institute (2018)](https://www.wri.org/insights/half-degree-and-world-apart-difference-climate-impacts-between-15c-and-2c-warming)**
+
+Bagi Indonesia, baris terumbu karang dan muka laut paling terasa: sebagian besar mata pencaharian pesisir bergantung pada keduanya. Selain itu, pemanasan dapat memicu umpan balik yang mempercepat dirinya sendiri. Contohnya permafrost, tanah beku di wilayah kutub yang menyimpan karbon dalam jumlah besar. Bila mencair, tanah itu melepaskan CO₂ dan metana, sehingga pemanasan memicu pemanasan lebih lanjut.
+
+> [!example] Dari ruang kelas: Suhu bola basah dan musim haji 2024
+> Perkuliahan memakai konsep suhu bola basah (*wet-bulb temperature*) untuk menjelaskan mengapa panas yang lembap lebih mematikan daripada panas yang kering. Tubuh mendinginkan diri dengan menguapkan keringat. Bila udara sudah sangat panas sekaligus sangat lembap, keringat tidak dapat menguap dan tubuh kehilangan cara utamanya untuk membuang panas. Kajian Sherwood dan Huber (2010) menyebut suhu bola basah sekitar 35°C sebagai batas atas yang dapat ditoleransi manusia bila terpapar terus-menerus, bahkan dalam keadaan istirahat dan di tempat teduh.[^41]
+>
+> Contoh yang dekat dengan pengalaman banyak keluarga Indonesia adalah ibadah haji. Pada musim haji Juni 2024, Menteri Kesehatan Arab Saudi menyatakan 1.301 jemaah meninggal dunia di tengah gelombang panas ekstrem, dan sekitar 83 persen di antaranya adalah jemaah tanpa izin resmi yang banyak berjalan jauh di bawah terik tanpa tempat berteduh ([EWN, 24 Juni 2024](https://www.ewn.co.za/2024/06/24/saudi-says-1-301-deaths-during-hajj-mostly-unregistered-pilgrims)). Contoh ini menunjukkan bahwa dampak iklim tidak hanya soal angka rata-rata, tetapi juga soal siapa yang paling terpapar.
+
+> [!question]- Pertanyaan dari kelas: Kalau suhu rata-rata naik, mengapa kita masih bisa kedinginan?
+> Kenaikan suhu rata-rata global tidak berarti setiap hari dan setiap tempat menjadi lebih panas. Perubahan iklim menggeser pola cuaca: musim hujan dan kemarau menjadi kurang dapat diduga, hujan ekstrem dan kekeringan lebih sering, dan di beberapa wilayah gelombang dingin tetap terjadi. Yang berubah adalah peluang dan intensitas kejadian ekstrem, bukan hilangnya cuaca dingin. Karena itu, satu hari yang dingin tidak membantah perubahan iklim, sebagaimana satu hari yang panas tidak membuktikannya. Bukti ilmiah datang dari tren jangka panjang, seperti rata-rata 20 atau 30 tahun.
+
+> [!question]- Pertanyaan dari kelas: Apakah Indonesia akan bernasib seperti Vanuatu?
+> Situasinya berbeda. Vanuatu dan negara pulau kecil lain menghadapi ancaman terhadap keberadaan wilayahnya sendiri, sehingga Vanuatu memimpin upaya di Majelis Umum PBB yang berujung pada Pendapat Penasihat Mahkamah Internasional (ICJ) tahun 2025. Perlu diingat, pendapat penasihat bukan putusan sengketa dan tidak mengikat, meskipun sangat berwibawa. Indonesia adalah negara kepulauan besar dengan dataran tinggi yang luas, tetapi pesisir utara Jawa, seperti Demak dan Pekalongan, sudah mengalami rob yang makin parah. Di sana kenaikan muka laut bertemu dengan penurunan muka tanah akibat pengambilan air tanah. Pelajaran hukumnya: risiko iklim di Indonesia sering bercampur dengan masalah tata kelola domestik, sehingga jawabannya tidak bisa hanya diplomasi iklim.
 
 ---
 
@@ -166,7 +226,7 @@ Keadilan prosedural menekankan pentingnya partisipasi yang adil dalam pengambila
 
 **c. Keadilan Korektif (*Corrective Justice*)**
 
-Keadilan korektif fokus pada perbaikan atas kerugian yang telah terjadi akibat perubahan iklim. Dimensi ini berakar pada tradisi Aristotelian tentang keadilan yang mengharuskan pemulihan keseimbangan ketika satu pihak telah menyebabkan kerugian bagi pihak lain. Dalam konteks iklim, keadilan korektif mencakup kompensasi atas kerugian dan kerusakan (*loss and damage*) yang telah dan akan dialami oleh negara-negara dan komunitas rentan, pemulihan lingkungan yang rusak akibat dampak iklim maupun kegiatan ekstraksi bahan bakar fosil, serta pertanggungjawaban pencemar sesuai dengan *polluter pays principle* yang telah diakui sebagai prinsip fundamental hukum lingkungan internasional.[^24] Pembentukan Loss and Damage Fund pada COP27 di Sharm el-Sheikh tahun 2022 merupakan terobosan bersejarah dalam pengakuan dimensi keadilan korektif dalam rezim iklim internasional, meskipun mekanisme operasionalnya masih terus dikembangkan.[^25]
+Keadilan korektif fokus pada perbaikan atas kerugian yang telah terjadi akibat perubahan iklim. Dimensi ini berakar pada tradisi Aristotelian tentang keadilan yang mengharuskan pemulihan keseimbangan ketika satu pihak telah menyebabkan kerugian bagi pihak lain. Dalam konteks iklim, keadilan korektif mencakup kompensasi atas kerugian dan kerusakan (*loss and damage*) yang telah dan akan dialami oleh negara-negara dan komunitas rentan, pemulihan lingkungan yang rusak akibat dampak iklim maupun kegiatan ekstraksi bahan bakar fosil, serta pertanggungjawaban pencemar sesuai dengan *polluter pays principle* yang telah diakui sebagai prinsip fundamental hukum lingkungan internasional.[^24] Pembentukan Loss and Damage Fund pada COP27 di Sharm el-Sheikh tahun 2022 merupakan terobosan bersejarah dalam pengakuan dimensi keadilan korektif dalam rezim iklim internasional, dan dana ini dioperasionalkan setahun kemudian pada COP28 di Dubai. Perkembangan pencairannya dibahas di [[BAB 3 -- Arsitektur Rezim Iklim Internasional --|BAB 3]].[^25]
 
 **d. Keadilan Antargenerasi (*Intergenerational Justice*)**
 
@@ -175,7 +235,7 @@ Dimensi keadilan antargenerasi mungkin merupakan aspek paling fundamental dan fi
 > [!example] **Contoh: Litigasi Pemuda untuk Keadilan Antargenerasi**
 > Kasus *Neubauer et al. v. Germany* (2021) di Mahkamah Konstitusi Jerman mengabulkan gugatan sekelompok pemuda yang menuntut pemerintah memperkuat target iklim. Mahkamah menyatakan bahwa undang-undang iklim Jerman melanggar kebebasan generasi muda karena membebankan pengurangan emisi yang tidak proporsional ke masa depan.
 >
-> Lihat juga: [[02-Yurisprudensi-Domestik_Children_v_Austria_2023]]
+> Lihat juga: Children v Austria 2023
 
 #### 2.2 Keadilan Iklim dalam Konteks Indonesia
 
@@ -217,7 +277,7 @@ Hukum menjalankan beberapa fungsi krusial:
 Hukum menetapkan batasan-batasan yang mengikat dan memaksa: target emisi nasional dan sektoral, standar efisiensi energi untuk bangunan dan kendaraan, serta larangan terhadap zat-zat perusak ozon dan gas rumah kaca tertentu. Tanpa kekuatan hukum yang memaksa, komitmen politik hanya menjadi janji kosong yang dapat dengan mudah diabaikan ketika kepentingan jangka pendek berbenturan dengan tujuan perlindungan iklim jangka panjang. Pengalaman dari Protokol Montreal 1987 tentang zat perusak ozon menunjukkan bahwa regulasi yang mengikat secara hukum dapat secara efektif mengubah perilaku industri dan konsumen dalam skala global.[^31]
 
 > [!example] **Contoh**
-> Perpres No. 98 Tahun 2021 tentang Nilai Ekonomi Karbon ([[03-Peraturan-Indonesia_Perpres_98_2021_NEK]]) menetapkan kerangka hukum untuk perdagangan karbon di Indonesia—sesuatu yang tidak mungkin berjalan tanpa dasar hukum yang jelas.
+> Perdagangan karbon di Indonesia tidak mungkin berjalan tanpa dasar hukum yang jelas. Kerangka itu semula diletakkan oleh Perpres No. 98 Tahun 2021 tentang Nilai Ekonomi Karbon. Perpres tersebut kini telah dicabut dan diganti oleh [Perpres No. 110 Tahun 2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional, yang berlaku sejak 10 Oktober 2025. Rinciannya dibahas di [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]].
 
 **b. Fungsi Koordinasi**
 
@@ -299,6 +359,17 @@ Keempat, transisi energi dan transformasi menuju ekonomi hijau memerlukan kerang
 
 Kelima, hukum iklim merupakan arena strategis untuk memperjuangkan keadilan bagi kelompok rentan yang paling terdampak oleh perubahan iklim maupun kebijakan penanganannya. Advokasi berbasis hukum dapat menjadi instrumen pemberdayaan bagi komunitas yang selama ini terpinggirkan dalam proses pengambilan keputusan.[^38]
 
+### 5. Perkembangan Terkini (per Desember 2026)
+
+Ilmu iklim bergerak cepat, dan beberapa angka dalam bab ini perlu dibaca bersama data terbaru berikut.
+
+1. **Tahun kalender pertama di atas 1,5°C.** Laporan *State of the Global Climate 2025* dari [WMO (23 Maret 2026)](https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance) mencatat 2024 sebagai tahun terpanas, sekitar 1,55°C di atas rata-rata 1850-1900, dan 2025 sekitar 1,43°C. Satu tahun di atas 1,5°C belum berarti target Persetujuan Paris terlampaui, karena target itu mengacu pada rata-rata jangka panjang, bukan suhu satu tahun.
+2. **CO₂ terus naik.** Rata-rata tahunan di Mauna Loa mencapai 427,4 ppm pada 2025 ([NOAA](https://gml.noaa.gov/ccgg/trends/)). Kurva Keeling pada sub-bab 1.1 belum menunjukkan tanda melandai.
+3. **Melampaui 1,5°C kini tak terhindarkan.** *Emissions Gap Report 2026* dari [UNEP (21 Oktober 2026)](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc) menyatakan suhu akan melampaui 1,5°C (*overshoot*). Kebijakan yang berjalan mengarah ke sekitar 2,8°C dan pelaksanaan penuh NDC ke sekitar 2,6°C. Bagi hukum, pertanyaannya bergeser dari "mencegah" ke "membatasi lamanya dan tingginya overshoot".
+4. **Anggaran karbon hampir habis.** Analisis *Global Carbon Budget 2026* yang dirangkum [Carbon Brief](https://www.carbonbrief.org/analysis-fossil-fuel-co2-emissions-set-to-dip-in-2026-as-Iran-conflict-hits-oil-use) memperkirakan sisa anggaran untuk 1,5°C sekitar 150 GtCO₂ sejak awal 2027, kurang dari empat tahun emisi saat ini. Brasil, Republik Demokratik Kongo, dan Indonesia bersama-sama menyumbang sekitar 54 persen emisi global dari perubahan penggunaan lahan pada 2015-2025, sehingga isu gambut dan hutan pada sub-bab 2.2 tetap sentral.
+5. **Proyeksi pemanasan.** [Climate Action Tracker (November 2026)](https://climateactiontracker.org/press/release-global-update-2026/) memperkirakan kebijakan saat ini mengarah ke sekitar 2,7°C pada 2100, sejalan dengan rentang UNEP.
+6. **Jadwal laporan IPCC berikutnya belum disepakati.** Pada sidang IPCC ke-65 di Addis Ababa, Oktober 2026, negara anggota untuk keenam kalinya gagal menyepakati jadwal laporan Siklus Penilaian Ketujuh (AR7) ([Carbon Brief](https://www.carbonbrief.org/qa-why-a-pivotal-ipcc-meeting-in-ethiopia-ended-in-profound-disappointment)). Akibatnya belum pasti laporan AR7 tersedia bagi *Global Stocktake* kedua pada 2028. Ini mengingatkan bahwa IPCC, yang dibahas pada sub-bab 1.2, adalah lembaga antarpemerintah: jadwal ilmiahnya pun dirundingkan oleh negara.
+
 ---
 
 ## C. STUDI KASUS
@@ -310,7 +381,7 @@ Kelima, hukum iklim merupakan arena strategis untuk memperjuangkan keadilan bagi
 Pada tahun 2015, jurnalis dari *InsideClimate News* dan *Los Angeles Times* mengungkapkan dokumen-dokumen internal Exxon Corporation dari tahun 1977-1982. Dokumen-dokumen ini menunjukkan bahwa para ilmuwan Exxon telah memahami dengan baik mekanisme perubahan iklim dan dampaknya—puluhan tahun sebelum isu ini menjadi perhatian publik.
 
 **Fakta Kunci:**
-1. Para ilmuwan Exxon membuat proyeksi pemanasan global yang sangat akurat
+1. Para ilmuwan Exxon membuat proyeksi pemanasan global yang akurat; kajian Supran dan kawan-kawan (2023) di jurnal *Science* menemukan sebagian besar proyeksi internal Exxon 1977-2003 sesuai dengan pemanasan yang kemudian teramati[^42]
 2. Perusahaan menginvestasikan jutaan dolar untuk riset iklim internal
 3. Namun, Exxon dan industri fosil lainnya kemudian mendanai kampanye penyangkalan iklim
 4. Kampanye ini berhasil menunda aksi iklim global selama puluhan tahun
@@ -363,6 +434,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 4. Cari satu berita terbaru tentang perubahan iklim di Indonesia dan identifikasi aspek hukumnya!
 
 5. Menurut Anda, apakah Indonesia sudah memiliki kerangka hukum iklim yang memadai? Berikan alasan!
+
+6. Sebuah pemerintah daerah berencana menangkap metana dari TPA lalu membakarnya. Apakah langkah ini menyelesaikan masalah emisinya? Jelaskan dengan konsep potensi pemanasan global (GWP), lalu sebutkan satu alasan mengapa pemerintah daerah tetap perlu melaporkan emisi CO₂ dari pembakaran itu!
+
+7. Tahun 2024 tercatat sekitar 1,55°C di atas masa pra-industri. Apakah ini berarti Indonesia dan negara lain sudah melanggar Persetujuan Paris? Jelaskan perbedaan antara suhu satu tahun dan tujuan suhu jangka panjang!
 
 ---
 
@@ -418,7 +493,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-b, 4-c, 5-d, 6-S, 7-B, 8-S, 9-S, 10-S
 
@@ -430,7 +505,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-02-Prinsip-Hukum-Lingkungan-Internasional_BAB-02|BAB 2]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --|BAB 2]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -453,29 +528,34 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- IPCC. (2023). *AR6 Synthesis Report: Climate Change 2023*. Geneva: IPCC. [[05-Laporan_IPCC_AR6_2023]]
+- IPCC. (2023). *AR6 Synthesis Report: Climate Change 2023*. Geneva: IPCC. Ipcc Ar6 2023
 
 **Sumber Sekunder:**
-- Bodansky, D., Brunnée, J., & Rajamani, L. (2017). *International Climate Change Law*. Oxford: OUP. [[04-Akademik-Buku_Bodansky_2017_IntlClimateLaw]]
-- Coplan, K. S. et al. (2021). *Climate Change Law: An Introduction*. Cheltenham: Edward Elgar. [[04-Akademik-Buku_Coplan_2021_ClimateChangeLaw]]
+- Bodansky, D., Brunnée, J., & Rajamani, L. (2017). *International Climate Change Law*. Oxford: OUP. Bodansky 2017 Intlclimatelaw
+- Coplan, K. S. et al. (2021). *Climate Change Law: An Introduction*. Cheltenham: Edward Elgar. Coplan 2021 Climatechangelaw
 
 **Sumber Pendukung:**
-- Exxon Corporation. (1982). *CO₂ Greenhouse Effect*. Internal Report. [[05-Laporan_Exxon_Climate_Report_1982]]
-- Ekwurzel, B. et al. (2017). "The rise in global atmospheric CO₂, surface temperature, and sea level from emissions traced to major carbon producers." *Climatic Change*. [[04-Akademik-Artikel_Ekwurzel_2017_CarbonProducers]]
+- Exxon Corporation. (1982). *CO₂ Greenhouse Effect*. Internal Report. Exxon Climate Report 1982
+- Ekwurzel, B. et al. (2017). "The rise in global atmospheric CO₂, surface temperature, and sea level from emissions traced to major carbon producers." *Climatic Change*. Ekwurzel 2017 Carbonproducers
+
+**Bacaan lanjutan pilihan pengajar**
+- Rockström, J. et al. (2023). ["Safe and just Earth system boundaries"](https://doi.org/10.1038/s41586-023-06083-8). *Nature*, 619. Dibaca untuk melihat bagaimana batas aman planet dihubungkan dengan keadilan, jembatan antara sub-bab 1 dan 2 bab ini.
+- Ripple, W. J. et al. (2024). ["The 2024 state of the climate report: Perilous times on planet Earth"](https://doi.org/10.1093/biosci/biae087). *BioScience*. Dibaca untuk ringkasan tanda-tanda vital iklim yang memperbarui Tabel 1.2.
+- Pelapor Khusus PBB tentang Perubahan Iklim dan HAM (2024). [Laporan A/79/168 tentang kerugian dan kerusakan](https://undocs.org/A/79/168). Dibaca untuk melihat dimensi keadilan korektif pada sub-bab 2.1 dalam bahasa hak asasi manusia.
 
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[01-Traktat_UNFCCC_1992]] - Konvensi kerangka yang memulai rezim iklim internasional
-- [[01-Traktat_Paris_Agreement_2015]] - Perjanjian iklim terkini
-- [[05-Laporan_IPCC_AR6_2023]] - Laporan ilmiah komprehensif
-- [[04-Akademik-Buku_Coplan_2021_ClimateChangeLaw]] - Buku teks referensi
+- [UNFCCC 1992](https://unfccc.int/resource/docs/convkp/conveng.pdf) - Konvensi kerangka yang memulai rezim iklim internasional
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Perjanjian iklim terkini
+- Ipcc Ar6 2023 - Laporan ilmiah komprehensif
+- Coplan 2021 Climatechangelaw - Buku teks referensi
 
 **Navigasi Buku:**
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-02-Prinsip-Hukum-Lingkungan-Internasional_BAB-02|BAB 2: Prinsip-Prinsip Hukum Lingkungan Internasional]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- → [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --|BAB 2: Prinsip-Prinsip Hukum Lingkungan Internasional]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 
@@ -551,11 +631,19 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 [^35]: Christina Voigt (ed), *Research Handbook on REDD-Plus and International Law* (Edward Elgar 2016) 1-15.
 
-[^36]: [International Tribunal for the Law of the Sea](https://www.itlos.org/en/main/cases/list-of-cases/request-for-an-advisory-opinion-submitted-by-the-commission-of-small-island-states-on-climate-change-and-international-law-request-for-advisory-opinion-submitted-to-the-tribunal/), *Request for Advisory Opinion Submitted by the Commission of Small Island States on Climate Change and International Law* (Case No 31, pending).
+[^36]: [International Tribunal for the Law of the Sea](https://www.itlos.org/en/main/cases/list-of-cases/request-for-an-advisory-opinion-submitted-by-the-commission-of-small-island-states-on-climate-change-and-international-law-request-for-advisory-opinion-submitted-to-the-tribunal/), *Request for Advisory Opinion Submitted by the Commission of Small Island States on Climate Change and International Law* (Case No 31, Advisory Opinion, 21 May 2024).
 
 [^37]: Grantham Research Institute, [Climate Change Laws of the World Database](https://climate-laws.org) (London School of Economics 2024).
 
 [^38]: Margaretha Wewerinke-Singh, *State Responsibility, Climate Change and Human Rights under International Law* (Hart Publishing 2019) 185-210.
+
+[^39]: IPCC, *Climate Change 2021: The Physical Science Basis* (Contribution of Working Group I to the Sixth Assessment Report, CUP 2021) ch 7, Table 7.15.
+
+[^40]: IPCC, *Global Warming of 1.5°C* (Special Report, 2018), Summary for Policymakers dan bab 3.
+
+[^41]: Steven C Sherwood and Matthew Huber, 'An Adaptability Limit to Climate Change due to Heat Stress' (2010) 107 Proceedings of the National Academy of Sciences 9552.
+
+[^42]: G Supran, S Rahmstorf and N Oreskes, 'Assessing ExxonMobil's Global Warming Projections' (2023) 379 Science eabk0063.
 
 ---
 

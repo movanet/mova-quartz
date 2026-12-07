@@ -121,6 +121,8 @@ Pasal 11 UU PPLH menyerahkan pengaturan lebih lanjut kepada peraturan pemerintah
 
 Perda RPPLH yang terbit lebih dahulu, misalnya di Sumatera Barat (2020) dan Sumatera Utara (2023), kini harus diuji kesesuaiannya dengan PP 26/2025.
 
+Perkembangan sesudah September 2026 yang menyentuh perencanaan lingkungan, termasuk penetapan daya dukung dan daya tampung oleh pemerintah provinsi, dicatat di Bagian 8.
+
 ### 3. Kajian Lingkungan Hidup Strategis (KLHS)
 
 #### 3.1 Pengertian dan kedudukan
@@ -217,6 +219,36 @@ Dari yang paling umum ke yang paling khusus, instrumen perencanaan dapat diurutk
 4. **AMDAL** (atau UKL-UPL): kajian dampak proyek tertentu di lokasi yang sudah dialokasikan tata ruang.
 
 Urutan ini menjelaskan mengapa KLHS harus dibuat **sebelum** RTRW ditetapkan: bila dibuat sesudahnya, alokasi ruang sudah dikunci dan KLHS hanya dapat memberi catatan.
+
+PP 26/2025 memperjelas kedudukan KLHS dalam urutan itu. RPPLH menjadi dasar penyusunan RPJP dan RPJM, dan muatannya dimasukkan ke dalam kedua rencana pembangunan itu **melalui penyusunan KLHS** (Pasal 34 ayat (1) dan ayat (2)). RPPLH juga menjadi acuan bagi rencana perlindungan dan pengelolaan yang berbasis media dan ekosistem serta bagi kebijakan sektoral (Pasal 34 ayat (4)). Jadi KLHS bukan tahap yang mendahului RPPLH, melainkan jembatan yang membawa isi RPPLH ke dalam rencana pembangunan dan rencana tata ruang. Rangkaian lengkapnya adalah inventarisasi lingkungan hidup, penetapan ekoregion, RPPLH, KLHS atas RPJP, RPJM, dan RTRW, rencana rinci (RDTR), lalu AMDAL, UKL-UPL, atau SPPL di tingkat proyek.
+
+> [!question]- Pertanyaan dari kelas: Mana yang lebih dulu, KLHS atau RPPLH?
+> Keduanya mudah tertukar karena sama-sama bertumpu pada data daya dukung dan daya tampung. Menurut undang-undang, RPPLH lebih dulu. Pasal 5 UU 32/2009 menempatkan penyusunan RPPLH sebagai tahap ketiga perencanaan, sesudah inventarisasi dan penetapan ekoregion. KLHS adalah instrumen pencegahan yang wajib dilaksanakan ketika RTRW, RPJP, RPJM, dan KRP berisiko disusun atau dievaluasi (Pasal 15 ayat (2)). PP 26/2025 Pasal 34 ayat (2) lalu menyatakan bahwa RPPLH dimuat dalam RPJP dan RPJM melalui penyusunan KLHS. Dengan kata lain, RPPLH adalah bahannya, sedangkan KLHS adalah alat yang menguji rencana pembangunan dan memasukkan bahan itu ke dalamnya. Karena RPPLH daerah baru wajib ditetapkan paling lambat Juni 2028, sebuah KLHS daerah dapat saja disusun sebelum RPPLH daerahnya ada. Dalam keadaan itu kajiannya bertumpu pada daya dukung dan daya tampung yang ditetapkan menurut Pasal 12 ayat (3).
+
+#### 4.4 RTRW sebagai saringan pertama bagi proyek
+
+Urutan di atas dilihat dari meja perencana. Dari meja pelaku usaha dan penasihat hukumnya, yang pertama kali ditemui adalah rencana tata ruang, dalam wujud pertanyaan sederhana: apakah sebidang tanah boleh dipakai untuk kegiatan ini? Pertanyaan itu harus dijawab sebelum orang bertanya apakah kegiatannya wajib AMDAL.
+
+[PP 28/2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko](https://peraturan.go.id/id/pp-no-28-tahun-2025) menjadikan **kesesuaian kegiatan pemanfaatan ruang (KKPR)** persyaratan dasar perizinan berusaha, bersama persetujuan lingkungan, persetujuan bangunan gedung (PBG), dan sertifikat laik fungsi (SLF) (Pasal 12 ayat (1)). KKPR adalah pernyataan bahwa rencana kegiatan sesuai dengan rencana tata ruang. Untuk lokasi di darat, KKPR berbentuk konfirmasi KKPR atau persetujuan KKPR (Pasal 15 ayat (2)). Konfirmasi diberikan bila rencana lokasi sesuai dengan RDTR yang sudah terintegrasi dengan sistem OSS, dan persetujuan maupun penolakannya terbit secara otomatis (Pasal 17). Bila RDTR semacam itu belum tersedia, pemohon menempuh jalur persetujuan KKPR yang dinilai terhadap rencana tata ruang lainnya.
+
+PP 22/2021 mengikatkan saringan ini pada dokumen lingkungan. Lokasi rencana usaha wajib sesuai dengan rencana tata ruang, dibuktikan dengan konfirmasi atau rekomendasi KKPR, sebelum AMDAL disusun (Pasal 21 ayat (3)). Ketentuan serupa berlaku untuk UKL-UPL: bila lokasinya tidak sesuai, formulir UKL-UPL tidak dapat diperiksa dan dikembalikan kepada penanggung jawab usaha (Pasal 52). Dalam uji kelayakan AMDAL pun, kesesuaian lokasi dengan rencana tata ruang adalah kriteria pertama (Pasal 47 ayat (1) huruf a). Gambar 3.2 merangkum alurnya.
+
+![RTRW dan RDTR sebagai saringan pertama sebelum penapisan dokumen lingkungan](bab-03-rtrw-saringan-pertama.svg)
+
+*Gambar 3.2 — RTRW dan RDTR sebagai saringan pertama sebelum penapisan dokumen lingkungan.*
+
+Saringan ini juga bekerja ke arah sebaliknya. Bila sebuah kabupaten/kota sudah memiliki RDTR yang dilengkapi KLHS yang dibuat dan dilaksanakan secara komprehensif, usaha di lokasi itu dikecualikan dari kewajiban AMDAL dan cukup memenuhi UKL-UPL atau SPPL (PP 22/2021 Pasal 10 ayat (1) huruf a dan Pasal 11 ayat (1)). Logikanya, kajian dampak wilayah sudah dikerjakan pada tingkat rencana sehingga tidak perlu diulang untuk setiap proyek. Kelemahannya juga jelas: pengecualian itu hanya sebaik KLHS dan RDTR-nya. Bila rekomendasi KLHS tidak benar-benar masuk ke RDTR, sebuah proyek dapat lolos dari AMDAL dengan bersandar pada rencana yang tidak memperhitungkan daya dukung.
+
+Rencana tata ruang juga punya umur. RTRW kabupaten berlaku 20 tahun dan ditinjau kembali satu kali dalam setiap periode lima tahunan ([UU 26/2007](https://peraturan.go.id/id/uu-no-26-tahun-2007) Pasal 26 ayat (4) dan ayat (5) sebagaimana diubah UU 6/2023); ketentuan serupa berlaku bagi RTRW kota. Peninjauan dapat dilakukan lebih dari sekali dalam lima tahun bila terjadi perubahan lingkungan strategis, yaitu bencana alam yang ditetapkan dengan peraturan perundang-undangan, perubahan batas teritorial negara, perubahan batas wilayah daerah, atau perubahan kebijakan nasional yang bersifat strategis (ayat (6)). Butir terakhir patut dicermati, karena proyek yang ditetapkan sebagai kebijakan nasional strategis dapat menjadi alasan untuk membuka kembali RTRW sebelum lima tahun berlalu.
+
+> [!example] Dari ruang kelas: membaca RTRW sebelum membeli tanah
+> Di kelas, pengajar membuka perda RTRW sebuah kabupaten di layar dan menunjukkan bahwa bagian yang paling berguna justru ada di lampirannya: peta pola ruang, peta rencana jaringan jalan, daftar ruas jalan menurut statusnya, lokasi terminal dan jembatan timbang, serta pembagian wilayah pengembangan per kecamatan. Pesannya praktis. Sebelum membeli tanah atau rumah, periksa dulu peruntukannya; bisa jadi lokasi itu sudah direncanakan untuk jalan tol atau tempat pemrosesan sampah. Pengembang properti membaca peta yang sama dengan tujuan lain: mencari lahan yang beberapa tahun lagi akan dilalui jalan besar, membelinya selagi murah, lalu menunggu harganya naik berlipat. Dokumen ini bukan rahasia. RTRW ditetapkan dengan perda, dan petanya dapat ditelusuri melalui portal tata ruang resmi [GISTARU](https://gistaru.atrbpn.go.id/) milik Kementerian ATR/BPN atau situs dokumentasi hukum pemerintah daerah. Status jalan pada peta itu juga menentukan siapa yang wajib memperbaikinya bila berlubang, karena jalan umum dikelompokkan menjadi jalan nasional, provinsi, kabupaten, kota, dan desa ([UU 38/2004 tentang Jalan](https://peraturan.go.id/id/uu-no-38-tahun-2004) Pasal 9 ayat (1), sebagaimana telah diubah).
+
+> [!example] Dari ruang kelas: "Tidak boleh, Pak"
+> Pengajar memakai satu skenario untuk menjelaskan peran penasihat hukum perusahaan. Direktur ingin membangun pabrik di atas tanah yang dalam RTRW berperuntukan pertanian. Jawaban yang benar bukan mencari konsultan AMDAL, melainkan menyatakan bahwa rencana itu tidak dapat dilanjutkan. Lokasi yang tidak sesuai dengan tata ruang tidak dapat memperoleh KKPR, sehingga persyaratan dasar perizinan berusaha tidak terpenuhi dan sistem OSS seharusnya tidak menerbitkan apa pun. Hal yang sama berlaku bagi ruang terbuka hijau yang hendak dijadikan pusat perbelanjaan. Pengajar juga mengingatkan sisi lain kenyataan: pemilik modal besar kadang tidak mengubah rencananya, tetapi berusaha mengubah rencana tata ruangnya. Karena itu calon penasihat hukum perlu tahu bagaimana RTRW ditetapkan dan kapan ia boleh ditinjau kembali, bukan hanya cara membaca petanya.
+
+> [!question]- Pertanyaan dari kelas: Siapa yang berwenang mengubah RTRW kabupaten?
+> RTRW kabupaten ditetapkan dengan peraturan daerah kabupaten (UU 26/2007 Pasal 26 ayat (7) sebagaimana diubah UU 6/2023). Perubahannya karena itu ditempuh melalui peninjauan kembali dan penyusunan perda baru oleh bupati bersama DPRD. Daerah tidak bebas sepenuhnya. Rancangan perda wajib memperoleh persetujuan substansi dari Pemerintah Pusat dan ditetapkan paling lama dua bulan sesudahnya. Bila perda belum juga ditetapkan, bupati menetapkan RTRW dalam tiga bulan, dan bila bupati pun tidak menetapkannya, Pemerintah Pusat yang menetapkan dalam empat bulan (ayat (8) sampai ayat (10)). Peninjauan kembali dilakukan sekali dalam lima tahun, atau lebih sering bila ada perubahan lingkungan strategis (ayat (5) dan ayat (6)). Setiap penyusunan dan evaluasi RTRW juga wajib didasarkan pada KLHS (Pasal 15 ayat (2) dan Pasal 19 UU 32/2009). Jadi mengubah kawasan resapan menjadi perumahan bukan keputusan satu pejabat; perubahan itu harus melewati KLHS, DPRD, dan persetujuan substansi Pemerintah Pusat.
 
 ### 5. Daya Dukung Lingkungan Hidup
 
@@ -315,6 +347,8 @@ Daya tampung udara lebih dinamis daripada daya tampung air. Pencemar di udara di
 
 PP 22/2021 tidak memakai istilah "daya tampung beban pencemaran udara" dalam Pasal 1. Ia bekerja melalui perangkat lain: pembagian wilayah perlindungan dan pengelolaan mutu udara (WPPMU), rencana perlindungan dan pengelolaan mutu udara (RPPMU), penentuan **status mutu udara ambien** (tercemar atau tidak tercemar) dengan membandingkan hasil pemantauan dengan nilai mutu udara yang ditetapkan (Pasal 184), dan **kuota emisi** bagi sumber tidak bergerak yang dapat diperdagangkan (Pasal 210 dan Pasal 211). Ketika status mutu udara ambien tercemar, pemerintah menetapkan mutu udara sasaran (Pasal 184 ayat (3)). Mekanisme ini dibahas lebih lanjut pada BAB 4.
 
+Sejak 4 Juni 2026, perencanaan mutu udara diatur lebih rinci oleh [Permen LH/BPLH 5/2026 tentang Perencanaan Perlindungan dan Pengelolaan Mutu Udara](https://peraturan.bpk.go.id/Details/351289/permen-lhbplh-no-5-tahun-2026), yang mencabut Permen LH 12/2010. Rujukan pada pedoman lama tentang pengendalian pencemaran udara di daerah karena itu perlu diperiksa ulang terhadap peraturan baru ini.
+
 ### 7. Konsekuensi Terlampauinya Daya Dukung dan Daya Tampung
 
 #### 7.1 Tindakan hukum yang tersedia
@@ -347,6 +381,39 @@ Jika sebuah segmen sungai dinyatakan melampaui daya tampungnya, konsekuensinya b
 
 Konsekuensi terhadap pelaku usaha yang melanggar, yakni sanksi administratif, gugatan perdata, dan pidana, diuraikan dalam [[01-Lingkungan/Monograf/Bab VI -- Implikasi Hukum dan Konsekuensi|Monograf Bab VI]].
 
+#### 7.4 Tata ruang, resapan air, dan banjir
+
+Daya dukung tidak hanya dilampaui oleh limbah. Ia juga dilampaui ketika ruang yang semestinya menyerap air hujan ditutup bangunan dan beton. Air yang tidak lagi meresap mengalir di permukaan menuju hilir, sehingga keputusan tata ruang di hulu berubah menjadi banjir di hilir.
+
+Hukum tata ruang punya alat untuk itu. [Perpres 60/2020 tentang Rencana Tata Ruang Kawasan Perkotaan Jakarta, Bogor, Depok, Tangerang, Bekasi, Puncak, dan Cianjur](https://peraturan.go.id/id/perpres-no-60-tahun-2020) memuat **prinsip *zero delta Q***: setiap bangunan tidak boleh mengakibatkan bertambahnya debit air ke sistem saluran drainase atau sistem aliran sungai (Pasal 1 angka 48). Huruf Q adalah lambang debit, dan delta adalah selisih debit limpasan sebelum dan sesudah pembangunan; nol berarti pembangunan tidak boleh menambah air yang dibuang ke saluran. Prinsip itu diterapkan pada setiap kegiatan budi daya terbangun (Pasal 12 dan Pasal 13), dan di kawasan resapan air setiap kegiatan budi daya terbangun yang mengajukan izin wajib menerapkannya, antara lain dengan sumur resapan dan kolam retensi (Pasal 99). Cara lain yang sejalan adalah menampung air hujan dari atap (*rainwater harvesting*) lalu memakainya atau meresapkannya ke tanah.
+
+Kawasan Puncak memperlihatkan apa yang terjadi ketika prinsip itu diabaikan. Pada 6 Maret 2025, setelah banjir besar di awal bulan itu, Menteri Koordinator Bidang Pangan, Menteri Lingkungan Hidup, Gubernur Jawa Barat, dan Bupati Bogor menyegel empat tempat wisata di Puncak karena melanggar alih fungsi lahan ([Antara](https://megapolitan.antaranews.com/berita/367973/menteri-bupati-segel-empat-tempat-wisata-langgar-alih-fungsi-lahan-di-puncak)). Dua bulan kemudian Kementerian Lingkungan Hidup menjatuhkan sanksi administratif paksaan pemerintah kepada 12 perusahaan dan satu orang: menghentikan kegiatan dalam tiga hari, membongkar bangunan dalam 30 hari, dan memulihkan lahan dalam 180 hari. Alasannya antara lain kegiatan tanpa dokumen lingkungan atau persetujuan lingkungan dan berkurangnya resapan air. Kementerian juga meminta Pemerintah Kabupaten Bogor mencabut 9 dari 33 izin yang telah terbit ([Mongabay Indonesia](https://mongabay.co.id/2025/05/18/alih-fungsi-kawasan-puncak-pelaku-usaha-kena-sanksi-administratif/)). Sanksi semacam itu dibahas di [[01-Lingkungan/BAB 8 -- Penegakan Hukum Lingkungan --|BAB 8]]. Bagi bab ini yang penting adalah urutannya: rencana tata ruang dan prinsip resapannya sudah ada, tetapi bangunannya tetap berdiri dan baru ditindak setelah banjir datang.
+
+> [!example] Dari ruang kelas: nama tempat yang mengingat rawa
+> Untuk menjelaskan mengapa air selalu kembali ke tempatnya, pengajar mengajak kelas memperhatikan nama kawasan di Jakarta seperti Rawa Belong. Nama itu menyimpan ingatan bahwa kawasan tersebut dahulu rawa, tempat air hujan berkumpul secara alami. Rawa dapat ditimbun dan dibangun, tetapi cekungannya tetap menarik air. Ketika hujan deras datang, air mencari jalannya kembali, dan permukiman di atas bekas rawa mudah tergenang. Pelajaran hukumnya: peta tata ruang yang mengabaikan bentang alam tidak membuat air ikut patuh. Inventarisasi lingkungan hidup dan penetapan ekoregion pada Bagian 1 ada justru untuk mencatat sifat bentang alam seperti ini sebelum ruangnya dibagi-bagi.
+
+#### 7.5 Status terlampaui yang tidak menghentikan izin
+
+Pasal 17 ayat (2) huruf b UU 32/2009 tampak tegas. Dua dokumen tahun 2026 memperlihatkan jarak antara status "terlampaui" dan keputusan perizinan sehari-hari.
+
+Dokumen pertama adalah penetapan resmi. Gubernur Jawa Tengah menetapkan daya dukung dan daya tampung lingkungan hidup provinsinya melalui [Keputusan Gubernur Nomor 100.3.3.1/185 Tahun 2026](https://jdih.jatengprov.go.id/inventarisasi-hukum/file/kepgub_100-3-3-1-185_th_2026/sk_100.3.3.1-185_th_2026_auten.pdf) tertanggal 17 Juni 2026, dengan dasar Pasal 12 ayat (3) huruf b UU 32/2009. Daya dukung dihitung dengan metode jejak ekologis dan biokapasitas, yakni membandingkan kebutuhan lahan penduduk untuk sandang, pangan, dan papan dengan lahan yang tersedia di luar kawasan lindung dan kawasan konservasi. Dibandingkan dengan jumlah penduduk tahun 2025, status daya dukung dan daya tampung provinsi itu dinyatakan **secara indikatif telah terlampaui** (diktum KESEMBILAN). Keputusan itu menyebut dirinya sebagai rambu dan alat ukur, menjadi acuan bagi RPPLH, KLHS, RTRW provinsi, dan rencana pembangunan daerah, serta ditinjau ulang paling sedikit sekali setahun (diktum KETUJUH, KEDELAPAN, dan KESEPULUH). Ia tidak memuat moratorium izin.
+
+Dokumen kedua adalah penilaian masyarakat sipil. Laporan CELIOS yang diberitakan [Mongabay Indonesia pada 3 Oktober 2026](https://mongabay.co.id/2026/10/03/sulawesi-merana-daya-dukung-lingkungan-sudah-lewati-batas/) menilai daya dukung dan daya tampung Sulawesi sudah melampaui batas sejak 2024, dengan skor 4,5 dari 5 menurut metode lembaga itu sendiri. Laporan itu mencatat bahwa 277 dari 574 izin tambang baru pada 2014 sampai 2024 terbit ketika status wilayahnya sudah kritis, dan menunjuk sebab hukumnya: status terlampaui tidak punya daya ikat, dan PP 26/2025 tidak memuat norma yang mewajibkan penolakan izin, moratorium, atau peninjauan izin yang sudah ada.
+
+Bandingkan keduanya dengan Pasal 17 ayat (2). Akibat hukum dalam pasal itu dipicu oleh **hasil KLHS**, bukan oleh penilaian lembaga riset, dan juga tidak secara otomatis oleh keputusan penetapan daya dukung. Penilaian CELIOS karena itu berfungsi sebagai bukti dan tekanan publik, misalnya dalam keberatan atau gugatan, bukan sebagai larangan. Penetapan gubernur lebih kuat karena merupakan keputusan resmi yang wajib menjadi acuan KLHS. Jalan hukumnya adalah memastikan bahwa KLHS atas RTRW dan rencana pembangunan daerah berikutnya benar-benar memakai status itu, sehingga Pasal 17 ayat (2) terpicu.
+
+> [!question]- Pertanyaan dari kelas: Bila daya dukung sudah terlampaui, mengapa izin masih terbit?
+> Ada tiga sebab hukum dan satu sebab praktis. Pertama, larangan dalam Pasal 17 ayat (2) huruf b UU 32/2009 terpicu oleh hasil KLHS, sedangkan banyak izin diterbitkan tanpa ada KLHS yang menyatakan status terlampaui untuk wilayah itu. Kedua, di tingkat proyek, kriteria daya dukung dalam uji kelayakan AMDAL hanya berlaku sepanjang ada perhitungannya (Pasal 47 ayat (1) PP 22/2021), dan usaha yang cukup dengan UKL-UPL atau SPPL tidak melalui uji kelayakan sama sekali. Ketiga, peraturan pelaksana belum mengatur prosedur penolakan atau peninjauan izin ketika status terlampaui, sebagaimana dicatat laporan CELIOS. Sebab praktisnya, menurut pengajar, adalah perhitungan daya dukung yang tidak dipakai atau tidak dibuat dengan benar, sehingga izin yang dibatalkan pengadilan dapat terbit kembali dalam bentuk baru.
+
+### 8. Perkembangan Terkini (per Desember 2026)
+
+1. **Jawa Tengah menetapkan daya dukung dan daya tampung provinsinya.** [Keputusan Gubernur Nomor 100.3.3.1/185 Tahun 2026](https://jdih.jatengprov.go.id/inventarisasi-hukum/file/kepgub_100-3-3-1-185_th_2026/sk_100.3.3.1-185_th_2026_auten.pdf) (17 Juni 2026) menyatakan statusnya secara indikatif telah terlampaui. Bagi bab ini, keputusan tersebut adalah contoh nyata Pasal 12 ayat (3) UU 32/2009 dan bahan wajib bagi setiap KLHS di provinsi itu (Bagian 7.5).
+2. **Laporan CELIOS tentang Sulawesi.** Laporan yang diberitakan [Mongabay Indonesia](https://mongabay.co.id/2026/10/03/sulawesi-merana-daya-dukung-lingkungan-sudah-lewati-batas/) pada 3 Oktober 2026 menunjukkan izin tambang yang terus terbit di wilayah yang dinilai kritis. Ia menguji pertanyaan yang diajukan Bagian 3.5: apa gunanya Pasal 17 ayat (2) bila hampir tidak pernah terpicu.
+3. **Tenggat RPPLH daerah makin dekat.** Menurut PP 26/2025, Perda RPPLH yang sudah ada dievaluasi kesesuaiannya dalam dua tahun dan RPPLH provinsi serta kabupaten/kota wajib ditetapkan paling lambat tiga tahun sejak PP itu ditetapkan (Pasal 53 dan Pasal 54), yakni Juni 2027 dan Juni 2028. Daerah yang belum mulai menyusun kini punya waktu sekitar satu setengah tahun.
+4. **Peraturan baru tentang perencanaan mutu udara.** [Permen LH/BPLH 5/2026](https://peraturan.bpk.go.id/Details/351289/permen-lhbplh-no-5-tahun-2026) berlaku sejak 4 Juni 2026 dan mencabut Permen LH 12/2010. Ia mengisi sisi udara dari perencanaan yang diuraikan pada Bagian 6.4.
+5. **Pencabutan persetujuan lingkungan setelah bencana Sumatera.** Pada 21 Januari 2026 Kementerian Lingkungan Hidup/Badan Pengendalian Lingkungan Hidup mencabut persetujuan lingkungan 28 perusahaan di Aceh, Sumatera Utara, dan Sumatera Barat setelah bencana November 2025 ([siaran pers KLH/BPLH](https://www.kemenlh.go.id/news/detail/negara-tindak-tegas-pelanggar-lingkungan-klhbplh-resmi-cabut-persetujuan-lingkungan-28-perusahaan-di-sumatera)). Bagi perencanaan, bencana alam yang ditetapkan dengan peraturan perundang-undangan juga termasuk perubahan lingkungan strategis yang membolehkan RTRW ditinjau kembali sebelum lima tahun (Bagian 4.4).
+6. **Usulan menggabungkan RUU Perubahan Iklim dengan revisi UU 32/2009.** Pada 4 Februari 2026 Komisi XII DPR mengusulkan agar RUU Perubahan Iklim, yang pembahasannya mandek, digabung dengan revisi UU 32/2009 menjadi RUU Lingkungan Hidup dan Perubahan Iklim ([Hukumonline](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4)). Ini baru usulan, dan naskah rancangannya belum dapat dirujuk. Bila usulan itu berjalan, ketentuan perencanaan dalam Bab III UU 32/2009, termasuk RPPLH dan KLHS, ikut terbuka untuk diubah.
+
 ---
 
 ## C. PENUTUP
@@ -359,6 +426,8 @@ KLHS adalah instrumen pencegahan pertama dalam Pasal 14. Ia wajib dilaksanakan d
 
 Daya dukung adalah kemampuan lingkungan menopang kehidupan; daya tampung adalah kemampuannya menyerap buangan. PP 22/2021 mengoperasionalkan daya tampung air melalui alokasi beban pencemar air dan daya tampung udara melalui status mutu udara ambien serta kuota emisi. Bila batas terlampaui, pengetatan baku mutu air limbah dilakukan melalui persetujuan teknis, bukan melalui kewajiban umum gubernur.
 
+Bagi proyek, rencana tata ruang adalah saringan pertama. KKPR menjadi persyaratan dasar perizinan berusaha, lokasi yang tidak sesuai tata ruang tidak dapat diteruskan ke penapisan dokumen lingkungan, dan RTRW kabupaten/kota berlaku 20 tahun dengan peninjauan kembali lima tahunan. Penetapan status terlampaui oleh pemerintah daerah atau penilaian lembaga riset belum otomatis menghentikan izin; akibat hukum Pasal 17 ayat (2) baru bekerja bila status itu masuk ke dalam KLHS.
+
 ### 2. Latihan / Soal Diskusi
 
 1. Mengapa KLHS harus dilaksanakan **sebelum** penyusunan RTRW, bukan sesudahnya? Kaitkan jawaban Saudara dengan Pasal 15 ayat (2) dan Pasal 19 UU 32/2009.
@@ -367,6 +436,8 @@ Daya dukung adalah kemampuan lingkungan menopang kehidupan; daya tampung adalah 
 4. Sebuah kabupaten belum memiliki RPPLH. Seorang investor berpendapat bahwa tanpa RPPLH tidak ada dasar untuk menolak izin tambangnya. Tanggapi pendapat itu berdasarkan Pasal 12 UU 32/2009.
 5. Suatu segmen sungai Kelas 2 memiliki debit 5 m³/detik dan konsentrasi BOD 2,5 mg/L. Hitung sisa daya tampung BOD-nya. Apa yang terjadi secara hukum jika sebuah pabrik baru hendak membuang 300 kg BOD per hari ke segmen tersebut?
 6. Mengapa Pasal 17 ayat (2) UU 32/2009 jarang dipakai, padahal rumusannya tegas? Sebutkan setidaknya dua sebab.
+7. Telusuri perda RTRW kabupaten/kota tempat Saudara tinggal atau tempat kampus berada. Temukan peta pola ruang dan rencana jaringan jalannya, lalu tentukan peruntukan satu bidang tanah tertentu. Dapatkah sebuah pabrik tahu dengan 20 pekerja memperoleh KKPR di lokasi itu? Bila dapat, langkah apa yang menyusul sebelum pabrik boleh beroperasi?
+8. Keputusan Gubernur Jawa Tengah tahun 2026 menyatakan daya dukung dan daya tampung provinsi itu secara indikatif telah terlampaui. Apakah keadaan itu cukup untuk menolak permohonan perluasan sebuah kawasan industri berdasarkan Pasal 17 ayat (2) huruf b UU 32/2009? Apa yang harus terjadi lebih dulu?
 
 ### 3. Studi Kasus: Sungai Citarum
 
@@ -395,6 +466,11 @@ Perhatikan bahwa Citarum Harum adalah respons **setelah** daya tampung terlampau
 - [Peraturan Menteri LHK Nomor 13 Tahun 2024 tentang Pelaksanaan PP 46/2016 tentang Tata Cara Penyelenggaraan KLHS](https://peraturan.go.id/id/permen-lhk-no-13-tahun-2024).
 - [Peraturan Pemerintah Nomor 82 Tahun 2001 tentang Pengelolaan Kualitas Air dan Pengendalian Pencemaran Air](https://peraturan.go.id/id/pp-no-82-tahun-2001) (dicabut).
 - [Peraturan Presiden Nomor 15 Tahun 2018 tentang Percepatan Pengendalian Pencemaran dan Kerusakan DAS Citarum](https://peraturan.go.id/id/perpres-no-15-tahun-2018).
+- [Peraturan Pemerintah Nomor 28 Tahun 2025 tentang Penyelenggaraan Perizinan Berusaha Berbasis Risiko](https://peraturan.go.id/id/pp-no-28-tahun-2025).
+- [Peraturan Presiden Nomor 60 Tahun 2020 tentang Rencana Tata Ruang Kawasan Perkotaan Jakarta, Bogor, Depok, Tangerang, Bekasi, Puncak, dan Cianjur](https://peraturan.go.id/id/perpres-no-60-tahun-2020).
+- [Undang-Undang Nomor 38 Tahun 2004 tentang Jalan](https://peraturan.go.id/id/uu-no-38-tahun-2004), sebagaimana telah diubah.
+- [Peraturan Menteri LH/Kepala BPLH Nomor 5 Tahun 2026 tentang Perencanaan Perlindungan dan Pengelolaan Mutu Udara](https://peraturan.bpk.go.id/Details/351289/permen-lhbplh-no-5-tahun-2026).
+- [Keputusan Gubernur Jawa Tengah Nomor 100.3.3.1/185 Tahun 2026 tentang Daya Dukung dan Daya Tampung Lingkungan Hidup Provinsi Jawa Tengah](https://jdih.jatengprov.go.id/inventarisasi-hukum/file/kepgub_100-3-3-1-185_th_2026/sk_100.3.3.1-185_th_2026_auten.pdf).
 
 **Sumber Sekunder**
 
@@ -402,6 +478,12 @@ Perhatikan bahwa Citarum Harum adalah respons **setelah** daya tampung terlampau
 - Santosa, Mas Achmad. (2016). *Alam pun Butuh Hukum dan Keadilan*. Jakarta: Prima Pustaka.
 - Soemarwoto, Otto. (2004). *Ekologi, Lingkungan Hidup dan Pembangunan*. Djambatan.
 - Monograf *Daya Dukung, Daya Tampung, dan Pencemaran*: [[01-Lingkungan/Monograf/Bab II -- Definisi dan Dasar Hukum|Bab II]], [[01-Lingkungan/Monograf/Bab III -- Keterkaitan Konseptual|Bab III]], [[01-Lingkungan/Monograf/Bab IV -- Mekanisme Hukum Operasional|Bab IV]], dan [[01-Lingkungan/Monograf/Bab VI -- Implikasi Hukum dan Konsekuensi|Bab VI]].
+
+**Bacaan lanjutan pilihan pengajar**
+
+- [Peraturan Gubernur Jawa Tengah Nomor 12 Tahun 2023 tentang Rencana Pembangunan Daerah Provinsi Jawa Tengah Tahun 2024-2026](https://peraturan.bpk.go.id/Download/304986/Pergub%2012_2023.pdf). Contoh dokumen perencanaan resmi yang mengakui bahwa daya dukung dan daya tampung air provinsinya sudah terlampaui; bacalah bersama Bagian 7.5 untuk melihat apakah pengakuan itu diikuti kebijakan.
+- [CRPG, "From water balance to water accounting: a subtle but substantive shift"](https://crpg.info/from-water-balance-to-water-accounting-a-subtle-but-substantive-shift/). Menjelaskan mengapa neraca air, dasar perhitungan daya dukung air dalam KLHS, perlu dibedakan dari akuntansi air yang mencatat siapa memakai berapa.
+- [Berita Mongabay Indonesia tentang laporan CELIOS "Melampaui Batas"](https://mongabay.co.id/2026/10/03/sulawesi-merana-daya-dukung-lingkungan-sudah-lewati-batas/), 3 Oktober 2026. Ringkasan laporan CELIOS yang dibahas di kelas; berguna untuk menguji di mana rantai RPPLH, KLHS, dan perizinan putus.
 
 ### 5. Tautan Terkait
 

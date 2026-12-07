@@ -133,6 +133,8 @@ Contoh ketiga menyangkut undang-undang yang sering Saudara pakai sebagai alat ba
 
 **Putusan Mahkamah Konstitusi.** Sebuah pasal dapat masih tertulis tetapi maknanya telah diubah MK. Contohnya, Penjelasan Pasal 66 UU 32/2009 dinyatakan inkonstitusional bersyarat oleh Putusan MK 119/PUU-XXIII/2025, sehingga harus dimaknai sebagai perlindungan bagi pelapor, saksi, ahli, dan pejuang lingkungan dari pembalasan pidana maupun perdata. JDIH BPK biasanya mencatat uji materi semacam ini pada halaman peraturan yang bersangkutan.
 
+**Pencabutan sebagian.** Sebuah peraturan dapat tetap berlaku sementara sebagian lampirannya sudah dicabut. Permen LH 5/2014 tentang Baku Mutu Air Limbah masih berlaku, tetapi Lampiran XLII-nya untuk industri tekstil dicabut oleh Pasal 5 [Permen LH/BPLH 12/2025](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025). Status "berlaku" pada halaman sebuah peraturan karena itu belum menjawab apakah lampiran yang Saudara kutip juga masih berlaku. Bacalah ketentuan penutup peraturan yang lebih baru di bidang yang sama.
+
 #### 3.3 Mengapa ringkasan tidak cukup
 
 Kembali ke contoh pembuka. [Perpres 21/2019](https://peraturan.go.id/id/perpres-no-21-tahun-2019) tentang Rencana Aksi Nasional Pengurangan dan Penghapusan Merkuri, dalam Pasal 4, menetapkan empat target: manufaktur berkurang 50 persen pada 2030, energi berkurang 33,2 persen pada 2030, pertambangan emas skala kecil dihapus 100 persen pada 2025, dan kesehatan dihapus 100 persen pada 2020. Portal provinsi itu memindahkan angka manufaktur ke baris pertambangan emas. Ringkasan, termasuk ringkasan resmi, dapat salah dengan cara yang tidak terlihat.
@@ -275,6 +277,53 @@ Perhatikan bahwa kesimpulan yang memuat batas pengetahuan bukan jalan keluar bag
 - [ ] Bagian Application membahas **semua** unsur dalam aturan yang dikutip
 - [ ] Kesimpulan menjawab pertanyaan pada bagian Issue, bukan meringkas tulisan
 - [ ] Hal yang belum dapat dipastikan dituliskan sebagai belum dapat dipastikan
+- [ ] Setiap angka pencemaran sudah diperiksa matriks, satuan, dan baku mutunya, dan sumber angkanya disebut
+
+### 8. Riset Kasus dengan Sumber Terbuka
+
+Bagian 3 dan 4 membahas bahan hukum primer. Namun fakta sebuah kasus lingkungan jarang tersedia lengkap di dalam putusan. Banyak kasus yang layak dianalisis belum pernah sampai ke pengadilan, dan untuk kasus yang sudah diputus pun Saudara sering perlu mengetahui apa yang terjadi di lapangan sesudahnya. Untuk itu ada sejumlah sumber terbuka. Masing-masing memberi sesuatu yang tidak diberikan sumber lain, dan masing-masing punya batas.
+
+![Lima sumber terbuka untuk riset kasus lingkungan, dengan apa yang diberikan dan batas masing-masing](bab-10-riset-sumber-terbuka.svg)
+
+*Gambar 10.2 — Lima sumber terbuka untuk riset kasus, dan batas masing-masing.*
+
+**Putusan dan SIPP.** Sudah dibahas di bagian 4. Keduanya memberi pendirian pengadilan dan perjalanan perkara, tetapi tidak menjawab apakah putusan dilaksanakan.
+
+**Dokumen lingkungan dan sengketa informasi.** AMDAL, UKL-UPL, persetujuan lingkungan, laporan pemantauan, dan keputusan sanksi administratif berisi fakta yang paling dekat dengan sumber pencemaran: titik buang, titik pantau, parameter, dan kewajiban yang dibebankan. Dokumen ini sering tidak diunggah. Jalan untuk memperolehnya adalah permohonan informasi kepada badan publik berdasarkan [UU 14/2008 tentang Keterbukaan Informasi Publik](https://peraturan.go.id/id/uu-no-14-tahun-2008). Bila ditolak, sengketanya diajukan ke Komisi Informasi, dan putusan Komisi Informasi dapat dibawa ke pengadilan. Contoh terbaru dibahas di bagian 10.
+
+**Laporan pemerhati dan liputan investigasi.** Lembaga kajian, organisasi lingkungan, dan jurnalis investigasi sering mengumpulkan data yang tidak dimiliki pemerintah: sampel air dan sedimen, wawancara warga, dokumen internal perusahaan yang bocor. Bahan ini sangat berharga untuk menemukan kasus dan menyusun pertanyaan. Statusnya tetap bahan sekunder. Kutip dengan menyebut lembaganya ("menurut kajian X"), periksa metodenya, dan jangan mengubah temuan pemerhati menjadi fakta yang seolah-olah sudah diputus.
+
+**Business and Human Rights Resource Centre (BHRRC).** Organisasi ini memelihara pangkalan data tuduhan pelanggaran hak asasi manusia dan lingkungan oleh perusahaan, yang dapat ditelusuri menurut nama perusahaan. Melalui [mekanisme tanggapan perusahaan](https://www.business-humanrights.org/en/from-us/company-response-mechanism/), BHRRC meminta perusahaan menjawab tuduhan yang diajukan masyarakat sipil, lalu menerbitkan jawaban itu bersama tuduhannya. Bagi peneliti, ini cara cepat melihat siapa saja yang berada dalam satu rantai pasok dan bagaimana masing-masing menanggapi. Dua batasnya: tanggapan perusahaan bukan pengakuan, dan ketiadaan tanggapan bukan bukti kesalahan.
+
+**Citra satelit.** Layanan terbuka seperti [Copernicus Browser](https://browser.dataspace.copernicus.eu/) memperlihatkan permukaan bumi dari waktu ke waktu: hutan yang dibuka, bukaan tambang yang meluas, perubahan warna perairan pesisir. Citra satelit kuat untuk membuktikan bahwa sesuatu berubah, kapan, dan seberapa luas. Ia tidak dapat membuktikan siapa penyebabnya atau berapa kadar zat di dalam air. Untuk itu tetap diperlukan dokumen izin, batas konsesi, dan hasil uji.
+
+**Analisis rantai nilai.** Untuk kasus yang melibatkan komoditas, misalnya nikel untuk baterai, susunlah rantainya lebih dulu: tambang, pengolahan, pembuatan komponen, produk akhir, pembeli. Lalu tanyakan untuk setiap mata rantai: kegiatan apa yang terjadi di sana, instrumen hukum apa yang mengaturnya (UU Minerba, PP 22/2021, persetujuan lingkungannya), dan siapa yang dapat dimintai pertanggungjawaban. Mata rantai di luar negeri tunduk pada hukum lain, termasuk kewajiban uji tuntas yang dibahas di BAB 11. Analisis yang baik biasanya memilih satu mata rantai dan satu persoalan hukum, sesuai uji cepat di bagian 2.
+
+> [!example] Dari ruang kelas: Menguji angka "69 kali" dari Kabaena
+> Di kelas diputar video liputan tentang tambang nikel di Pulau Kabaena, Sulawesi Tenggara: pesisir berwarna merah karena endapan lumpur, nelayan dan petani rumput laut kehilangan mata pencaharian. Video itu menyebut kadar nikel di laut sekitar 69 kali baku mutu untuk biota laut. Angka itu menarik untuk dikutip. Justru karena itu ia harus diuji lebih dulu.
+>
+> Penelusuran menemukan sumber yang lebih awal. Menurut [Mongabay Indonesia (12 Februari 2025)](https://mongabay.co.id/2025/02/12/nasib-warga-kala-tambang-nikel-kuasai-pulau-kabaena/), organisasi Satya Bumi menguji sampel **sedimen** di pesisir Kabaena dan menemukan konsentrasi nikel hingga 3,464 mg per liter; peneliti Satya Bumi menyebutnya ribuan kali batas bagi biota laut. Tiga hal langsung terlihat. Pertama, matriksnya sedimen, sedangkan satuannya satuan untuk air. Kedua, sedimen dan kolom air memiliki baku mutu yang berbeda (Penjelasan Pasal 223 huruf b PP 22/2021), sehingga angka sedimen tidak dapat dibagi dengan ambang untuk air laut. Ketiga, data yang sama melahirkan dua klaim, "69 kali" dan "ribuan kali", yang menandakan pembandingnya berbeda.
+>
+> Kesimpulannya bukan bahwa Kabaena tidak tercemar. Kesimpulannya, angka kelipatan belum dapat dikutip sampai laporan aslinya dibaca. Rumusan yang jujur: "menurut investigasi Satya Bumi sebagaimana diberitakan Mongabay, sampel sedimen di pesisir Kabaena mengandung nikel dengan kadar tinggi". Cara membaca hasil uji diuraikan di BAB 4 bagian 3.5.
+
+### 9. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Bolehkah analisis kasus memakai kajian lembaga seperti Celios atau laporan organisasi lingkungan?
+> Boleh, dan sering perlu, karena kajian semacam itu memuat data lapangan yang tidak ada di dalam putusan. Syaratnya tiga. Sebut lembaganya dan judul kajiannya, sehingga pembaca tahu bahwa itu temuan pemerhati. Periksa metodenya: dari mana datanya, kapan diambil, dibandingkan dengan apa. Jangan biarkan kajian menggantikan bahan hukum primer: bila kajian menyebut sebuah izin melanggar daya tampung, Saudara tetap harus membaca izin dan peraturan yang dirujuknya.
+
+> [!question]- Pertanyaan dari kelas: Bila yang bermasalah undang-undangnya sendiri, ke mana menggugat?
+> Bergantung pada apa yang dipersoalkan. Norma undang-undang diuji di Mahkamah Konstitusi. Peraturan di bawah undang-undang, seperti PP atau peraturan menteri, diuji di Mahkamah Agung. Keputusan konkret seperti persetujuan lingkungan digugat di PTUN. Indonesia belum mengenal pengaduan konstitusional (*constitutional complaint*), yaitu gugatan perorangan atas tindakan pejabat yang melanggar hak konstitusional. Bagi analisis kasus, pertanyaan "forum mana" adalah bagian dari Issue; pemetaannya ada pada [[01-Lingkungan/BAB 12 -- Penyusunan Dokumen Hukum Lingkungan --|BAB 12]].
+
+> [!question]- Pertanyaan dari kelas: Perkara yang Saudara analisis diputus dengan KUHAP lama. Masih bolehkah mengutipnya?
+> Boleh, dan memang harus. Pengadilan menerapkan hukum yang berlaku saat perkara diperiksa, sehingga putusan pidana sebelum 2 Januari 2026 dianalisis dengan KUHAP lama (UU 8/1981). Yang wajib Saudara lakukan adalah menyebut statusnya: "UU 8/1981, yang kemudian dicabut oleh UU 20/2025". Bila analisis Saudara juga menilai bagaimana perkara serupa akan diperiksa hari ini, gunakan KUHAP baru dan periksa ketentuan peralihannya.
+
+### 10. Perkembangan Terkini (per Desember 2026)
+
+- **KUHP dan KUHAP baru berlaku.** Sejak 2 Januari 2026 [UU 1/2023 tentang KUHP](https://peraturan.go.id/id/uu-no-1-tahun-2023) dan [UU 20/2025 tentang KUHAP](https://peraturan.go.id/id/uu-no-20-tahun-2025) berlaku, dan UU 8/1981 dicabut ([Kementerian Sekretariat Negara](https://www.setneg.go.id/baca/index/kuhp_dan_kuhap_baru_resmi_berlaku_penegakan_hukum_di_indonesia_masuki_era_baru)). Ini contoh paling besar dari kebiasaan di bagian 3.2: setiap rujukan pada hukum acara pidana kini harus menyebut versinya.
+- **Perpres 98/2021 sudah dicabut.** [Perpres 98/2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021) tentang Nilai Ekonomi Karbon dicabut oleh [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025), yang berlaku sejak 10 Oktober 2025. Banyak tulisan masih mengutip Perpres 98/2021 seolah berlaku; periksa status sebelum mengutip.
+- **Pencabutan lampiran baku mutu.** [Permen LH/BPLH 12/2025](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025) mencabut lampiran tekstil Permen LH 5/2014. Contoh pencabutan sebagian yang dibahas di bagian 3.2.
+- **Informasi izin dinyatakan terbuka.** Menurut [Greenpeace Indonesia](https://www.greenpeace.org/indonesia/siaran-pers/67809/greenpeace-menang-ptun-perintahkan-pemerintah-buka-sk-pencabutan-izin-4-tambang-nikel-di-raja-ampat/), pada 14 September 2026 PTUN Jakarta menolak keberatan pemerintah dan menguatkan putusan Komisi Informasi Pusat bahwa surat keputusan pencabutan empat izin usaha pertambangan nikel di Raja Ampat adalah informasi terbuka. Ini keterangan pihak pemohon; salinan putusannya belum diperiksa. Bagi peneliti, perkara ini menunjukkan bahwa dokumen izin dapat diperoleh lewat jalur informasi publik.
+- **Status laboratorium dapat diperiksa.** [Permen LH/BPLH 4/2026](https://peraturan.go.id/id/permenklhbph-no-4-tahun-2026) mengatur laboratorium lingkungan hidup dan sistem informasinya, yang mencatat status laboratorium. Hasil uji yang dikutip dalam analisis dapat ditelusuri ke laboratorium yang mengujinya.
 
 ---
 
@@ -288,6 +337,8 @@ Peraturan dicari di peraturan.go.id, statusnya diperiksa di JDIH BPK, dan peratu
 
 Putusan dicari di Direktori Putusan MA, jalannya perkara dilacak di SIPP, dan putusan dibaca dengan membedakan duduk perkara dari pertimbangan hukum. Analisis disusun dengan IRAC, dan bagian Application harus membahas setiap unsur aturan. Perkara PT Kumai Sentosa menunjukkan bahwa kesimpulan yang baik dapat memuat batas pengetahuan, asalkan batas itu dinyatakan dengan jujur dan tetap disertai pendirian.
 
+Fakta di luar putusan dicari lewat sumber terbuka: dokumen lingkungan dan permohonan informasi publik, laporan pemerhati dan liputan investigasi, BHRRC, serta citra satelit. Masing-masing punya batas, dan setiap klaim ditulis dengan menyebut asalnya. Angka pencemaran yang beredar, seperti "69 kali baku mutu" dari Kabaena, baru dikutip setelah matriks, satuan, dan baku mutunya diperiksa.
+
 ### 2. Latihan / Soal Diskusi
 
 1. Mengapa mengutip bagian duduk perkara sebagai pertimbangan hakim dapat mengubah makna sebuah putusan secara mendasar? Berikan satu contoh yang Saudara susun sendiri.
@@ -296,6 +347,8 @@ Putusan dicari di Direktori Putusan MA, jalannya perkara dilacak di SIPP, dan pu
 4. Telusuri status UU 23/1997 dan UU 11/2020 di JDIH BPK. Tuliskan instrumen yang mencabut masing-masing dan tanggal berlakunya.
 5. Dalam perkara PT Kumai Sentosa, unsur Pasal 88 mana yang menjadi titik sengketa? Mengapa alasan "telah melakukan pemadaman secara maksimal" tidak cocok dengan konsep tanggung jawab mutlak?
 6. Susun Issue yang baik untuk sebuah kasus lingkungan di daerah Saudara, lalu uji dengan tiga ciri pada bagian 5.2.
+7. Pilih satu klaim angka pencemaran dari pemberitaan (misalnya "sekian kali baku mutu"). Telusuri sumber pertamanya, lalu tuliskan matriks sampel, satuan, baku mutu pembanding, dan siapa yang mengukur. Apakah angka itu dapat Saudara kutip apa adanya?
+8. Susun rencana riset satu halaman untuk sebuah kasus tambang: dokumen apa yang Saudara minta lewat permohonan informasi publik, apa yang Saudara cari di BHRRC, dan perubahan apa yang ingin Saudara lihat di citra satelit. Untuk setiap sumber, tuliskan satu hal yang tidak dapat dibuktikannya.
 
 ### 3. Studi Kasus: PT Kallista Alam dan Rawa Tripa
 
@@ -320,6 +373,10 @@ Pertanyaan analisis:
 - [PP 22/2021](https://peraturan.go.id/id/pp-no-22-tahun-2021) tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup.
 - [Perpres 21/2019](https://peraturan.go.id/id/perpres-no-21-tahun-2019) tentang Rencana Aksi Nasional Pengurangan dan Penghapusan Merkuri.
 - [Permen LHK 6/2021](https://peraturan.go.id/id/permen-lhk-no-6-tahun-2021) tentang Tata Cara dan Persyaratan Pengelolaan Limbah B3.
+- [UU 14/2008](https://peraturan.go.id/id/uu-no-14-tahun-2008) tentang Keterbukaan Informasi Publik.
+- [UU 1/2023](https://peraturan.go.id/id/uu-no-1-tahun-2023) tentang Kitab Undang-Undang Hukum Pidana; [UU 20/2025](https://peraturan.go.id/id/uu-no-20-tahun-2025) tentang Kitab Undang-Undang Hukum Acara Pidana.
+- [Perpres 98/2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021) tentang Nilai Ekonomi Karbon (dicabut); [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional.
+- [Permen LH/BPLH 12/2025](https://peraturan.go.id/id/permenklhbph-no-12-tahun-2025) tentang Baku Mutu Air Limbah bagi Usaha dan/atau Kegiatan Industri Tekstil; [Permen LH/BPLH 4/2026](https://peraturan.go.id/id/permenklhbph-no-4-tahun-2026) tentang Laboratorium Lingkungan Hidup.
 - Putusan PN Pangkalan Bun 39/Pdt.G/LH/2020/PN Pbu; Putusan PT Palangkaraya 102/Pdt.G-LH/2021/PT PLK; Putusan MA 527 PK/Pdt/2023 (tidak dipublikasikan); Putusan MA [297 PK/Pdt/2024](https://putusan3.mahkamahagung.go.id/direktori/putusan/zaefd6f7f76a99b29750313332393536.html); Putusan MA 3840 K/Pid.Sus-LH/2021.
 - Putusan MA 651 K/Pdt/2015 dan 1 PK/Pdt/2017 (PT Kallista Alam).
 - Putusan MK 119/PUU-XXIII/2025.
@@ -332,6 +389,15 @@ Pertanyaan analisis:
 - Wibisana, Andri G. (2021). [Undang-Undang Cipta Kerja dan *Strict Liability*](https://celcj.law.ui.ac.id/undang-undang-cipta-kerja-dan-strict-liability/). Center for Environmental Law and Climate Justice, FH UI.
 - Betahita. (2022, 4 Januari). [Kalah Banding Perkara Karhutla PT KS, KLHK Nyatakan Kasasi](https://www.betahita.id/berita/6972/kalah-banding-perkara-karhutla-pt-ks-klhk-nyatakan-kasasi).
 - Betahita. (2023, 22 Agustus). [Putusan Kasus Karhutla PT KS Jangan Jadi Macan di Atas Kertas](https://www.betahita.id/berita/9141/putusan-kasus-karhutla-pt-ks-jangan-jadi-macan-di-atas-kertas).
+- Salman, Riza. (2025, 12 Februari). [Nasib Warga kala Tambang Nikel Kuasai Pulau Kabaena](https://mongabay.co.id/2025/02/12/nasib-warga-kala-tambang-nikel-kuasai-pulau-kabaena/). Mongabay Indonesia.
+- Greenpeace Indonesia. (2026, 14 September). [Greenpeace Menang, PTUN Perintahkan Pemerintah Buka SK Pencabutan Izin 4 Tambang Nikel di Raja Ampat](https://www.greenpeace.org/indonesia/siaran-pers/67809/greenpeace-menang-ptun-perintahkan-pemerintah-buka-sk-pencabutan-izin-4-tambang-nikel-di-raja-ampat/). Siaran pers.
+- Business and Human Rights Resource Centre. [Company Response Mechanism](https://www.business-humanrights.org/en/from-us/company-response-mechanism/).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Magesh, Varun, dkk. [Hallucination-Free? Assessing the Reliability of Leading AI Legal Research Tools](https://reglab.stanford.edu/publications/hallucination-free-assessing-the-reliability-of-leading-ai-legal-research-tools/). Stanford RegLab. Alat riset hukum berbasis AI tetap mengutip sumber secara keliru; alasan kuat untuk memeriksa setiap kutipan sendiri, sesuai daftar periksa bagian 7.
+- Charlotin, Damien & Ridi, Niccolò. (2025). [GenAI as an International Lawyer: A Case Study with the Jessup Moot Court](https://niccoloridi.com/jessup-ai.html). Memorandum buatan AI dinilai deskriptif dan banyak kutipannya keliru; cermin bagi kesalahan khas pada bagian Application dalam IRAC.
+- The Gecko Project. [How a nickel giant buried evidence of toxic fish](https://thegeckoproject.org/articles/how-a-nickel-giant-buried-evidence-of-toxic-fish/). Contoh liputan investigasi yang bertumpu pada dokumen, sumber sekunder yang dapat membuka kasus sebelum ada putusan.
 
 ### 5. Tautan Terkait
 

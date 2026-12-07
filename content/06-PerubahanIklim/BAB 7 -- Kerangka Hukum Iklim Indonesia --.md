@@ -70,14 +70,15 @@ mindmap
       UU 16/2016 Paris
     Peraturan Nasional
       UU 32/2009 PPLH
-      Perpres NEK
-      PP Dekarbonisasi
+      Perpres 110/2025 NEK
+      PP 40/2025 KEN
     NDC Indonesia
       Target Mitigasi
       Target Adaptasi
       Implementasi
     Kelembagaan
-      KLHK
+      KLH/BPLH
+      Kemenhut
       Bappenas
       Kementerian Sektoral
 ```
@@ -234,23 +235,38 @@ Di bawah payung UU PPLH dan UU ratifikasi, berbagai PP dan Perpres mengatur impl
 
 | Peraturan | Substansi | Relevansi Iklim |
 |-----------|-----------|-----------------|
-| **Perpres 98/2021** | Nilai Ekonomi Karbon (NEK) | Kerangka pasar karbon, perdagangan emisi, pajak karbon |
+| **Perpres 110/2025** | Penyelenggaraan Instrumen NEK dan Pengendalian Emisi GRK Nasional | Alokasi karbon, penetapan NDC, perdagangan karbon, pungutan atas karbon; mencabut Perpres 98/2021 |
 | **PP 46/2017 jo. PP 14/2021** | Instrumen Ekonomi LH | Dasar hukum BPDLH, instrumen ekonomi |
 | **Perpres 22/2017** | RUEN | Roadmap energi nasional, bauran EBT |
-| **Perpres 112/2022** | Percepatan Pengembangan EBT | Insentif energi terbarukan, transisi energi |
-| **PP 40/2025** | Dekarbonisasi Ketenagalistrikan | Pensiun dini PLTU, cap emisi sektor listrik |
-| **PP 98/2023** | Penyelenggaraan NEK | Aturan teknis bursa karbon |
+| **Perpres 112/2022** | Percepatan Pengembangan EBT | Insentif energi terbarukan, peta jalan pengakhiran PLTU |
+| **PP 40/2025** | Kebijakan Energi Nasional (KEN) | Arah bauran energi jangka panjang; menggantikan PP 79/2014 |
+| **Permen LH/BPLH 7/2026** | Penyelenggaraan NDC | Inventarisasi GRK, pemantauan, pelaporan, dan verifikasi; mencabut Permen LHK 12/2024 |
+| **Permen LH/BPLH 10/2026** | Sistem Registri Unit Karbon (SRUK) | Pencatatan unit karbon yang diperdagangkan |
 
-**Tabel 7.2.** Peraturan pelaksana utama terkait iklim
+**Tabel 7.2.** Peraturan pelaksana utama terkait iklim (keadaan per Desember 2026)
 
-**Perpres 98/2021 tentang Penyelenggaraan Nilai Ekonomi Karbon** menjadi peraturan paling signifikan dalam arsitektur hukum iklim Indonesia pasca-Persetujuan Paris. Perpres ini menetapkan kerangka hukum untuk berbagai instrumen ekonomi karbon: perdagangan emisi dalam negeri (*cap and trade* dan *offset*), pungutan atas karbon (pajak karbon), pembayaran berbasis kinerja (*Results-Based Payment*/RBP), dan kontribusi berbasis hasil untuk mekanisme internasional seperti REDD+.[^22]
+![Tangga peraturan iklim Indonesia per Desember 2026, dari UUD 1945 sampai peraturan menteri, dengan rancangan undang-undang iklim di luar tangga](hpi-bab-07-hierarki-regulasi-2026.svg)
+*Gambar 7.1. Tangga peraturan iklim Indonesia per Desember 2026. Perpres 110/2025 adalah simpul yang menghubungkan undang-undang dengan aturan teknis; undang-undang iklim tersendiri masih berupa rancangan.*
 
-Perpres NEK juga mengatur tata kelola kelembagaan pasar karbon, termasuk pembentukan sistem registri nasional, penunjukan lembaga verifikasi, dan mekanisme pelaporan. Pembahasan mendalam tentang Perpres NEK tersedia di [[Buku-Ajar-Hukum-06-PerubahanIklim-08-Nilai-Ekonomi-Karbon_BAB-08|BAB 8]].
+**Perpres 110/2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional** kini menjadi peraturan pelaksana terpenting dalam arsitektur hukum iklim Indonesia. Perpres ini berlaku sejak 10 Oktober 2025 dan mencabut Perpres 98/2021 (Pasal 101).[^22] Banyak tulisan sebelum 2025, termasuk versi awal buku ini, masih menyebut Perpres 98/2021 sebagai dasar nilai ekonomi karbon. Rujukan semacam itu sekarang harus dibaca sebagai sejarah pengaturan, bukan hukum yang berlaku.
 
-**PP 40/2025 tentang Dekarbonisasi Sektor Ketenagalistrikan** adalah regulasi terbaru yang mengatur transisi energi di sektor listrik—sektor dengan emisi terbesar setelah FOLU. PP ini menetapkan roadmap pensiun dini PLTU batubara, cap emisi untuk sektor listrik, dan integrasi dengan sistem perdagangan emisi.[^23]
+Ada tiga hal yang perlu dipahami dari Perpres 110/2025. **Pertama, kesinambungan.** Empat jalur instrumen NEK tetap ada: Perdagangan Karbon, Pembayaran Berbasis Kinerja, Pungutan Atas Karbon, dan instrumen lain sesuai perkembangan ilmu pengetahuan dan teknologi (Pasal 55 ayat (2)). Pasal 100 menyatakan bahwa peraturan pelaksanaan dari Perpres 61/2011, Perpres 71/2011, dan Perpres 98/2021 tetap berlaku sepanjang tidak bertentangan atau belum diganti. Karena itu bursa karbon dan sertifikat pengurangan emisi yang sudah berjalan tidak berhenti ketika Perpres lama dicabut.
 
-[^22]: [Peraturan Presiden Nomor 98 Tahun 2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021) tentang Penyelenggaraan Nilai Ekonomi Karbon untuk Pencapaian Target Kontribusi yang Ditetapkan Secara Nasional dan Pengendalian Emisi Gas Rumah Kaca dalam Pembangunan Nasional, ps 4-20.
-[^23]: Peraturan Pemerintah Nomor 40 Tahun 2025 tentang Dekarbonisasi Sektor Ketenagalistrikan untuk Pencapaian Target Kontribusi yang Ditetapkan Secara Nasional dan Pengendalian Emisi Gas Rumah Kaca.
+**Kedua, alokasi karbon.** Perpres 110/2025 memperkenalkan Alokasi Karbon, yaitu jumlah emisi karbon dioksida ekuivalen yang diizinkan selama periode tertentu sesuai kapasitas nasional (Pasal 1). Alokasi ini disusun lintas kementerian, dapat diubah melalui keputusan bersama, dan menjadi dasar perencanaan dan penetapan NDC (Pasal 3 sampai Pasal 6). Dengan kata lain, urutan logikanya dibalik: anggaran emisi nasional ditetapkan lebih dahulu, baru target NDC dan target sektor disusun di atasnya.
+
+**Ketiga, batas emisi yang bergigi.** Penanggung jawab Instalasi yang Diatur wajib memastikan emisinya tidak melampaui Batas Atas Emisi GRK dalam satu periode. Untuk itu ia dapat melakukan aksi mitigasi, membeli Kuota Emisi GRK dari instalasi lain, atau membeli Ofset Emisi GRK. Bila tetap melampaui batas, ia wajib membayar pajak karbon (Pasal 63 ayat (1) sampai (3)). Pemicu ini bergantung pada aturan pajak karbon yang dasarnya ada di UU 7/2021 tentang Harmonisasi Peraturan Perpajakan; pada September 2026 Kementerian Keuangan menyatakan pajak karbon [hanya ditunda, bukan dibatalkan](https://nasional.kontan.co.id/news/kemenkeu-tegaskan-pajak-karbon-hanya-ditunda-bukan-dibatalkan).[^51]
+
+Perpres 110/2025 juga memisahkan pencatatan aksi pengendalian perubahan iklim dari registri unit karbon yang diperdagangkan. Registri yang kedua, Sistem Registri Unit Karbon (SRUK), diatur dalam [Permen LH/BPLH 10/2026](https://peraturan.bpk.go.id/Details/353184/permen-lhbplh-no-10-tahun-2026) dan [diluncurkan pada 9 Juli 2026](https://www.kemenlh.go.id/news/detail/indonesia-luncurkan-sistem-registri-unit-karbon-berstandar-internasional-menteri-lh-wujudkan-keadilan-iklim-indonesia).[^52] Pembahasan mendalam tentang instrumen NEK, bursa karbon, dan registri tersedia di [[06-PerubahanIklim/BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]].
+
+> [!example] Dari ruang kelas: pabrik ban dan batas emisinya
+> Di kelas, alokasi karbon dijelaskan dengan contoh sederhana. Bayangkan Anda bekerja di sebuah pabrik ban. Negara menetapkan anggaran emisi nasional, lalu membaginya ke sektor, dan sektor industri membaginya lagi ke pabrik-pabrik. Pabrik Anda mendapat batas, misalnya 100 satuan emisi per tahun. Bila tahun ini pabrik hanya mengeluarkan 80 karena memasang panel surya, ada sisa 20 yang dapat dijual sebagai kuota kepada pabrik lain. Bila pabrik justru mengeluarkan 120, ada tiga pilihan menurut Pasal 63 Perpres 110/2025: menurunkan emisi, membeli kuota atau ofset sebanyak 20, atau membayar pajak karbon atas kelebihannya. Angka 100, 80, dan 120 hanya ilustrasi; batas yang sesungguhnya ditetapkan menteri terkait untuk setiap instalasi yang diatur. Yang perlu ditangkap ialah urutannya: batas dahulu, perdagangan sesudahnya, pajak sebagai jaring terakhir.
+
+**PP 40/2025 tentang Kebijakan Energi Nasional** menggantikan PP 79/2014 (Pasal 92).[^23] Versi awal buku ini keliru menyebutnya peraturan tentang dekarbonisasi sektor ketenagalistrikan. KEN adalah dokumen arah: ia memuat sasaran dan kebijakan energi jangka panjang yang kemudian diturunkan ke RUEN dan ke perencanaan ketenagalistrikan. Relevansinya bagi iklim terletak pada arah bauran energi yang ditetapkannya. Ketentuan teknis tentang pembangkit diatur di instrumen lain, misalnya Perpres 112/2022 yang memuat peta jalan percepatan pengakhiran operasional PLTU (lihat [[06-PerubahanIklim/BAB 10 -- Hukum Iklim Sektoral --|BAB 10]]).
+
+[^22]: [Peraturan Presiden Nomor 110 Tahun 2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional, ps 1, 3-6, 55 ayat (2), 63, 100, dan 101.
+[^23]: [Peraturan Pemerintah Nomor 40 Tahun 2025](https://peraturan.go.id/id/pp-no-40-tahun-2025) tentang Kebijakan Energi Nasional, ps 92.
+[^51]: [Undang-Undang Nomor 7 Tahun 2021](https://peraturan.go.id/id/uu-no-7-tahun-2021) tentang Harmonisasi Peraturan Perpajakan, ps 13; Kontan, '[Kemenkeu Tegaskan Pajak Karbon Hanya Ditunda, Bukan Dibatalkan](https://nasional.kontan.co.id/news/kemenkeu-tegaskan-pajak-karbon-hanya-ditunda-bukan-dibatalkan)' (24 September 2026).
+[^52]: [Peraturan Menteri Lingkungan Hidup/Kepala Badan Pengendalian Lingkungan Hidup Nomor 10 Tahun 2026](https://peraturan.bpk.go.id/Details/353184/permen-lhbplh-no-10-tahun-2026) tentang Sistem Registri Unit Karbon; Kementerian Lingkungan Hidup, '[Indonesia Luncurkan Sistem Registri Unit Karbon Berstandar Internasional](https://www.kemenlh.go.id/news/detail/indonesia-luncurkan-sistem-registri-unit-karbon-berstandar-internasional-menteri-lh-wujudkan-keadilan-iklim-indonesia)' (Juli 2026).
 
 ---
 
@@ -273,6 +289,7 @@ Indonesia telah menyampaikan beberapa versi NDC yang mencerminkan peningkatan am
 | First NDC | 2016 | 29% | 41% | Konfirmasi INDC pasca-ratifikasi |
 | Updated NDC | 2021 | 29% | 41% | Penegasan komitmen |
 | Enhanced NDC | 2022 | 31,89% | 43,20% | Peningkatan ambisi |
+| Second NDC (NDC 2035) | 2025 | Batas emisi absolut | Batas emisi absolut | Disampaikan 27 Oktober 2025; periode 2031-2035 |
 
 **Tabel 7.3.** Evolusi target NDC Indonesia
 
@@ -280,8 +297,11 @@ Target **unconditional** adalah pengurangan emisi yang akan dicapai Indonesia de
 
 Enhanced NDC (2022) menunjukkan peningkatan ambisi dari 29%/41% menjadi 31,89%/43,20%. Persentase ini dihitung terhadap skenario *business as usual* (BAU) 2030. Dalam angka absolut, target unconditional berarti pengurangan emisi sebesar 912 juta ton CO₂e dari proyeksi BAU 2.869 juta ton pada 2030.[^27]
 
+**Enhanced NDC dan Second NDC: dua dokumen, dua periode.** Penamaan dokumen NDC sering membingungkan, bahkan di ruang kuliah. Enhanced NDC (2022) adalah dokumen yang memuat target 2030 di atas. Pada 27 Oktober 2025 Indonesia menyampaikan NDC berikutnya, yang lazim disebut Second NDC atau NDC 2035, ke UNFCCC. Dokumen ini meninggalkan rumus persentase terhadap BAU dan beralih ke batas emisi absolut, dengan periode target 2031 sampai 2035.[^53] Konsekuensinya bagi pembaca hukum: target 2030 tetap bersumber pada Enhanced NDC, sedangkan Second NDC berlaku untuk periode sesudahnya. Climate Action Tracker mencatat bahwa jalur 2030 yang digambarkan dalam dokumen baru tidak diadopsi secara resmi sebagai target, karena periode targetnya hanya 2031 sampai 2035. Peralihan ke angka absolut juga lebih mudah diuji: persentase terhadap proyeksi BAU dapat "membaik" hanya karena proyeksinya dinaikkan, sedangkan batas absolut tidak.
+
 [^26]: ibid 10-12.
 [^27]: ibid 15.
+[^53]: Climate Action Tracker, '[Indonesia: Targets](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/)' (pembaruan 28 September 2026); dokumen NDC tersedia di [registri NDC UNFCCC](https://unfccc.int/NDCREG).
 
 #### 4.2 Komponen Mitigasi NDC
 
@@ -333,15 +353,16 @@ Implementasi NDC bukan sekadar dokumen komitmen—ia memerlukan penerjemahan ke 
 
 **Integrasi dalam Perencanaan Pembangunan**: Target NDC diintegrasikan ke dalam RPJMN (Rencana Pembangunan Jangka Menengah Nasional) dan RPJMD (Rencana Pembangunan Jangka Menengah Daerah). RPJMN 2020-2024 secara eksplisit memuat target-target iklim dan menerjemahkannya ke dalam program prioritas kementerian/lembaga.[^34]
 
-**RAN-GRK dan RAD-GRK**: Rencana Aksi Nasional dan Daerah untuk Pengurangan Emisi Gas Rumah Kaca menjadi dokumen operasional yang menjabarkan aksi mitigasi per sektor dan per provinsi. RAD-GRK di 34 provinsi menerjemahkan target nasional ke konteks daerah dengan mempertimbangkan karakteristik emisi dan kapasitas masing-masing.[^35]
+**RAN-GRK dan RAD-GRK**: Rencana Aksi Nasional dan Daerah untuk Pengurangan Emisi Gas Rumah Kaca pernah menjadi dokumen operasional yang menjabarkan aksi mitigasi per sektor dan per provinsi. RAD-GRK di 34 provinsi menerjemahkan target nasional ke konteks daerah dengan mempertimbangkan karakteristik emisi dan kapasitas masing-masing. Dasar hukumnya, Perpres 61/2011, dicabut oleh Perpres 98/2021, yang kemudian dicabut oleh Perpres 110/2025. Peraturan pelaksanaannya masih berlaku sepanjang tidak bertentangan dengan Perpres 110/2025. Penerjemahan target ke sektor kini dilakukan melalui target mitigasi sektor yang memperhitungkan alokasi karbon sektor dan baseline emisi sektor (Pasal 24 Perpres 110/2025).[^35]
 
-**Sistem MRV** (Monitoring, Reporting, and Verification): Indonesia telah membangun sistem inventarisasi GRK nasional yang dilaporkan secara berkala melalui National Communication dan Biennial Update Report ke UNFCCC. Di bawah Persetujuan Paris, sistem ini akan ditingkatkan menjadi Biennial Transparency Report (BTR) dengan standar yang lebih ketat.[^36]
+**Sistem MRV** (Monitoring, Reporting, and Verification): Indonesia telah membangun sistem inventarisasi GRK nasional yang dilaporkan secara berkala melalui National Communication dan Biennial Update Report ke UNFCCC. Di bawah Persetujuan Paris, sistem ini akan ditingkatkan menjadi Biennial Transparency Report (BTR) dengan standar yang lebih ketat.[^36] Di tingkat domestik, penyelenggaraan NDC, termasuk inventarisasi GRK serta pemantauan, pelaporan, dan verifikasi, sejak 15 Juni 2026 diatur oleh [Permen LH/BPLH 7/2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026). Peraturan ini mencabut Permen LHK 12/2024 tentang NDC beserta beberapa peraturan 2016 sampai 2018, antara lain P.71/2017 tentang SRN PPI dan P.73/2017 tentang inventarisasi GRK.[^54]
 
 **Climate Budget Tagging**: Kementerian Keuangan telah mengimplementasikan sistem pelabelan anggaran iklim untuk melacak alokasi APBN yang berkontribusi pada mitigasi dan adaptasi. Sistem ini meningkatkan transparansi dan akuntabilitas pendanaan iklim domestik.
 
 [^34]: Bappenas, *RPJMN 2020-2024: Rencana Pembangunan Jangka Menengah Nasional* (Perpres 18/2020) Lampiran Bidang Lingkungan Hidup.
-[^35]: [Peraturan Presiden Nomor 61 Tahun 2011](https://peraturan.go.id/id/perpres-no-61-tahun-2011) tentang Rencana Aksi Nasional Penurunan Emisi Gas Rumah Kaca, sebagaimana diubah dengan Perpres 98/2021.
+[^35]: [Peraturan Presiden Nomor 61 Tahun 2011](https://peraturan.go.id/id/perpres-no-61-tahun-2011) tentang Rencana Aksi Nasional Penurunan Emisi Gas Rumah Kaca, dicabut oleh [Peraturan Presiden Nomor 98 Tahun 2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021) ps 88; Perpres 110/2025 (n 22) ps 24 dan 100.
 [^36]: KLHK, *Indonesia Third Biennial Update Report Under the UNFCCC* (2021) 10-15.
+[^54]: [Peraturan Menteri Lingkungan Hidup/Kepala Badan Pengendalian Lingkungan Hidup Nomor 7 Tahun 2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) tentang Penyelenggaraan Kontribusi yang Ditetapkan Secara Nasional (ditetapkan 4 Juni 2026, berlaku 15 Juni 2026).
 
 ---
 
@@ -353,14 +374,15 @@ Perubahan iklim adalah masalah yang bersifat lintas-sektor (*cross-cutting*) dan
 
 #### 5.1 Arsitektur Kelembagaan Nasional
 
-Berbagai kementerian dan lembaga memiliki peran dalam aksi iklim Indonesia, dengan Kementerian Lingkungan Hidup dan Kehutanan (KLHK) sebagai koordinator utama:
+Berbagai kementerian dan lembaga memiliki peran dalam aksi iklim Indonesia. Sejak Kabinet Merah Putih (Oktober 2024), Kementerian Lingkungan Hidup dan Kehutanan (KLHK) dipecah menjadi Kementerian Lingkungan Hidup, yang menterinya merangkap Kepala Badan Pengendalian Lingkungan Hidup (KLH/BPLH), dan Kementerian Kehutanan. Regulasi pelaksana NDC dan registri karbon tahun 2026 diterbitkan atas nama Menteri LH/Kepala BPLH, sedangkan perdagangan karbon sektor kehutanan diatur oleh Menteri Kehutanan melalui [Permenhut 6/2026](https://www.peraturan.go.id/files/permenhut-no-6-tahun-2026.pdf).[^55] Bahan yang ditulis sebelum 2025 dan menyebut "KLHK" perlu dibaca dengan pembagian baru ini:
 
 | Institusi | Mandat Utama | Instrumen Kunci |
 |-----------|--------------|-----------------|
-| **KLHK** | Koordinasi kebijakan iklim, kehutanan, inventarisasi GRK | NDC, inventarisasi GRK, National Communication |
+| **KLH/BPLH** | Koordinasi kebijakan iklim, NDC, inventarisasi GRK, registri unit karbon | NDC, Permen LH/BPLH 7/2026 dan 10/2026, National Communication |
+| **Kemenhut** | Kehutanan, FOLU Net Sink, offset sektor kehutanan | Permenhut 6/2026, perhutanan sosial |
 | **Bappenas** | Integrasi iklim dalam perencanaan pembangunan | RPJMN/D, RAN-API, climate resilience mainstreaming |
 | **Kemenkeu** | Pendanaan iklim, fiskal hijau | Climate Budget Tagging, BPDLH, pajak karbon |
-| **Kemen ESDM** | Transisi energi, dekarbonisasi listrik | RUEN, Perpres EBT, PP Dekarbonisasi |
+| **Kemen ESDM** | Transisi energi, dekarbonisasi listrik | KEN (PP 40/2025), RUEN, Perpres EBT, RUKN |
 | **Kemenperin** | Dekarbonisasi industri | Industri hijau, efisiensi energi industri |
 | **Kemen PUPR** | Infrastruktur tahan iklim | Standar bangunan, pengelolaan air |
 | **Kemenhub** | Transportasi rendah karbon | Elektrifikasi transportasi, TOD |
@@ -369,9 +391,10 @@ Berbagai kementerian dan lembaga memiliki peran dalam aksi iklim Indonesia, deng
 
 **Tabel 7.4.** Kementerian/lembaga utama dalam aksi iklim
 
-Direktorat Jenderal Pengendalian Perubahan Iklim (Ditjen PPI) di bawah KLHK adalah unit yang secara khusus menangani kebijakan iklim. Ditjen PPI bertanggung jawab atas penyusunan kebijakan mitigasi dan adaptasi, koordinasi antar-sektor, inventarisasi GRK, dan pelaporan internasional ke UNFCCC. Direktur Jenderal PPI juga berfungsi sebagai **National Focal Point UNFCCC** yang mewakili Indonesia dalam negosiasi internasional.[^38]
+Sampai 2024, Direktorat Jenderal Pengendalian Perubahan Iklim (Ditjen PPI) di bawah KLHK adalah unit yang secara khusus menangani kebijakan iklim. Susunan unit di KLH/BPLH sesudah 2024 perlu dibaca dari peraturan organisasinya yang baru; uraian berikut menggambarkan peran yang dijalankan unit tersebut selama ini. Ditjen PPI bertanggung jawab atas penyusunan kebijakan mitigasi dan adaptasi, koordinasi antar-sektor, inventarisasi GRK, dan pelaporan internasional ke UNFCCC. Direktur Jenderal PPI juga berfungsi sebagai **National Focal Point UNFCCC** yang mewakili Indonesia dalam negosiasi internasional.[^38]
 
 [^38]: Peraturan Menteri Lingkungan Hidup dan Kehutanan Nomor 18 Tahun 2015 tentang Organisasi dan Tata Kerja Kementerian Lingkungan Hidup dan Kehutanan, Bagian Keempat.
+[^55]: [Peraturan Presiden Nomor 182 Tahun 2024](https://peraturan.go.id/id/perpres-no-182-tahun-2024) tentang Kementerian Lingkungan Hidup; [Peraturan Presiden Nomor 183 Tahun 2024](https://peraturan.go.id/id/perpres-no-183-tahun-2024) tentang Badan Pengendalian Lingkungan Hidup; [Peraturan Presiden Nomor 175 Tahun 2024](https://peraturan.go.id/id/perpres-no-175-tahun-2024) tentang Kementerian Kehutanan; Peraturan Menteri Kehutanan Nomor 6 Tahun 2026 tentang Tata Cara Perdagangan Karbon melalui Offset Emisi Gas Rumah Kaca Sektor Kehutanan.
 
 #### 5.2 Mekanisme Koordinasi Nasional
 
@@ -385,6 +408,8 @@ Mengingat sifat lintas-sektor dari kebijakan iklim, berbagai mekanisme koordinas
 
 **Sekretariat** menyediakan dukungan administratif dan teknis untuk seluruh struktur koordinasi, termasuk penyiapan dokumen, fasilitasi pertemuan, dan dokumentasi keputusan.
 
+Nomenklatur kementerian koordinator berubah pada Kabinet Merah Putih ([Perpres 139/2024](https://peraturan.go.id/id/perpres-no-139-tahun-2024)), sehingga susunan tim di atas harus dicocokkan dengan keputusan pembentukan tim yang berlaku saat Anda membacanya. Di bawah Perpres 110/2025, koordinasi yang paling menentukan justru terjadi saat penyusunan Alokasi Karbon, karena di situlah anggaran emisi dibagi antarsektor oleh menteri dan kepala lembaga terkait (Pasal 4).
+
 [^39]: [Peraturan Presiden Nomor 16 Tahun 2015](https://peraturan.go.id/id/perpres-no-16-tahun-2015) tentang Kementerian Lingkungan Hidup dan Kehutanan jo. Perpres terkait pembagian tugas kabinet.
 
 #### 5.3 Peran Pemerintah Daerah dalam Tata Kelola Iklim
@@ -393,7 +418,7 @@ Dalam sistem desentralisasi Indonesia, pemerintah daerah memiliki kewenangan sig
 
 Implikasi praktisnya, keberhasilan pencapaian target NDC sangat bergantung pada implementasi di tingkat daerah. Perizinan yang berdampak pada emisi—seperti izin usaha pertambangan, izin lokasi perkebunan, atau izin pembangunan—banyak yang berada di kewenangan daerah. Tanpa komitmen dan kapasitas daerah, target nasional sulit tercapai.
 
-**RAD-GRK** (Rencana Aksi Daerah untuk Pengurangan Emisi Gas Rumah Kaca) adalah instrumen utama untuk menerjemahkan target nasional ke tingkat daerah. Setiap provinsi telah menyusun RAD-GRK yang memuat target pengurangan emisi dan aksi-aksi spesifik sesuai karakteristik daerah masing-masing. RAD-GRK ditetapkan melalui Peraturan Gubernur dan terintegrasi dalam RPJMD.[^41]
+**RAD-GRK** (Rencana Aksi Daerah untuk Pengurangan Emisi Gas Rumah Kaca) selama ini menjadi instrumen utama untuk menerjemahkan target nasional ke tingkat daerah. Dasar hukumnya telah berganti (lihat sub-bab 4.4), tetapi banyak dokumen daerah masih memakai nama ini. Setiap provinsi telah menyusun RAD-GRK yang memuat target pengurangan emisi dan aksi-aksi spesifik sesuai karakteristik daerah masing-masing. RAD-GRK ditetapkan melalui Peraturan Gubernur dan terintegrasi dalam RPJMD.[^41]
 
 **RAD-API** (Rencana Aksi Daerah Adaptasi Perubahan Iklim) melengkapi RAD-GRK dengan fokus pada adaptasi. RAD-API mengidentifikasi kerentanan daerah terhadap dampak iklim dan menetapkan program-program penguatan ketahanan.
 
@@ -422,7 +447,7 @@ Meskipun Indonesia telah membangun kerangka hukum iklim yang cukup komprehensif 
 
 Ketiadaan UU iklim berdampak pada beberapa hal: target iklim nasional tidak memiliki kekuatan hukum setingkat undang-undang; tidak ada mekanisme akuntabilitas yang jelas jika target tidak tercapai; dan tidak ada kepastian hukum jangka panjang yang dapat mendorong investasi hijau. Target NDC, misalnya, adalah komitmen internasional yang tidak otomatis mengikat secara domestik tanpa implementasi dalam peraturan nasional.
 
-**Kedua, fragmentasi regulasi sektoral.** Regulasi iklim tersebar di berbagai peraturan yang dikeluarkan oleh kementerian/lembaga berbeda: KLHK untuk kehutanan, Kemen ESDM untuk energi, Kementan untuk pertanian, OJK untuk keuangan berkelanjutan, dan seterusnya. Fragmentasi ini menciptakan risiko inkonsistensi, tumpang tindih, dan kesenjangan pengaturan.[^44]
+**Kedua, fragmentasi regulasi sektoral.** Regulasi iklim tersebar di berbagai peraturan yang dikeluarkan oleh kementerian/lembaga berbeda: KLH/BPLH untuk NDC dan registri karbon, Kementerian Kehutanan untuk kehutanan, Kemen ESDM untuk energi, Kementan untuk pertanian, OJK untuk keuangan berkelanjutan, dan seterusnya. Fragmentasi ini menciptakan risiko inkonsistensi, tumpang tindih, dan kesenjangan pengaturan.[^44]
 
 Contoh konkret: pembangunan PLTU batubara baru mungkin masih dimungkinkan oleh regulasi energi meskipun bertentangan dengan target NDC; izin perkebunan masih dapat diterbitkan di kawasan yang seharusnya dilindungi untuk target FOLU. Tanpa kerangka hukum yang terintegrasi, sektor-sektor dapat bergerak ke arah yang berbeda.
 
@@ -449,14 +474,63 @@ Muatan pokok yang diharapkan dalam RUU Perubahan Iklim meliputi:
 
 **Argumen pendukung RUU Perubahan Iklim** menekankan bahwa undang-undang akan memberikan kepastian hukum jangka panjang, sinyal kebijakan yang kredibel untuk investasi, kerangka koordinasi yang lebih kuat, dan mekanisme akuntabilitas yang independen dari pergantian pemerintahan. Pengalaman UK Climate Change Act menunjukkan bahwa UU iklim dapat mendorong aksi yang lebih ambisius dan konsisten.[^48]
 
-**Argumen yang mempertanyakan urgensi RUU** berpendapat bahwa kerangka hukum yang ada—terutama Perpres 98/2021—sudah cukup memadai dan yang diperlukan adalah implementasi yang lebih baik, bukan legislasi baru. Ada pula kekhawatiran tentang risiko *over-regulation*, potensi penundaan aksi sambil menunggu legislasi, dan kemungkinan bahwa proses legislasi yang panjang akan menghasilkan kompromi yang justru melemahkan ambisi.[^49]
+**Argumen yang mempertanyakan urgensi RUU** berpendapat bahwa kerangka hukum yang ada, kini terutama Perpres 110/2025 beserta peraturan menteri pelaksananya, sudah cukup memadai dan yang diperlukan adalah implementasi yang lebih baik, bukan legislasi baru. Ada pula kekhawatiran tentang risiko *over-regulation*, potensi penundaan aksi sambil menunggu legislasi, dan kemungkinan bahwa proses legislasi yang panjang akan menghasilkan kompromi yang justru melemahkan ambisi.[^49]
 
-Terlepas dari perdebatan ini, tren global menunjukkan bahwa negara-negara semakin banyak yang mengadopsi UU iklim khusus. Database Grantham Institute mencatat lebih dari 100 negara yang sudah memiliki framework legislation untuk perubahan iklim pada 2023.[^50] Indonesia, sebagai emitter besar dan host COP-31 (?) di masa depan, akan menghadapi tekanan untuk memperkuat kerangka hukum iklimnya.
+Terlepas dari perdebatan ini, tren global menunjukkan bahwa negara-negara semakin banyak yang mengadopsi UU iklim khusus. Database Grantham Institute mencatat lebih dari 100 negara yang sudah memiliki framework legislation untuk perubahan iklim pada 2023.[^50] Indonesia, sebagai salah satu emitor besar dunia, akan terus menghadapi tekanan untuk memperkuat kerangka hukum iklimnya. Perbandingan undang-undang iklim kerangka di negara lain dibahas di [[06-PerubahanIklim/BAB 9 -- Studi Perbandingan Hukum Iklim --|BAB 9]].
 
 [^47]: ICEL, *Policy Brief: Urgensi RUU Perubahan Iklim Indonesia* (2022) 5-10.
 [^48]: Fankhauser S and others, 'The Effectiveness of the UK Climate Change Act' (2020) 18 Climate Policy 1240, 1245-1250.
 [^49]: Kompas, 'Pro Kontra RUU Perubahan Iklim: Perlu atau Tidak?' (Kompas, 15 Oktober 2023).
 [^50]: Nachmany dan Setzer (n 43) 12.
+
+#### 6.3 Status dan Isi Rancangan Undang-Undang Iklim (per Desember 2026)
+
+Sampai Desember 2026 Indonesia belum memiliki undang-undang iklim. Yang ada adalah rancangan, dan jalannya tersendat. Pada 4 Februari 2026 Badan Legislasi DPR [menunda harmonisasi RUU Pengelolaan Perubahan Iklim](https://www.dpr.go.id/kegiatan-dpr/berita/Baleg+Tunda+Harmonisasi+RUU+Perubahan+Iklim-62986) setelah Komisi XII mengusulkan agar materinya diintegrasikan ke dalam revisi UU 32/2009.[^56] Sejak itu dua arah bersaing: melebur materi iklim ke dalam revisi UU PPLH, atau mempertahankan undang-undang iklim yang berdiri sendiri. Pemberitaan September 2026 menyebut DPR dan pemerintah menyiapkan rancangan sebagai undang-undang mandiri, dengan muatan target dan perencanaan iklim, mitigasi, adaptasi, kerugian dan kerusakan, MRV, nilai ekonomi karbon, pendanaan iklim, dan transisi berkeadilan.[^57] Namun dalam daftar 62 RUU Prolegnas Prioritas 2027 yang disepakati akhir November 2026, perubahan UU 32/2009 tercantum, sedangkan RUU iklim tidak muncul sebagai butir tersendiri.[^58] Nama rancangannya pun belum tetap: dokumen yang beredar memakai "Pengelolaan" maupun "Pengendalian" Perubahan Iklim. Draf yang paling maju memakai nama ketiga. Pada 6 Oktober 2026 Komisi XII DPR menerima dari Badan Keahlian DPR draf final RUU Penanggulangan Perubahan Iklim yang Berkeadilan (RUU PPIB), yang terdiri atas 26 bab dan 157 pasal. Menurut keterangan pimpinan MPR yang juga anggota Komisi XII, draf itu dikaji di internal komisi sebelum dibawa ke Rapat Paripurna untuk ditetapkan sebagai RUU usul inisiatif DPR, dan pembahasannya di komisi direncanakan dimulai setelah reses November. Alasan yang dikemukakan adalah fragmentasi kelembagaan: pelaku yang ingin bergerak di sektor lingkungan atau pengendalian perubahan iklim, katanya, harus berurusan dengan lima kementerian koordinator dan sebelas kementerian.[^60] Selama belum disahkan, isi RUU PPIB adalah rancangan. Bagi mahasiswa, yang penting dicatat adalah gagasan di baliknya, yaitu satu payung hukum yang menyatukan kewenangan yang kini tersebar di tabel 7.4, bukan pasal-pasal rancangannya.
+
+![Lini masa rancangan undang-undang iklim dari Perpres 110/2025 sampai Prolegnas Prioritas 2027](hpi-bab-07-lini-masa-ruu-iklim.svg)
+*Gambar 7.2. Lini masa rancangan undang-undang iklim, Oktober 2025 sampai Desember 2026, termasuk diterimanya draf final RUU PPIB oleh Komisi XII. Garis putus-putus menandai butir yang hanya bersumber dari pemberitaan, bukan dokumen resmi DPR.*
+
+**Isi rancangan yang dibahas di kelas.** Dalam perkuliahan, pengajar menelusuri satu draf internal yang disiapkan di lingkungan Badan Keahlian DPR. Draf itu belum beredar resmi dan isinya dapat berubah, sehingga yang berikut ini adalah gambaran arah, bukan ketentuan hukum. Muatannya meliputi transisi berkeadilan; perencanaan, mitigasi, dan adaptasi; integrasi pertimbangan iklim ke dalam AMDAL; nilai ekonomi karbon (integritas unit karbon, registri, dan pembayaran berbasis hasil); sebuah dewan pengendalian perubahan iklim dengan komite ilmiah; alokasi karbon; peningkatan kapasitas teknologi; kewajiban pelaku usaha; persetujuan atas dasar informasi di awal tanpa paksaan (*free, prior and informed consent*, FPIC) untuk aksi mitigasi di kawasan hutan; serta sanksi.
+
+Kewajiban pelaku usaha dalam draf itu disusun bertingkat. Pelaku usaha dengan tingkat emisi tinggi wajib mengidentifikasi sumber emisinya, menilai dampaknya, lalu menetapkan target mitigasi. Contoh yang dipakai di kelas sengaja sederhana: lampu, traktor berbahan bakar bensin, dan listrik dari batubara adalah tiga sumber emisi yang harus dikenali lebih dahulu sebelum perusahaan dapat berjanji menguranginya. Transisi berkeadilan dijelaskan dengan nelayan yang melaut dengan perahu bermesin diesel atau bensin. Melarang mesin itu tanpa pengganti yang terjangkau akan memindahkan beban mitigasi kepada kelompok yang paling lemah, padahal prinsipnya mitigasi dan adaptasi harus berkeadilan.
+
+> [!example] Dari ruang kelas: siapa yang membuktikan bahwa kekeringan disebabkan perubahan iklim?
+> Gugatan iklim menghadapi dua lapis pembuktian. Lapis pertama: apakah kejadian tertentu, misalnya kekeringan di wilayah perbukitan Kabupaten Bogor, memang akibat perubahan iklim dan bukan sebab lain. Lapis kedua: apakah kontribusi tergugat tertentu cukup untuk membebankan tanggung jawab kepadanya. Penggugat perorangan hampir tidak mungkin membiayai kajian ilmiah untuk menjawab lapis pertama. Pengajar mata kuliah ini, dalam masukannya kepada DPR, mengusulkan sebuah otoritas iklim di bawah presiden yang secara berkala menerbitkan laporan ilmiah resmi tentang proyeksi dan dampak iklim di Indonesia. Fungsi utamanya adalah menyediakan bukti: laporan resmi yang disusun para ahli dapat diajukan di pengadilan sebagai alat bukti, sehingga beban pembuktian penggugat menjadi lebih ringan. Ini pandangan pengajar. Draf yang dibahas di kelas memuat dewan dengan komite ilmiah, tetapi belum memuat ketentuan pembuktian yang tegas.
+
+> [!example] Dari ruang kelas: maladaptasi, kewajiban yang belum bersanksi
+> Maladaptasi adalah tindakan adaptasi atau kegiatan usaha yang justru menaikkan kerentanan pihak lain. Dua contoh dipakai di kelas. Pertama, bendungan dibangun di hulu untuk menghadapi kekeringan, tetapi wilayah hilir kehilangan air; risikonya hanya dipindahkan dari hulu ke hilir. Kedua, sebuah perusahaan menyedot sumber air di wilayah yang sudah diketahui rawan kekeringan, seperti kawasan Jonggol, sehingga warga sekitar makin sulit mendapat air pada musim kemarau. Dalam draf yang ditelusuri, kewajiban untuk tidak meningkatkan kerentanan atau ketimpangan dan tidak merusak ekosistem sudah dirumuskan, tetapi pelanggarannya belum diberi sanksi. Tanpa sanksi, kewajiban itu sulit dijadikan dasar gugatan. Konsep adaptasi dan maladaptasi dibahas lebih lanjut di [[06-PerubahanIklim/BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5]].
+
+[^56]: DPR RI, '[Baleg Tunda Harmonisasi RUU Perubahan Iklim](https://www.dpr.go.id/kegiatan-dpr/berita/Baleg+Tunda+Harmonisasi+RUU+Perubahan+Iklim-62986)' (4 Februari 2026); Hukumonline, '[Komisi XII DPR Usul RUU Perubahan Iklim-RUU PPLH Digabung](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4)' (Februari 2026).
+[^57]: Mongabay Indonesia, '[Menyoal Usulan Penggabungan RUU Perubahan Iklim dan UU Lingkungan Hidup](https://mongabay.co.id/2026/03/08/menyoal-usulan-penggabungan-ruu-perubahan-iklim-dan-uu-lingkungan-hidup/)' (8 Maret 2026); Katadata, '[DPR Janjikan Roadshow ke Daerah Bahas RUU Perubahan Iklim](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6aab98bb9b32e/dpr-janjikan-roadshow-ke-daerah-bahas-ruu-perubahan-iklim-ini-poin-aturannya)' (17 September 2026).
+[^58]: Kompas.com, '[Ini Daftar 62 RUU Prolegnas Prioritas Tahun 2027](https://nasional.kompas.com/read/2026/11/25/20154251/ini-daftar-62-ruu-prolegnas-prioritas-tahun-2027)' (25 November 2026).
+
+---
+
+### 7. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Kalau saya punya pabrik, apakah pabrik saya terkena target NDC?
+> NDC mengikat negara, bukan langsung perusahaan. Kewajiban baru sampai ke pabrik bila peraturan domestik menurunkannya. Di bawah Perpres 110/2025, jalurnya adalah penetapan Instalasi yang Diatur dan Batas Atas Emisi GRK oleh menteri yang membidangi sektor tersebut, berdasarkan alokasi karbon sektor. Jadi pertanyaan praktisnya ada tiga: apakah sektor usaha Anda sudah memiliki batas atas emisi, apakah instalasi Anda termasuk yang ditetapkan diatur, dan berapa batasnya. Bila ketiganya terjawab "ya", Pasal 63 berlaku: emisi di atas batas harus ditutup dengan mitigasi, pembelian kuota, pembelian ofset, atau pajak karbon. Kewajiban inventarisasi dan pelaporan emisi diatur terpisah dalam Permen LH/BPLH 7/2026. Pabrik yang belum termasuk instalasi yang diatur tetap terikat kewajiban lingkungan umum, misalnya persetujuan lingkungan menurut UU 32/2009.
+
+> [!question]- Pertanyaan dari kelas: Mengapa target NDC disebut sukarela, padahal kewajibannya dikatakan mengikat?
+> Keduanya benar untuk hal yang berbeda. Isi target ditentukan sendiri oleh setiap negara, sehingga besarnya tidak dipaksakan dari luar. Yang mengikat adalah kewajiban prosedural Pasal 4 ayat (2) Persetujuan Paris: setiap Pihak wajib menyiapkan, menyampaikan, dan mempertahankan NDC secara berturut-turut, serta menjalankan langkah domestik untuk mencapainya. Di Indonesia, target itu kemudian diberi pijakan domestik: Perpres 110/2025 menjadikan alokasi karbon sebagai dasar penyusunan NDC dan mengatur penetapannya. Setelah masuk ke peraturan nasional, target yang semula "sukarela" di tingkat internasional dapat menjadi tolok ukur hukum di dalam negeri, misalnya dalam gugatan terhadap izin yang bertentangan dengannya.
+
+> [!question]- Pertanyaan dari kelas: Indonesia bukan negara Annex I. Apakah perusahaan nasional karena itu masih boleh mengemisi?
+> Tidak sesederhana itu. Annex I adalah kategori dalam UNFCCC 1992, bukan dalam Persetujuan Paris; di bawah Paris semua Pihak wajib memiliki NDC. Status non-Annex I membedakan kewajiban negara, bukan membebaskan perusahaan dari hukum nasional. Perusahaan di Indonesia tetap terikat batas atas emisi bila ditetapkan, kewajiban AMDAL, dan tanggung jawab perdata menurut UU 32/2009. Pengajar mencatat satu hal yang berguna untuk analisis litigasi: bila perusahaan nasional digugat, ia dapat berargumen bahwa standar kehati-hatiannya harus diukur dengan NDC Indonesia, bukan dengan kewajiban negara maju. Pembelaan semacam ini kuat bila NDC dan peraturan pelaksananya tidak menetapkan batas apa pun bagi sektornya, dan melemah setelah batas itu ditetapkan.
+
+---
+
+### 8. Perkembangan Terkini (per Desember 2026)
+
+1. **Perpres 110/2025 berlaku sejak 10 Oktober 2025** dan mencabut Perpres 98/2021 ([peraturan.go.id](https://peraturan.go.id/id/perpres-no-110-tahun-2025)). Bagi bab ini, inilah simpul baru antara undang-undang dan aturan teknis; tabel 7.2 dan sub-bab 3.3 telah disesuaikan.
+2. **NDC kedua (NDC 2035) disampaikan ke UNFCCC pada 27 Oktober 2025**, dengan periode 2031-2035 dan target berupa batas emisi absolut ([Climate Action Tracker](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/)). Target 2030 tetap bersumber pada Enhanced NDC 2022.
+3. **Permen LH/BPLH 7/2026 tentang Penyelenggaraan NDC** berlaku 15 Juni 2026 dan mencabut Permen LHK 12/2024 serta beberapa peraturan teknis lama ([JDIH BPK](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026)). Rujukan lama ke Permen LHK 12/2024 harus diganti.
+4. **Registri unit karbon dipisahkan.** Permen LH/BPLH 10/2026 mengatur SRUK, yang diluncurkan 9 Juli 2026 ([Kompas](https://lestari.kompas.com/read/2026/07/10/095200286/ri-luncurkan-sistem-registri-unit-karbon-nasional-empat-proyek-mulai)). Unit karbon yang diperdagangkan kini dicatat di registri tersendiri.
+5. **Nomenklatur kelembagaan berubah.** Regulasi iklim 2026 diterbitkan oleh Menteri LH/Kepala BPLH, sedangkan offset kehutanan diatur Menteri Kehutanan ([Permenhut 6/2026](https://www.peraturan.go.id/files/permenhut-no-6-tahun-2026.pdf)). Tabel 7.4 telah disesuaikan.
+6. **Harmonisasi RUU iklim ditunda Baleg pada 4 Februari 2026** ([DPR RI](https://www.dpr.go.id/kegiatan-dpr/berita/Baleg+Tunda+Harmonisasi+RUU+Perubahan+Iklim-62986)). Kesenjangan "ketiadaan UU khusus" dalam sub-bab 6.1 karena itu masih berlaku.
+7. **Prolegnas Prioritas 2027 tidak memuat RUU iklim sebagai butir tersendiri**, sementara perubahan UU 32/2009 tercantum ([Kompas](https://nasional.kompas.com/read/2026/11/25/20154251/ini-daftar-62-ruu-prolegnas-prioritas-tahun-2027)). Bila materi iklim dilebur ke revisi UU PPLH, letak norma iklim dalam tangga peraturan akan berbeda dari gambaran sub-bab 6.3.
+8. **Pajak karbon ditunda, bukan dibatalkan** (pernyataan Kementerian Keuangan, 24 September 2026, [Kontan](https://nasional.kontan.co.id/news/kemenkeu-tegaskan-pajak-karbon-hanya-ditunda-bukan-dibatalkan)). Karena itu pemicu pajak dalam Pasal 63 ayat (3) Perpres 110/2025 belum bekerja dalam praktik.
+9. **Penegakan hukum berbasis tanggung jawab mutlak.** KLH menggugat enam perusahaan sebesar Rp4,84 triliun terkait banjir di Sumatera Utara ([Kompas](https://lestari.kompas.com/read/2026/01/15/210513286/klh-gugat-6-perusahaan-rp-48-triliun-terkait-banjir-sumatera-utara)). Gugatan ini relevan dengan kesenjangan keempat (penegakan hukum) di sub-bab 6.1, walaupun perkaranya belum diputus.
+10. **Draf final RUU PPIB diterima Komisi XII DPR pada 6 Oktober 2026** (26 bab, 157 pasal) dan menunggu kajian internal komisi sebelum Rapat Paripurna ([MPR RI](https://mpr.go.id/berita/eddy-soeparno-ruu-ppib-kebijakan-krisis-iklim)). Butir ini dan butir 7 belum tentu bertentangan: rancangan dapat menjadi usul inisiatif DPR tanpa tercantum sebagai butir tersendiri dalam daftar yang diberitakan, tetapi statusnya perlu dicek ulang setiap semester.
 
 ---
 
@@ -498,6 +572,14 @@ Pada tahun 2024, pemerintah daerah Provinsi X menerbitkan izin usaha pertambanga
 > [!note] **Petunjuk Diskusi**
 > Kasus ini dapat didiskusikan dalam format *moot court* (60-90 menit). Bagi kelas menjadi penggugat (LSM), tergugat (pemerintah daerah), tergugat II intervensi (perusahaan tambang), dan majelis hakim.
 
+**Pembanding nyata (2025-2026): gugatan atas RUKN.** Kasus Provinsi X adalah kasus rekaan. Pembanding nyatanya adalah gugatan WALHI dan Trend Asia terhadap Menteri ESDM atas Rencana Umum Ketenagalistrikan Nasional (RUKN) 2025-2060, perkara 327/G/LH/2025/PTUN.JKT. Para penggugat mendalilkan cacat prosedur dan substansi, antara lain bahwa RUKN diterbitkan tanpa kebijakan energi nasional yang sah, serta pelanggaran hak atas kesehatan dan lingkungan hidup. Pada 5 Mei 2026 PTUN Jakarta menerima eksepsi Menteri dan menyatakan gugatan tidak dapat diterima, karena RUKN dianggap bukan objek sengketa tata usaha negara.[^59] Perkara itu gugur pada syarat formil, bukan karena dalilnya ditolak. Pelajarannya bagi Provinsi X: sebelum berdebat tentang NDC, penggugat harus memastikan bahwa yang digugat memang keputusan yang dapat diuji di PTUN. Izin usaha pertambangan adalah keputusan konkret dan individual, sehingga jalurnya lebih terbuka daripada dokumen perencanaan.
+
+5. **Analisis tambahan:** Bandingkan objek gugatan dalam kasus Provinsi X (IUP) dengan objek gugatan RUKN. Mengapa yang pertama lebih mungkin lolos syarat formil di PTUN?
+
+[^59]: Climate Litigation Database (Sabin Center), '[WALHI and Trend Asia v Minister of Energy and Mineral Resources of the Republic of Indonesia](https://www.climatecasechart.com/document/walhi-and-trend-asia-v-minister-of-energy-and-mineral-resources-of-the-republic-of-indonesia-lawsuit-against-the-national-electricity-plan_7d34)' (diakses Desember 2026).
+
+[^60]: MPR RI, '[Eddy Soeparno: Saatnya Indonesia Punya One-Stop Center Kebijakan Krisis Iklim](https://mpr.go.id/berita/eddy-soeparno-ruu-ppib-kebijakan-krisis-iklim)' (16 Oktober 2026).
+
 ---
 
 ## D. PENUTUP
@@ -510,11 +592,11 @@ Pada bab ini, kita telah mempelajari:
 
 - **Ratifikasi:** Indonesia telah meratifikasi UNFCCC, Protokol Kyoto, dan Persetujuan Paris melalui undang-undang.
 
-- **Regulasi Nasional:** UU PPLH dan berbagai Perpres/PP mengatur implementasi kebijakan iklim, meskipun belum ada UU khusus iklim.
+- **Regulasi Nasional:** UU PPLH dan berbagai Perpres/PP mengatur implementasi kebijakan iklim, dengan Perpres 110/2025 sebagai simpul utama sejak Oktober 2025. UU khusus iklim masih berupa rancangan yang harmonisasinya ditunda.
 
 - **NDC:** Komitmen Indonesia mencakup target mitigasi 31,89%/43,20% dan adaptasi melalui empat klaster ketahanan.
 
-- **Kelembagaan:** KLHK sebagai koordinator, dengan berbagai kementerian sektoral dan pemerintah daerah berperan dalam implementasi.
+- **Kelembagaan:** KLH/BPLH mengoordinasikan NDC dan registri karbon, Kementerian Kehutanan menangani sektor hutan, dengan berbagai kementerian sektoral dan pemerintah daerah berperan dalam implementasi.
 
 - **Tantangan:** Fragmentasi regulasi, inkonsistensi kebijakan, dan penegakan lemah menjadi kesenjangan utama.
 
@@ -522,7 +604,7 @@ Pada bab ini, kita telah mempelajari:
 graph TB
     A[UUD 1945] --> B[UU Ratifikasi]
     B --> C[UU PPLH]
-    C --> D[Perpres NEK]
+    C --> D[Perpres 110/2025]
     D --> E[NDC Indonesia]
     E --> F[Implementasi Sektoral]
     E --> G[Implementasi Daerah]
@@ -544,6 +626,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari satu peraturan daerah terkait iklim dan evaluasi kesesuaiannya dengan kebijakan nasional!
 
+6. Jelaskan dengan contoh hitungan bagaimana Pasal 63 Perpres 110/2025 bekerja bagi sebuah pabrik yang emisinya melampaui Batas Atas Emisi GRK. Apa yang terjadi selama pajak karbon belum dijalankan?
+
+7. Rancangan undang-undang iklim yang dibahas di kelas memuat kewajiban untuk tidak menimbulkan maladaptasi, tetapi tanpa sanksi. Rumuskan satu pasal sanksi yang menurut Anda layak, lalu jelaskan siapa yang dapat menggugat berdasarkan pasal itu.
+
 ---
 
 ### 3. Tes Formatif
@@ -562,7 +648,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
    - a. UU No. 6 Tahun 1994
    - b. UU No. 17 Tahun 2004
    - c. UU No. 16 Tahun 2016
-   - d. Perpres No. 98 Tahun 2021
+   - d. Perpres No. 110 Tahun 2025
 
 3. Sektor yang menyumbang kontribusi terbesar dalam NDC Indonesia adalah:
    - a. Energi
@@ -576,10 +662,10 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
    - c. 41%
    - d. 43,20%
 
-5. Kementerian yang menjadi koordinator aksi iklim nasional adalah:
+5. Kementerian yang menerbitkan peraturan pelaksana NDC dan registri unit karbon pada 2026 adalah:
    - a. Bappenas
    - b. Kemenkeu
-   - c. KLHK
+   - c. KLH/BPLH
    - d. Sekretariat Negara
 
 **Benar atau Salah:**
@@ -598,7 +684,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-b, 4-b, 5-c, 6-S, 7-S, 8-B, 9-B, 10-S
 
@@ -618,6 +704,9 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 | RAD-GRK | *Regional Action Plan for GHG Reduction* | Rencana Aksi Daerah Pengurangan Emisi |
 | FOLU | *Forestry and Other Land Use* | Kehutanan dan Penggunaan Lahan Lainnya |
 | NEK | *Carbon Economic Value* | Nilai Ekonomi Karbon |
+| Alokasi Karbon | *Carbon allocation* | Jumlah emisi CO2e yang diizinkan dalam periode tertentu sesuai kapasitas nasional (Perpres 110/2025) |
+| SRUK | *Carbon Unit Registry System* | Sistem Registri Unit Karbon, registri unit karbon yang diperdagangkan |
+| Maladaptasi | *Maladaptation* | Tindakan yang meningkatkan kerentanan pihak lain atau memindahkan risiko |
 
 ---
 
@@ -625,28 +714,37 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 **Sumber Primer:**
 - UUD Negara Republik Indonesia Tahun 1945
-- UU No. 32 Tahun 2009 tentang PPLH [[03-Peraturan-Indonesia_UU_32_2009_PPLH]]
-- Perpres No. 98 Tahun 2021 tentang NEK [[03-Peraturan-Indonesia_Perpres_98_2021_NEK]]
-- Enhanced NDC Indonesia, 2022 [[03-Peraturan-Indonesia_NDC_Indonesia]]
+- UU No. 32 Tahun 2009 tentang PPLH [UU 32/2009 tentang PPLH](https://peraturan.go.id/id/uu-no-32-tahun-2009)
+- [Perpres No. 110 Tahun 2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen NEK dan Pengendalian Emisi GRK Nasional (mencabut Perpres 98/2021)
+- [PP No. 40 Tahun 2025](https://peraturan.go.id/id/pp-no-40-tahun-2025) tentang Kebijakan Energi Nasional
+- [Permen LH/BPLH No. 7 Tahun 2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) tentang Penyelenggaraan NDC
+- [Permen LH/BPLH No. 10 Tahun 2026](https://peraturan.bpk.go.id/Details/353184/permen-lhbplh-no-10-tahun-2026) tentang Sistem Registri Unit Karbon
+- Enhanced NDC Indonesia, 2022 [NDC Indonesia](https://unfccc.int/NDCREG)
 
 **Sumber Sekunder:**
 - KLHK. (2022). *Laporan Inventarisasi GRK Nasional*.
 - Bappenas. (2020). *Peta Jalan NDC Menuju LTS-LCCR 2050*.
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Bank Dunia. (2023). [Indonesia Country Climate and Development Report](https://www.worldbank.org/en/country/indonesia/publication/indonesia-country-climate-and-development-report). Menunjukkan bahwa lebih dari separuh target Enhanced NDC bertumpu pada sektor FOLU dan bahwa larangan PLTU dalam Perpres 112/2022 disertai pengecualian yang luas.
+- MPR RI. (2026). [Eddy Soeparno: Saatnya Indonesia Punya One-Stop Center Kebijakan Krisis Iklim](https://mpr.go.id/berita/eddy-soeparno-ruu-ppib-kebijakan-krisis-iklim). Sumber publik tentang status draf RUU PPIB dan argumen fragmentasi kelembagaan yang mendasarinya.
+- Tan, F. (2025). [New Standards in Government Framework Litigation](https://verfassungsblog.de/new-standards-in-government-framework-litigation/). Verfassungsblog. Menjelaskan bagaimana pengadilan nasional mulai memakai pendapat nasihat ICJ sebagai tolok ukur untuk menilai kecukupan kerangka iklim pemerintah, termasuk gugatan pemuda di Indonesia.
 
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[03-Peraturan-Indonesia_NDC_Indonesia]] - NDC Indonesia
-- [[03-Peraturan-Indonesia_UU_32_2009_PPLH]] - UU PPLH
-- [[03-Peraturan-Indonesia_Perpres_98_2021_NEK]] - Perpres NEK
-- [[01-Traktat_Paris_Agreement_2015]] - Persetujuan Paris
+- [NDC Indonesia](https://unfccc.int/NDCREG) - NDC Indonesia
+- [UU 32/2009 tentang PPLH](https://peraturan.go.id/id/uu-no-32-tahun-2009) - UU PPLH
+- [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) - Perpres NEK yang berlaku
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Persetujuan Paris
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|BAB 6: Pendanaan dan Mekanisme Iklim]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-08-Nilai-Ekonomi-Karbon_BAB-08|BAB 8: Nilai Ekonomi Karbon dan Bursa Karbon]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6: Pendanaan dan Mekanisme Iklim]]
+- → [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8: Nilai Ekonomi Karbon dan Bursa Karbon]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 

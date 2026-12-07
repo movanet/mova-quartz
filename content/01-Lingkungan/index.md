@@ -32,6 +32,7 @@ Hukum Lingkungan adalah **mata kuliah fondasi** dalam klaster hukum lingkungan d
 Mulai dengan memahami tujuan dan susunan mata kuliah:
 
 - [[01-Lingkungan/Tinjauan-Mata-Kuliah|Tinjauan Mata Kuliah]] — identitas mata kuliah, capaian pembelajaran, Sub-CPMK per bab, peta konsep, cara belajar, dan penilaian
+- [[01-Lingkungan/Kabar-Terbaru-2026|Kabar Terbaru 2026]] — perkembangan hukum lingkungan per Desember 2026 (peraturan, putusan, traktat), masing-masing dengan tautan sumber dan bab terkait
 
 ---
 

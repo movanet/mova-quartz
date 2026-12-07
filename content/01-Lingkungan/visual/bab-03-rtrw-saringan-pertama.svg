@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 742" width="960" height="742" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">RTRW sebagai saringan pertama</title>
+<desc id="d">Bagan alur: rencana usaha diuji terhadap RTRW dan RDTR melalui KKPR. Bila tidak sesuai, proses berhenti sebelum penapisan dan formulir UKL-UPL dikembalikan. Bila sesuai, kegiatan masuk penapisan AMDAL, UKL-UPL, atau SPPL. Catatan bawah: pengecualian AMDAL untuk RDTR ber-KLHS dan jangka waktu RTRW 20 tahun dengan peninjauan lima tahunan.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="742" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">RTRW sebagai saringan pertama</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Sebelum orang bertanya apakah sebuah kegiatan wajib AMDAL, pertanyaan yang lebih dulu harus dijawab adalah apakah lokasinya boleh</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">dipakai untuk kegiatan itu menurut rencana tata ruang.</text>
+<rect x="300" y="112" width="360" height="79" rx="6" class="box"/>
+<text x="480.0" y="143" class="ink" font-size="14" font-weight="600" text-anchor="middle">Rencana usaha dan/atau kegiatan</text>
+<text x="480.0" y="160" class="ink" font-size="12.5" font-weight="400" text-anchor="middle">Jenis, skala, dan lokasi yang diusulkan</text>
+<text x="480.0" y="177" class="ink" font-size="12.5" font-weight="400" text-anchor="middle">pemrakarsa</text>
+<path d="M480 191 L480 221" class="ln" marker-end="url(#h)"/>
+<rect x="300" y="223" width="360" height="111" rx="6" class="acc"/>
+<text x="480.0" y="250" class="mut" font-size="11" font-weight="600" text-anchor="middle">SARINGAN PERTAMA</text>
+<text x="480.0" y="269" class="acct" font-size="14" font-weight="600" text-anchor="middle">Uji lokasi terhadap RTRW dan RDTR</text>
+<text x="480.0" y="286" class="ink" font-size="12.5" font-weight="400" text-anchor="middle">Melalui konfirmasi atau persetujuan KKPR,</text>
+<text x="480.0" y="303" class="ink" font-size="12.5" font-weight="400" text-anchor="middle">persyaratan dasar pertama di OSS (PP 28/2025</text>
+<text x="480.0" y="320" class="ink" font-size="12.5" font-weight="400" text-anchor="middle">Pasal 8 dan Pasal 12)</text>
+<path d="M480 334 L480 358" class="ln" marker-end="url(#h)"/>
+<polygon points="480,359.0 595.0,404 480,449.0 365.0,404" class="box"/>
+<text x="480" y="399" class="ink" font-size="13" font-weight="600" text-anchor="middle">Sesuai</text>
+<text x="480" y="417" class="ink" font-size="13" font-weight="400" text-anchor="middle">tata ruang?</text>
+<rect x="32" y="334" width="268" height="215" rx="6" class="plain"/>
+<text x="48" y="365" class="ink" font-size="14" font-weight="600" text-anchor="start">Berhenti sebelum penapisan</text>
+<circle cx="51" cy="381.5" r="2.2" class="mut"/>
+<text x="62" y="382" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UKL-UPL: formulir tidak dapat</text>
+<text x="62" y="399" class="ink" font-size="12.5" font-weight="400" text-anchor="start">diperiksa dan dikembalikan (PP</text>
+<text x="62" y="416" class="ink" font-size="12.5" font-weight="400" text-anchor="start">22/2021 Pasal 52)</text>
+<circle cx="51" cy="432.5" r="2.2" class="mut"/>
+<text x="62" y="433" class="ink" font-size="12.5" font-weight="400" text-anchor="start">AMDAL: kesesuaian dengan rencana</text>
+<text x="62" y="450" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tata ruang adalah kriteria</text>
+<text x="62" y="467" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kelayakan pertama (PP 22/2021</text>
+<text x="62" y="484" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 47 ayat 1 huruf a)</text>
+<circle cx="51" cy="500.5" r="2.2" class="mut"/>
+<text x="62" y="501" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dokumen lingkungan yang rapi</text>
+<text x="62" y="518" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tidak dapat menyelamatkan lokasi</text>
+<text x="62" y="535" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang salah</text>
+<path d="M365 404 L302 404" class="ln" marker-end="url(#h)"/>
+<text x="333" y="396" class="mut" font-size="11.5" font-weight="600" text-anchor="middle">Tidak</text>
+<rect x="660" y="334" width="268" height="113" rx="6" class="box"/>
+<text x="676" y="365" class="ink" font-size="14" font-weight="600" text-anchor="start">Penapisan dampak</text>
+<circle cx="679" cy="381.5" r="2.2" class="mut"/>
+<text x="690" y="382" class="ink" font-size="12.5" font-weight="400" text-anchor="start">AMDAL, UKL-UPL, atau SPPL menurut</text>
+<text x="690" y="399" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jenis dan skala kegiatan</text>
+<circle cx="679" cy="415.5" r="2.2" class="mut"/>
+<text x="690" y="416" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Lalu persetujuan lingkungan dan</text>
+<text x="690" y="433" class="ink" font-size="12.5" font-weight="400" text-anchor="start">perizinan berusaha</text>
+<path d="M595 404 L658 404" class="lna" marker-end="url(#ha)"/>
+<text x="627" y="396" class="acct" font-size="11.5" font-weight="600" text-anchor="middle">Ya</text>
+<rect x="32" y="585" width="896" height="109" rx="6" class="plain"/>
+<text x="48" y="612" class="mut" font-size="11" font-weight="600" text-anchor="start">DUA HAL YANG MENENTUKAN SARINGAN INI</text>
+<circle cx="51" cy="628.5" r="2.2" class="mut"/>
+<text x="62" y="629" class="ink" font-size="12.5" font-weight="400" text-anchor="start">RDTR yang disusun dengan KLHS komprehensif membuka jalan pintas: kegiatan di kabupaten/kota itu dikecualikan dari wajib AMDAL</text>
+<text x="62" y="646" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan cukup UKL-UPL atau SPPL (PP 22/2021 Pasal 10 ayat 1 huruf a dan Pasal 11 ayat 1).</text>
+<circle cx="51" cy="662.5" r="2.2" class="mut"/>
+<text x="62" y="663" class="ink" font-size="12.5" font-weight="400" text-anchor="start">RTRW kabupaten/kota berlaku 20 tahun dan ditinjau kembali satu kali dalam lima tahun, atau lebih sering bila terjadi perubahan</text>
+<text x="62" y="680" class="ink" font-size="12.5" font-weight="400" text-anchor="start">lingkungan strategis seperti bencana besar (UU 26/2007 Pasal 26 sebagaimana diubah UU 6/2023).</text>
+<text x="32" y="722" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: UU 26/2007 jo. UU 6/2023; PP 22/2021; PP 28/2025. Diolah untuk BAB 3 bagian 4.3.</text>
+</svg>

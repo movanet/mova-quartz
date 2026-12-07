@@ -163,4 +163,4 @@ tags:
 
 ---
 
-*Indeks ini dibuat berdasarkan hasil canvassing regulationvault pada 2026-01-07*
+*Indeks ini disusun pada 7 Januari 2026.*

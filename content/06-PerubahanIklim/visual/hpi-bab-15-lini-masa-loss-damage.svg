@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 588" width="960" height="588" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Dari Warsawa ke FRLD: tiga dekade loss and damage</title>
+<desc id="d">Tujuh tonggak di atas garis waktu: usulan AOSIS 1991, WIM 2013, Pasal 8 Paris 2015, Santiago Network 2019, COP27 2022, COP28 2023, dan hibah FRLD untuk Nepal 2026. Di bawahnya tiga perkembangan di luar perundingan: Advisory Opinion ICJ Juli 2025, gugatan Pulau Pari terhadap Holcim diterima Desember 2025, dan resolusi Majelis Umum A/80/L.65 Mei 2026.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="588" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Dari Warsawa ke FRLD: tiga dekade loss and damage</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Di dalam rezim, loss and damage bergerak dari usulan asuransi ke dana yang mulai membayar. Di luar perundingan, pengadilan dan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">Majelis Umum mulai menguji soal tanggung jawab.</text>
+<text x="32" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">DI DALAM REZIM UNFCCC</text>
+<line x1="32" y1="356" x2="928" y2="356" class="axis"/>
+<path d="M900 356 L928 356" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="124" width="116" height="200" rx="6" class="box"/>
+<text x="48" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">1991</text>
+<text x="48" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">Usulan</text>
+<text x="48" y="189" class="ink" font-size="14" font-weight="600" text-anchor="start">AOSIS</text>
+<text x="48" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mekanisme</text>
+<text x="48" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">asuransi</text>
+<text x="48" y="240" class="ink" font-size="12.5" font-weight="400" text-anchor="start">internasional</text>
+<text x="48" y="257" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bagi negara</text>
+<text x="48" y="274" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pulau kecil.</text>
+<path d="M90.0 324 L90.0 356" class="ln"/>
+<circle cx="90" cy="356" r="4" class="ink"/>
+<rect x="160" y="124" width="116" height="200" rx="6" class="box"/>
+<text x="176" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2013</text>
+<text x="176" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">WIM</text>
+<text x="176" y="189" class="ink" font-size="14" font-weight="600" text-anchor="start">(COP19)</text>
+<text x="176" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Warsaw</text>
+<text x="176" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">International</text>
+<text x="176" y="240" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mechanism</text>
+<text x="176" y="257" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dibentuk.</text>
+<path d="M218.0 324 L218.0 356" class="ln"/>
+<circle cx="218" cy="356" r="4" class="ink"/>
+<rect x="288" y="124" width="116" height="200" rx="6" class="box"/>
+<text x="304" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2015</text>
+<text x="304" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">Pasal 8</text>
+<text x="304" y="189" class="ink" font-size="14" font-weight="600" text-anchor="start">Paris</text>
+<text x="304" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">L&amp;D diakui;</text>
+<text x="304" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">paragraf 51</text>
+<text x="304" y="240" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menolak</text>
+<text x="304" y="257" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dasar</text>
+<text x="304" y="274" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tanggung</text>
+<text x="304" y="291" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jawab dan</text>
+<text x="304" y="308" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kompensasi.</text>
+<path d="M346.0 324 L346.0 356" class="ln"/>
+<circle cx="346" cy="356" r="4" class="ink"/>
+<rect x="416" y="124" width="116" height="200" rx="6" class="box"/>
+<text x="432" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2019</text>
+<text x="432" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">Santiago</text>
+<text x="432" y="189" class="ink" font-size="14" font-weight="600" text-anchor="start">Network</text>
+<text x="432" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dukungan</text>
+<text x="432" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">teknis</text>
+<text x="432" y="240" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(COP25).</text>
+<path d="M474.0 324 L474.0 356" class="ln"/>
+<circle cx="474" cy="356" r="4" class="ink"/>
+<rect x="544" y="124" width="116" height="200" rx="6" class="acc"/>
+<text x="560" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2022</text>
+<text x="560" y="170" class="acct" font-size="14" font-weight="600" text-anchor="start">COP27</text>
+<text x="560" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dana khusus</text>
+<text x="560" y="204" class="ink" font-size="12.5" font-weight="400" text-anchor="start">L&amp;D</text>
+<text x="560" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">disepakati</text>
+<text x="560" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">di Sharm</text>
+<text x="560" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">el-Sheikh.</text>
+<path d="M602.0 324 L602.0 356" class="lna"/>
+<circle cx="602" cy="356" r="4" class="accsolid"/>
+<rect x="672" y="124" width="116" height="200" rx="6" class="box"/>
+<text x="688" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2023</text>
+<text x="688" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">COP28</text>
+<text x="688" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dana mulai</text>
+<text x="688" y="204" class="ink" font-size="12.5" font-weight="400" text-anchor="start">beroperasi;</text>
+<text x="688" y="221" class="ink" font-size="12.5" font-weight="400" text-anchor="start">janji awal</text>
+<text x="688" y="238" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sekitar USD</text>
+<text x="688" y="255" class="ink" font-size="12.5" font-weight="400" text-anchor="start">700 juta.</text>
+<path d="M730.0 324 L730.0 356" class="ln"/>
+<circle cx="730" cy="356" r="4" class="ink"/>
+<rect x="800" y="124" width="116" height="200" rx="6" class="acc"/>
+<text x="816" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">2026</text>
+<text x="816" y="170" class="acct" font-size="14" font-weight="600" text-anchor="start">FRLD</text>
+<text x="816" y="189" class="acct" font-size="14" font-weight="600" text-anchor="start">membayar</text>
+<text x="816" y="206" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Oktober:</text>
+<text x="816" y="223" class="ink" font-size="12.5" font-weight="400" text-anchor="start">hibah USD 20</text>
+<text x="816" y="240" class="ink" font-size="12.5" font-weight="400" text-anchor="start">juta untuk</text>
+<text x="816" y="257" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Nepal.</text>
+<path d="M858.0 324 L858.0 356" class="lna"/>
+<circle cx="858" cy="356" r="4" class="accsolid"/>
+<text x="32" y="392" class="mut" font-size="11.5" font-weight="600" text-anchor="start">DI LUAR PERUNDINGAN (2025-2026)</text>
+<rect x="32" y="404" width="288" height="112" rx="6" class="plain"/>
+<text x="48" y="431" class="mut" font-size="11" font-weight="600" text-anchor="start">Juli 2025</text>
+<text x="48" y="450" class="ink" font-size="14" font-weight="600" text-anchor="start">Advisory Opinion ICJ</text>
+<text x="48" y="467" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kewajiban due diligence negara;</text>
+<text x="48" y="484" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pelanggaran dapat menimbulkan tanggung</text>
+<text x="48" y="501" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jawab negara.</text>
+<rect x="336" y="404" width="288" height="112" rx="6" class="plain"/>
+<text x="352" y="431" class="mut" font-size="11" font-weight="600" text-anchor="start">Desember 2025</text>
+<text x="352" y="450" class="ink" font-size="14" font-weight="600" text-anchor="start">Pulau Pari v. Holcim</text>
+<text x="352" y="467" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pengadilan Kanton Zug menerima gugatan</text>
+<text x="352" y="484" class="ink" font-size="12.5" font-weight="400" text-anchor="start">empat warga untuk diperiksa.</text>
+<rect x="640" y="404" width="288" height="112" rx="6" class="plain"/>
+<text x="656" y="431" class="mut" font-size="11" font-weight="600" text-anchor="start">Mei 2026</text>
+<text x="656" y="450" class="ink" font-size="14" font-weight="600" text-anchor="start">Majelis Umum PBB</text>
+<text x="656" y="467" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Resolusi A/80/L.65 mendukung pendapat</text>
+<text x="656" y="484" class="ink" font-size="12.5" font-weight="400" text-anchor="start">ICJ: 141 setuju, 8 menolak, 28</text>
+<text x="656" y="501" class="ink" font-size="12.5" font-weight="400" text-anchor="start">abstain.</text>
+<text x="32" y="544" class="mut" font-size="11" font-weight="400" text-anchor="start">Jarak antarkolom tidak menurut skala waktu.</text>
+<text x="32" y="568" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 15 bagian 1 sampai 4 dan 7; Republica (FRLD, Oktober 2026); ECCHR (Holcim); EJIL:Talk dan Al Jazeera (A/80/L.65).</text>
+</svg>

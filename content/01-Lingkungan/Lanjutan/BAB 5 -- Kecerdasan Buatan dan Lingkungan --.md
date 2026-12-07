@@ -40,6 +40,7 @@ Setelah menyelesaikan bab ini, mahasiswa mampu:
 ### 2. Indikator Pencapaian
 
 - [ ] Dapat menjelaskan mengapa angka 0,24 Wh (Google) dan 0,42 Wh (tolok ukur independen) tidak dapat dibandingkan begitu saja.
+- [ ] Dapat membedakan pengambilan dan konsumsi air pusat data, serta air lingkup 1 dan lingkup 2, dan menjelaskan akibatnya bagi izin penggunaan sumber daya air.
 - [ ] Dapat membedakan air yang diambil (*withdrawal*) dari air yang dikonsumsi (*consumption*), serta lingkup 1, 2, dan 3 dalam akuntansi air.
 - [ ] Dapat menunjukkan pasal EED dan Delegated Regulation 2024/1364 yang mewajibkan pelaporan, dan pasal yang membatasi publikasinya menjadi agregat.
 - [ ] Dapat menjelaskan ambang AMDAL pusat data menurut Permen LHK 4/2021 dan celah klasifikasi dalam PP 33/2023.
@@ -47,7 +48,7 @@ Setelah menyelesaikan bab ini, mahasiswa mampu:
 
 ### 3. Deskripsi Singkat
 
-Pada Mei 2025 Google mengumumkan bahwa satu *prompt* teks median ke asisten Gemini memakai 0,24 Wh listrik dan 0,26 mL air, kira-kira lima tetes. Beberapa bulan sebelumnya, sebuah tolok ukur akademik menghitung 0,42 Wh untuk satu kueri pendek ke GPT-4o. Dua tahun sebelumnya, sebuah makalah yang banyak dikutip menyebut GPT-3 "meminum" satu botol air 500 mL untuk setiap 10 sampai 50 jawaban. Ketiga angka itu tidak saling membantah, dan tidak pula saling menguatkan. Masing-masing menghitung hal yang berbeda.
+Pada Agustus 2025 Google mengumumkan bahwa, menurut pengukuran atas data Mei 2025, satu *prompt* teks median ke asisten Gemini memakai 0,24 Wh listrik dan 0,26 mL air, kira-kira lima tetes ([Google Cloud, Agustus 2025](https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference)). Beberapa bulan sebelumnya, sebuah tolok ukur akademik menghitung 0,42 Wh untuk satu kueri pendek ke GPT-4o. Dua tahun sebelumnya, sebuah makalah yang banyak dikutip menyebut GPT-3 "meminum" satu botol air 500 mL untuk setiap 10 sampai 50 jawaban. Ketiga angka itu tidak saling membantah, dan tidak pula saling menguatkan. Masing-masing menghitung hal yang berbeda.
 
 Bagi sarjana hukum, pertanyaannya bukan angka mana yang benar, melainkan siapa yang menetapkan cara menghitung, siapa yang wajib melapor, siapa yang boleh membaca laporannya, dan apa akibatnya bila angka itu buruk. Uni Eropa mewajibkan pelaporan tetapi menerbitkan data agregat. EU AI Act hanya meminta energi yang "known or estimated". Indonesia menyaring pusat data menurut luas lahan. Singapura mengaitkan alokasi kapasitas dengan efisiensi energi, tetapi tidak dengan air.
 
@@ -66,6 +67,10 @@ Dimensi emisi gas rumah kaca dari pusat data dibahas dalam mata kuliah [[06-Peru
 #### 1.1 Angka makro
 
 Titik tolak yang paling dapat dipertanggungjawabkan adalah Badan Energi Internasional (IEA). Dalam bab [*Energy demand from AI*](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai), IEA memperkirakan konsumsi listrik pusat data dunia sekitar 415 TWh pada 2024, atau sekitar 1,5% dari konsumsi listrik global. Dalam skenario dasarnya, angka itu naik hampir dua kali lipat menjadi sekitar 945 TWh pada 2030. Pendorongnya adalah server terakselerasi, yaitu server dengan cip khusus untuk AI, yang konsumsinya diperkirakan tumbuh sekitar 30% per tahun, dibandingkan sekitar 9% untuk server konvensional. IEA juga memperkirakan permintaan listrik pusat data di Asia Tenggara lebih dari dua kali lipat pada 2030.
+
+Angka itu sudah diperbarui. Dalam [*Key Questions on Energy and AI*](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), IEA mencatat konsumsi listrik pusat data dunia sekitar 485 TWh pada 2025 dan memproyeksikan sekitar 950 TWh pada 2030, kira-kira 3% permintaan listrik global. Konsumsi pusat data yang berfokus pada AI tumbuh sekitar 50% pada 2025 saja. Pembaruan ini tidak mengubah orde besaran proyeksi 2030, tetapi menunjukkan bahwa porsi AI di dalamnya tumbuh lebih cepat daripada pusat data pada umumnya.
+
+Mengapa pusat data disebut "haus"? Server mengubah hampir seluruh listriknya menjadi panas, dan panas itu harus dibuang. Banyak fasilitas memakai menara pendingin yang menguapkan air; air yang menguap itulah yang disebut **konsumsi**, sedangkan seluruh air yang diambil dari sumber disebut **pengambilan**. Selain air di lokasi (lingkup 1), pembangkit listrik yang memasok pusat data juga memakai air pendingin (lingkup 2), dan pembuatan cip memakai air ultra-murni (lingkup 3). Ketiga lingkup itu muncul lagi di setiap perdebatan angka di bawah, dan setiap instrumen hukum yang dibahas bab ini memilih salah satunya, sadar atau tidak.
 
 Menurut IEA, pendinginan menyerap antara 7% (fasilitas hyperscale yang efisien) sampai lebih dari 30% (fasilitas enterprise yang kurang efisien) listrik pusat data. Rentang ini menjelaskan mengapa dua pusat data yang sama besarnya dapat memiliki beban lingkungan yang sangat berbeda.
 
@@ -163,6 +168,12 @@ Masalahnya ada pada ukuran pemicunya. Pusat data modern cenderung padat daya: pu
 
 Pengajar menyimpulkan bahwa pusat data di Indonesia tertangkap secara yurisdiksi, tetapi disaring dengan proksi yang tidak mengikuti beban lingkungannya. Kesimpulan ini dibatasi pada teks peraturan. Dalam korpus riset untuk bab ini tidak ditemukan satu pun dokumen AMDAL, UKL-UPL, atau SPPL pusat data yang dipublikasikan. "Tertangkap di atas kertas" belum sama dengan "diperiksa dalam praktik".
 
+> [!example] Dari ruang kelas: Restoran padang, hotel, dan pusat data
+> Di kelas S1, cara menyaring kegiatan diajarkan dengan pertanyaan: dari mana Anda tahu sebuah proyek wajib AMDAL atau tidak? Jawabannya bukan perasaan tentang besar kecilnya proyek, melainkan daftar dalam peraturan perizinan berusaha berbasis risiko. Tolok ukur kasarnya mudah diingat: rumah makan cukup SPPL, penginapan kecil paling jauh UKL-UPL, hotel besar AMDAL. Logika itu bekerja untuk kegiatan yang dampaknya sebanding dengan ukuran fisiknya. Pusat data mematahkannya. Bangunan yang luasnya setara gudang dapat menyerap listrik sebanyak sebuah kota kecil dan menguapkan air pendingin setiap hari. Bila daftar penyaringan tetap memakai luas lahan dan bangunan, pusat data padat daya akan tersaring seperti gudang, bukan seperti pembangkit. Latihan yang berguna bagi mahasiswa S2: ambil logika penyaringan yang dipelajari di S1, lalu cari kegiatan baru yang lolos dari logika itu. Pusat data adalah contoh paling jelas, tetapi bukan satu-satunya.
+
+> [!question]- Pertanyaan dari kelas: Bila persetujuan lingkungan cukup tercantum dalam NIB, apakah pemeriksaannya hanya di atas kertas?
+> Risiko itu nyata, tetapi hukumnya tidak menghendaki demikian. Dalam perizinan berbasis risiko, kegiatan berisiko menengah tinggi dan tinggi tetap memerlukan dokumen lingkungan (UKL-UPL atau AMDAL) yang dinilai sebelum persetujuan lingkungan terbit; NIB adalah identitas usaha, bukan pengganti penilaian itu. Masalahnya ada pada dua titik. Pertama, pemicunya: bila pusat data hanya wajib UKL-UPL atau SPPL karena luasnya kecil (Subbab 4.2), penilaiannya memang tipis sejak awal. Kedua, pengawasan sesudah izin: pemeriksaan lapangan bergantung pada kapasitas pengawas, dan dokumen lingkungan pusat data tidak ditemukan dipublikasikan, sehingga publik tidak dapat ikut memeriksa. Jalur hukumnya ada: persetujuan lingkungan dapat diuji di PTUN, dan pejabat yang menerbitkan persetujuan tanpa AMDAL atau UKL-UPL yang diwajibkan dapat dipidana menurut Pasal 111 UU 32/2009 sebagaimana diubah UU 6/2023. Yang kurang adalah data untuk membuktikannya.
+
 #### 4.3 PP 33/2023: celah klasifikasi
 
 [PP 33/2023 tentang Konservasi Energi](https://peraturan.go.id/id/pp-no-33-tahun-2023), yang mencabut [PP 70/2009](https://peraturan.go.id/id/pp-no-70-tahun-2009), mewajibkan manajemen energi dan pelaporan tahunan bagi pengguna energi di tiga sektor. Sektor transportasi dan industri wajib bila konsumsinya 4.000 TOE (setara ton minyak) per tahun atau lebih (Pasal 31 dan 32). Sektor bangunan gedung wajib bila konsumsinya 500 TOE per tahun atau lebih (Pasal 34), yang menurut Penjelasan setara dengan sekitar 5,8 GWh listrik per tahun atau luas 20.000 m². Pelanggaran dikenai disinsentif berupa peringatan tertulis, pengumuman di media massa, dan rekomendasi pencabutan insentif (Pasal 51).
@@ -199,6 +210,9 @@ Dari perbandingan ketiga yurisdiksi, pengajar menyusun tiga unsur yang harus had
 
 Tabel ini sintesis pengajar, sejalan dengan tema jalur Lanjutan ini: norma bekerja bila ada **tuas** yang tidak dapat dihindari sasarannya dan **tangan** yang mampu menariknya. EED punya tangan (Komisi dan Pengadilan UE), tetapi tuasnya baru pelaporan. Singapura punya keduanya untuk energi. Indonesia punya yurisdiksi, tetapi belum punya tuas yang terkait dengan beban.
 
+![Tiga kolom beban pusat data, yaitu energi, air, serta lahan dan klaim, masing-masing dengan instrumen di Uni Eropa, Singapura, dan Indonesia, ditutup kotak uji tiga unsur](lnj-bab-05-jejak-ai.svg)
+*Gambar 5.1. Jejak lingkungan AI dan instrumen yang menjangkaunya: hanya energi yang sudah punya tuas yang menggerbangi, dan itu di Singapura.*
+
 ### 6. Greenwashing Klaim "AI Hijau"
 
 #### 6.1 Bentuk klaim
@@ -219,6 +233,19 @@ Instrumen pelengkapnya, Green Claims Directive yang mewajibkan verifikasi klaim 
 
 Di Indonesia, belum ada aturan khusus tentang greenwashing, sebagaimana dicatat [SmartLegal](https://smartlegal.id/galeri-hukum/perlindungan-konsumen/2024/12/04/greenwashing-dan-perlindungan-konsumen-sl/). Dasar yang tersedia adalah Pasal 8 ayat (1) huruf f [UU 8/1999 tentang Perlindungan Konsumen](https://peraturan.go.id/id/uu-no-8-tahun-1999), yang melarang pelaku usaha memperdagangkan barang atau jasa yang tidak sesuai dengan janji dalam label, iklan, atau promosi, sebagaimana diuraikan dalam [panduan SIP Law Firm](https://siplawfirm.id/menghindari-risiko-greenwashing-panduan-korporasi-dalam-membuat-klaim-ramah-lingkungan). POJK 51/2017 mewajibkan laporan keberlanjutan, tetapi tidak melarang klaim. Tanpa metode pengukuran yang ditetapkan, hakim tidak punya ukuran untuk menilai kapan "hemat air" *tidak sesuai dengan janji*. Masalah greenwashing kembali ke masalah Bagian 1: tanpa batas sistem yang ditetapkan hukum, kebohongan dan perbedaan metode sulit dibedakan.
 
+> [!question]- Pertanyaan dari kelas: Apakah laporan keberlanjutan, misalnya dengan standar GRI 303 tentang air, cukup untuk menilai jejak air sebuah perusahaan?
+> Berguna, tetapi tidak cukup. GRI 303 meminta perusahaan mengungkapkan pengambilan, pembuangan, dan konsumsi air, termasuk dari wilayah yang tertekan air, sehingga ia memaksa pembedaan yang dibahas di Subbab 1. Namun ada tiga batas. Pertama, laporan keberlanjutan disusun perusahaan sendiri; jaminan pihak ketiga tidak selalu ada dan cakupannya dipilih perusahaan. Kedua, angkanya biasanya agregat untuk seluruh perusahaan atau negara, bukan per fasilitas, sehingga tidak dapat dipakai untuk menilai satu pusat data di satu wilayah sungai. Ketiga, laporan itu umumnya tidak memuat air lingkup 2 di pembangkit. Laporan keberlanjutan adalah titik awal untuk bertanya, bukan bukti yang menutup pertanyaan. Di Indonesia, standar pengungkapan keberlanjutan berbasis IFRS yang dijadwalkan OJK mulai 2027 akan membuat laporan lebih seragam, tetapi tidak dengan sendirinya mewajibkan data per fasilitas.
+
+### 7. Perkembangan Terkini (per Desember 2026)
+
+1. **Beban energi naik lebih cepat.** IEA mencatat 485 TWh pada 2025 dan memproyeksikan sekitar 950 TWh pada 2030, dengan konsumsi pusat data berfokus AI tumbuh sekitar 50% pada 2025 ([IEA](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary)). Angka 2024 di Subbab 1.1 kini dibaca sebagai titik awal, bukan keadaan terakhir.
+2. **Indonesia: rancangan Perpres pusat data.** Menurut pemberitaan November 2026, rancangan Perpres tentang pusat data mengelompokkan fasilitas menurut beban TI. Kelas A, 3 MW ke atas, harus berada di kawasan ekonomi khusus atau kawasan industri, dengan batas yang dilaporkan PUE 1,3 dan sekitar 2 liter air per kWh ([Bisnis.com](https://teknologi.bisnis.com/read/20261118/84/2022355/data-center-bakal-diatur-berdasarkan-konsumsi-listrik)); asosiasi industri meminta ambang 3 MW dikaji ulang ([Bisnis.com](https://teknologi.bisnis.com/read/20261118/84/2022386/klasifikasi-data-center-berdasarkan-it-load-idpro-minta-batas-3-mw-dikaji)). Ini masih rancangan, bukan hukum positif. Bila terbit dalam bentuk itu, Indonesia untuk pertama kali memiliki pemicu yang mengikuti beban fisik, yaitu unsur (a) dalam tabel Subbab 5, tetapi rujukan ke AMDAL tidak ditemukan dalam pemberitaan.
+3. **Uni Eropa: CADA.** Komisi mengusulkan *Cloud and AI Development Act* pada 3 Juni 2026, yang memadukan insentif perluasan kapasitas pusat data dengan kewajiban energi baru ([Jones Day](https://www.jonesday.com/en/insights/2026/06/eu-data-center-rules-combine-expansion-incentives-with-new-energy-obligations)). Statusnya usulan yang masih dibahas Parlemen dan Dewan. Arah ini menegaskan pola Subbab 2: Uni Eropa memilih memperluas kapasitas sambil memperketat pelaporan, bukan membatasi.
+4. **AI Act: penundaan untuk sistem berisiko tinggi.** Menurut satu ulasan, paket *Digital Omnibus* menunda kewajiban sistem berisiko tinggi Annex III ke 2 Desember 2027 dan sistem Annex I ke 2 Agustus 2028 ([Orrick](https://www.orrick.com/ja-JP/Insights/2026/07/EU-AI-Act-Update-Digital-Omnibus-Finalizes-8-Compliance-Changes)). Dalam sumber yang dibaca tidak ditemukan perubahan atas kewajiban dokumentasi energi model GPAI yang dibahas di Subbab 3.1.
+5. **Amerika Serikat: percepatan federal, pembatasan negara bagian.** Perintah eksekutif Juli 2025 mempercepat perizinan federal infrastruktur pusat data ([White House](https://www.whitehouse.gov/presidential-actions/2025/07/accelerating-federal-permitting-of-data-center-infrastructure/)). Di tingkat negara bagian, satu pelacak mencatat 486 langkah legislatif tentang pusat data pada 2025–2026, dan hanya 42 yang menjadi undang-undang ([Quorum](https://www.quorum.us/policy-pulse/quorum-tracked-486-data-center-measures-in-2025-2026-only-42-became-law/)). Kewajiban pengungkapan air dan energi lahir dari bawah, bukan dari pusat.
+6. **Johor dan Singapura.** Pemerintah negara bagian Johor menyebut pusat data memakai 1,05% pasokan air olahan negara bagian itu ([The Star, 20 November 2026](https://www.thestar.com.my/news/nation/2026/11/20/data-centres-in-johor-use-105-of-treated-water-supply-says-exco)). Singapura membuka putaran kedua alokasi kapasitas pusat data pada 2026 ([Morgan Lewis](https://www.morganlewis.com/pubs/2026/03/singapore-announces-data-center-capacity-allocation-call)). Bagi Batam, yang bersaing langsung dengan keduanya, perbandingan ini menunjukkan bahwa tetangga terdekat sudah mengukur air pusat data per wilayah, sementara Indonesia belum.
+7. **Greenwashing mulai diuji.** ECGT berlaku sejak 27 September 2026 (Subbab 6.2). Pada September 2026 sebuah pengadilan di Paris menyatakan klaim "carbon neutral" dan "100% dapat didaur ulang" sebagai praktik komersial yang menyesatkan ([Morgan Lewis](https://www.morganlewis.com/pubs/2026/09/paris-tribunal-holds-carbon-neutral-100-recyclable-claims-constitute-misleading-commercial-practices)). Putusan itu bukan tentang AI, tetapi menunjukkan bahwa klaim netralitas yang bersandar pada offset kini diuji hakim, dan klaim "AI netral karbon" berada dalam jangkauan logika yang sama.
+
 ---
 
 ## C. PENUTUP
@@ -231,6 +258,7 @@ Di Indonesia, belum ada aturan khusus tentang greenwashing, sebagaimana dicatat 
 4. Indonesia menangkap pusat data dalam Permen LHK 4/2021, tetapi menyaringnya menurut luas; PP 33/2023 dan Permen PUPR 2/2024 diam tentang pusat data.
 5. Singapura menggerbangi energi melalui alokasi kapasitas, tetapi hanya menargetkan air.
 6. ECGT berlaku mulai 27 September 2026; Indonesia hanya memiliki Pasal 8 UU 8/1999 tanpa standar pembuktian.
+7. Per Desember 2026, Indonesia memiliki rancangan Perpres pusat data yang memakai kelas beban TI, PUE, dan WUE. Bila terbit, pemicunya akan mengikuti beban fisik; sampai saat itu, penyaringan tetap menurut luas.
 
 ### 2. Latihan / Soal Diskusi
 
@@ -238,6 +266,8 @@ Di Indonesia, belum ada aturan khusus tentang greenwashing, sebagaimana dicatat 
 2. Apakah publikasi agregat dalam Delegated Regulation 2024/1364 dapat dipertahankan terhadap hak atas informasi lingkungan menurut Konvensi Aarhus dan Directive 2003/4/EC? Timbang argumen kerahasiaan komersial dan kepentingan publik.
 3. Bila Anda merancang revisi Permen LHK 4/2021, apakah Anda akan menambahkan ambang daya (MW) atau ambang pengambilan air untuk KBLI 63111/63112? Apa risikonya bila angka itu tetap dilaporkan sendiri oleh pemrakarsa?
 4. Singapura dapat menggerbangi kapasitas karena listriknya langka dan dikuasai negara. Apakah PLN, sebagai pemasok tunggal sambungan listrik, dapat menjadi "tangan" yang setara di Indonesia? Apa dasar hukumnya, dan apa hambatannya?
+5. Rancangan Perpres pusat data dilaporkan memakai ambang 3 MW dan batas WUE sekitar 2 liter per kWh untuk Kelas A. Apakah WUE itu sebaiknya dihitung dari pengambilan atau konsumsi, dan apakah air lingkup 2 perlu dimasukkan? Hubungkan jawaban Anda dengan izin penggunaan sumber daya air menurut UU 17/2019.
+6. Bandingkan logika penyaringan AMDAL menurut luas lahan dan bangunan dengan penyaringan menurut beban TI. Kegiatan lain apa, selain pusat data, yang dampaknya tidak sebanding dengan ukuran fisiknya, dan bagaimana Permen LHK 4/2021 sebaiknya menangkapnya?
 
 **Tugas riset.** Pilih satu proyek pusat data di Indonesia yang diumumkan setelah 2023. Telusuri dokumen publik yang tersedia (KBLI, lokasi kawasan, dokumen lingkungan, izin penggunaan sumber daya air, informasi kapasitas). Tuliskan dalam 3.000 kata: instrumen apa yang berlaku, dokumen apa yang dapat diakses publik, dan pada titik mana beban daya dan air proyek itu diuji atau tidak diuji oleh hukum.
 
@@ -306,6 +336,15 @@ Yang bekerja di sini bukan pelaporan tahunan ala Uni Eropa, melainkan penilaian 
 - The Conversation Indonesia, [Dampak lingkungan data center tak bisa diremehkan](https://theconversation.com/dampak-lingkungan-data-center-tak-bisa-diremehkan-solusinya-tak-cukup-dengan-efisiensi-energi-203168).
 - SmartLegal, [Greenwashing dan Perlindungan Konsumen](https://smartlegal.id/galeri-hukum/perlindungan-konsumen/2024/12/04/greenwashing-dan-perlindungan-konsumen-sl/).
 - SIP Law Firm, [Menghindari Risiko Greenwashing](https://siplawfirm.id/menghindari-risiko-greenwashing-panduan-korporasi-dalam-membuat-klaim-ramah-lingkungan).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- UNEP. [*AI has an environmental problem. Here's what the world can do about that*](https://www.unep.org/news-and-stories/story/ai-has-environmental-problem-heres-what-world-can-do-about). Pengantar singkat tentang beban energi dan air AI serta langkah kebijakan yang diusulkan UNEP.
+- WSAA. (2025). [*Data Centres and Water in Australia*](https://wsaa.asn.au/Common/Uploaded%20files/library/report/WSAA%20Data%20Centres%20and%20water%20in%20Australia%20-%20December%202025.pdf). Membandingkan aturan pusat data di Spanyol, Uni Eropa, Singapura, Jerman, dan Irlandia dari sudut pandang pengelola air.
+- Water Alternatives. [*Viewpoint: Water Efficiency Gains Won't Resolve Datacentres' Contested Future*](https://www.water-alternatives.org/index.php/alldoc/articles/vol19/v19issue3/839-a19-3-10/file). Mengkritik klaim efisiensi air yang hanya mengukur volume tanpa konteks sosial-ekologis, dengan contoh The Dalles, Oregon.
+- Katadata. [*A Digital Boom in a Thirsty City*](https://katadata.co.id/data-center-batam/en). Liputan data tentang ekspansi pusat data di Batam, kota tanpa sungai besar yang bergantung pada tampungan air hujan.
+- Watson Farley & Williams. (2025). [*Data Centres: An International Legal and Regulatory Perspective, Spotlight on Indonesia*](https://www.wfw.com/articles/data-centres-an-international-legal-and-regulatory-perspective-spotlight-on-indonesia/). Ringkasan praktisi tentang liberalisasi regulasi pusat data di Indonesia, berguna sebagai konteks investasi.
+- Bird & Bird. (2024). [*Data centres and waste heat: An overview of the legal requirements for waste heat utilisation*](https://www.twobirds.com/en/insights/2024/germany/rechenzentren-und-abwaerme-ein-ueberblick-ueber-die-gesetzlichen-vorgaben-zur-abwaermenutzung). Menjelaskan kewajiban pendaftaran dan pemanfaatan panas buangan pusat data dalam undang-undang efisiensi energi Jerman.
 
 ### 6. Tautan Terkait
 

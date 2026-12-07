@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 608" width="960" height="608" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Empat traktat sepanjang daur hidup bahan kimia</title>
+<desc id="d">Matriks empat baris (Stockholm, Rotterdam, Minamata, Basel) dan empat tahap daur hidup (produksi, perdagangan, penggunaan, limbah dan pelepasan). Batang menunjukkan tahap yang diatur tiap konvensi beserta instrumen pengesahan Indonesia.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="608" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Empat traktat sepanjang daur hidup bahan kimia</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Setiap konvensi memegang tahap yang berbeda. Celah transposisi di satu tahap tidak ditutup oleh konvensi lain.</text>
+<rect x="216" y="116" width="172" height="32" rx="4" class="box"/>
+<text x="302.0" y="137" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Produksi</text>
+<path d="M389 132 L399 132" class="ln" marker-end="url(#h)"/>
+<rect x="400" y="116" width="172" height="32" rx="4" class="box"/>
+<text x="486.0" y="137" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Perdagangan</text>
+<path d="M573 132 L583 132" class="ln" marker-end="url(#h)"/>
+<rect x="584" y="116" width="172" height="32" rx="4" class="box"/>
+<text x="670.0" y="137" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Penggunaan</text>
+<path d="M757 132 L767 132" class="ln" marker-end="url(#h)"/>
+<rect x="768" y="116" width="172" height="32" rx="4" class="box"/>
+<text x="854.0" y="137" class="ink" font-size="12.5" font-weight="600" text-anchor="middle">Limbah dan pelepasan</text>
+<text x="32" y="202" class="ink serif" font-size="15" font-weight="600" text-anchor="start">Stockholm</text>
+<text x="32" y="220" class="mut" font-size="11" font-weight="400" text-anchor="start">UU 19/2009</text>
+<rect x="216" y="182" width="540" height="56" rx="6" class="acc"/>
+<text x="486.0" y="214.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">Hapus atau batasi produksi dan penggunaan POPs (Annex A, B)</text>
+<rect x="768" y="182" width="172" height="56" rx="6" class="plain"/>
+<text x="854.0" y="206.0" class="ink" font-size="12" font-weight="400" text-anchor="middle">Annex C: pelepasan tak</text>
+<text x="854.0" y="222.0" class="ink" font-size="12" font-weight="400" text-anchor="middle">disengaja; limbah POPs</text>
+<line x1="32" y1="252" x2="928" y2="252" class="ln dash"/>
+<text x="32" y="290" class="ink serif" font-size="15" font-weight="600" text-anchor="start">Rotterdam</text>
+<text x="32" y="308" class="mut" font-size="11" font-weight="400" text-anchor="start">UU 10/2013</text>
+<rect x="400" y="270" width="172" height="56" rx="6" class="acc"/>
+<text x="486.0" y="286.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">PIC: informasi dan</text>
+<text x="486.0" y="302.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">persetujuan impor</text>
+<text x="486.0" y="318.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">bahan kimia Annex III</text>
+<line x1="32" y1="340" x2="928" y2="340" class="ln dash"/>
+<text x="32" y="378" class="ink serif" font-size="15" font-weight="600" text-anchor="start">Minamata</text>
+<text x="32" y="396" class="mut" font-size="11" font-weight="400" text-anchor="start">UU 11/2017</text>
+<rect x="216" y="358" width="356" height="56" rx="6" class="acc"/>
+<text x="394.0" y="390.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">Tambang merkuri primer; pasokan dan perdagangan</text>
+<rect x="584" y="358" width="172" height="56" rx="6" class="plain"/>
+<text x="670.0" y="390.0" class="ink" font-size="12" font-weight="400" text-anchor="middle">Produk, proses, PESK</text>
+<rect x="768" y="358" width="172" height="56" rx="6" class="plain"/>
+<text x="854.0" y="382.0" class="ink" font-size="12" font-weight="400" text-anchor="middle">Emisi dan limbah</text>
+<text x="854.0" y="398.0" class="ink" font-size="12" font-weight="400" text-anchor="middle">merkuri</text>
+<line x1="32" y1="428" x2="928" y2="428" class="ln dash"/>
+<text x="32" y="466" class="ink serif" font-size="15" font-weight="600" text-anchor="start">Basel</text>
+<text x="32" y="484" class="mut" font-size="11" font-weight="400" text-anchor="start">Keppres 61/1993; Perpres</text>
+<text x="32" y="498" class="mut" font-size="11" font-weight="400" text-anchor="start">47/2005</text>
+<rect x="768" y="446" width="172" height="56" rx="6" class="acc"/>
+<text x="854.0" y="462.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">PIC perpindahan lintas</text>
+<text x="854.0" y="478.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">batas limbah; Ban</text>
+<text x="854.0" y="494.0" class="acct" font-size="12" font-weight="600" text-anchor="middle">Amendment</text>
+<line x1="32" y1="516" x2="928" y2="516" class="ln dash"/>
+<text x="32" y="544" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Rotterdam dan Basel sama-sama memakai PIC, tetapi Rotterdam untuk bahan kimia yang masih diperdagangkan,</text>
+<text x="32" y="562" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Basel untuk limbah. Hanya Stockholm dan Minamata yang mengatur produksi dan penggunaan.</text>
+<text x="32" y="588" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: teks Konvensi Rotterdam (Pasal 5 sampai 7 dan 22); Konvensi Stockholm Annex A sampai C; BAB 2 Lanjutan bagian 2, 3, 5.</text>
+</svg>

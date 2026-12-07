@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Efek rumah kaca dan albedo dalam satu gambar</title>
+<desc id="d">Diagram aliran energi: cahaya matahari masuk, sebagian dipantulkan (albedo), permukaan memancarkan inframerah, lapisan gas rumah kaca menyerap dan memancarkan sebagian kembali ke bawah. Di kanan: analogi mobil yang dijemur, umpan balik es-albedo, dan koreksi bahwa CO, SO2, dan H2S bukan gas rumah kaca utama.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="640" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Efek rumah kaca dan albedo dalam satu gambar</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Yang tertahan bukan "panas" secara umum, melainkan radiasi inframerah yang dipancarkan permukaan Bumi. Makin tebal lapisan gas, makin</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">banyak yang dipancarkan kembali ke bawah.</text>
+<text x="48" y="124" class="mut" font-size="11.5" font-weight="600" text-anchor="start">RUANG ANGKASA</text>
+<circle cx="96" cy="176" r="30" class="acc"/>
+<text x="96" y="181" class="acct" font-size="12" font-weight="600" text-anchor="middle">Matahari</text>
+<rect x="32" y="520" width="608" height="48" rx="6" class="box"/>
+<text x="48" y="549" class="ink" font-size="13" font-weight="600" text-anchor="start">Permukaan Bumi: daratan, laut, hutan, es</text>
+<path d="M112 206 L132 516" class="lna" marker-end="url(#ha)"/>
+<text x="146" y="408" class="ink" font-size="12" font-weight="600" text-anchor="start">1. Cahaya masuk</text>
+<text x="146" y="424" class="mut" font-size="11.5" font-weight="400" text-anchor="start">(gelombang pendek,</text>
+<text x="146" y="439" class="mut" font-size="11.5" font-weight="400" text-anchor="start">menembus gas)</text>
+<path d="M300 516 L360 152" class="ln dash" marker-end="url(#h)"/>
+<text x="312" y="128" class="ink" font-size="12" font-weight="600" text-anchor="start">2. Sebagian dipantulkan: albedo</text>
+<text x="312" y="144" class="mut" font-size="11.5" font-weight="400" text-anchor="start">rata-rata sekitar 30 persen</text>
+<path d="M460 516 L460 360" class="ln" marker-end="url(#h)"/>
+<text x="448" y="408" class="ink" font-size="12" font-weight="600" text-anchor="end">3. Permukaan</text>
+<text x="448" y="424" class="mut" font-size="11.5" font-weight="400" text-anchor="end">memancarkan</text>
+<text x="448" y="439" class="mut" font-size="11.5" font-weight="400" text-anchor="end">inframerah</text>
+<path d="M480 296 L510 160" class="ln dash" marker-end="url(#h)"/>
+<text x="522" y="184" class="mut" font-size="11.5" font-weight="400" text-anchor="start">sebagian lolos</text>
+<text x="522" y="199" class="mut" font-size="11.5" font-weight="400" text-anchor="start">ke angkasa</text>
+<path d="M560 360 L560 516" class="lna" marker-end="url(#ha)"/>
+<text x="572" y="410" class="acct" font-size="12" font-weight="600" text-anchor="start">4. Diserap,</text>
+<text x="572" y="426" class="mut" font-size="11.5" font-weight="400" text-anchor="start">lalu sebagian</text>
+<text x="572" y="441" class="mut" font-size="11.5" font-weight="400" text-anchor="start">dipancarkan</text>
+<text x="572" y="456" class="mut" font-size="11.5" font-weight="400" text-anchor="start">kembali ke bawah</text>
+<rect x="32" y="300" width="608" height="56" rx="6" class="acc"/>
+<text x="48" y="324" class="acct" font-size="13" font-weight="600" text-anchor="start">Lapisan gas rumah kaca</text>
+<text x="48" y="344" class="ink" font-size="12" font-weight="400" text-anchor="start">CO2, metana (CH4), dinitrogen oksida (N2O), uap air, ozon</text>
+<rect x="672" y="112" width="256" height="128" rx="6" class="plain"/>
+<text x="688" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">ANALOGI DI KELAS</text>
+<text x="688" y="158" class="ink" font-size="14" font-weight="600" text-anchor="start">Mobil yang dijemur</text>
+<text x="688" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Cahaya masuk lewat kaca, tetapi</text>
+<text x="688" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">panas tertahan di dalam kabin.</text>
+<text x="688" y="209" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Gas rumah kaca berperan seperti</text>
+<text x="688" y="226" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kaca itu.</text>
+<rect x="672" y="256" width="256" height="148" rx="6" class="acc"/>
+<text x="688" y="283" class="mut" font-size="11" font-weight="600" text-anchor="start">UMPAN BALIK</text>
+<text x="688" y="302" class="acct" font-size="14" font-weight="600" text-anchor="start">Es mencair, albedo turun</text>
+<text x="688" y="319" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Es dan salju yang terang</text>
+<text x="688" y="336" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memantulkan banyak cahaya; laut</text>
+<text x="688" y="353" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan hutan yang gelap menyerapnya.</text>
+<text x="688" y="370" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Makin sedikit es, makin banyak</text>
+<text x="688" y="387" class="ink" font-size="12.5" font-weight="400" text-anchor="start">panas diserap.</text>
+<rect x="672" y="420" width="256" height="128" rx="6" class="box"/>
+<text x="688" y="447" class="mut" font-size="11" font-weight="600" text-anchor="start">KOREKSI</text>
+<text x="688" y="466" class="ink" font-size="14" font-weight="600" text-anchor="start">Bukan semua gas buang</text>
+<text x="688" y="483" class="ink" font-size="12.5" font-weight="400" text-anchor="start">CO, SO2, dan H2S bukan gas rumah</text>
+<text x="688" y="500" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kaca utama. SO2 malah membentuk</text>
+<text x="688" y="517" class="ink" font-size="12.5" font-weight="400" text-anchor="start">aerosol yang cenderung</text>
+<text x="688" y="534" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mendinginkan.</text>
+<text x="32" y="620" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 1 bagian 1.1; NASA Earth Observatory, Climate and Earth's Energy Budget; IPCC AR6 WG1 Bab 7.</text>
+</svg>

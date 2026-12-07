@@ -24,6 +24,7 @@ Selamat datang di **Buku Ajar Hukum Perubahan Iklim** - materi kuliah komprehens
 Mulai dengan memahami konteks dan tujuan pembelajaran:
 
 - [[Tinjauan-Mata-Kuliah|Tinjauan Mata Kuliah]] - Capaian pembelajaran, struktur, dan peta konsep
+- [[06-PerubahanIklim/Kabar-Terbaru-2026|Kabar Terbaru 2026]] - perkembangan rezim iklim internasional, hukum iklim Indonesia, dan litigasi per Desember 2026, dengan tautan sumber dan bab terkait
 
 ---
 
@@ -103,7 +104,7 @@ didengarkan sebagai kuliah audio sepuluh sampai dua belas menit.
 - [[Indeks|Indeks]] - Pencarian berdasarkan kata kunci
 
 ### Lampiran
-- [[Lampiran-04-Kunci-Jawaban|Kunci Jawaban]] - Jawaban latihan soal
+- Kunci Jawaban - Jawaban latihan soal
 
 ### Ujian Akhir Semester (UAS)
 - [[UAS-Soal-Studi-Kasus-Litigasi-Iklim|Soal UAS: Studi Kasus Litigasi Iklim]] - Ujian komprehensif berbasis kasus fiktif

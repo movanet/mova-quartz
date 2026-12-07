@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 722" width="960" height="722" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Objek yang dipersoalkan menentukan forumnya</title>
+<desc id="d">Tujuh baris yang memasangkan objek sengketa dengan forumnya: keputusan tata usaha negara ke PTUN, norma undang-undang ke Mahkamah Konstitusi, peraturan di bawah undang-undang ke Mahkamah Agung, kerugian ke pengadilan negeri perdata, kelalaian negara lewat gugatan warga negara, tindak pidana lewat penyidik, dan informasi publik lewat Komisi Informasi. Catatan: Indonesia belum mengenal pengaduan konstitusional.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="722" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Objek yang dipersoalkan menentukan forumnya</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Tentukan dulu apa yang sebenarnya Saudara persoalkan: keputusan, norma, perbuatan, kelalaian, atau penolakan informasi. Forum dan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">bentuk dokumennya mengikuti jawaban itu.</text>
+<text x="32" y="124" class="mut" font-size="11" font-weight="600" text-anchor="start">YANG SAUDARA PERSOALKAN</text>
+<text x="568" y="124" class="mut" font-size="11" font-weight="600" text-anchor="start">FORUMNYA</text>
+<rect x="32" y="136" width="472" height="56" rx="6" class="acc"/>
+<text x="48" y="165" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Keputusan konkret, individual, final: persetujuan lingkungan,</text>
+<text x="48" y="182" class="ink" font-size="12.5" font-weight="400" text-anchor="start">izin, SK pencabutan izin</text>
+<rect x="568" y="136" width="360" height="56" rx="6" class="acc"/>
+<text x="584" y="167" class="acct" font-size="14" font-weight="600" text-anchor="start">Pengadilan tata usaha negara</text>
+<path d="M508 164 L562 164" class="lna" marker-end="url(#ha)"/>
+<rect x="32" y="202" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="231" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Norma dalam undang-undang</text>
+<rect x="568" y="202" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="231" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mahkamah Konstitusi (pengujian undang-undang)</text>
+<path d="M508 230 L562 230" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="268" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="297" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Peraturan di bawah undang-undang: PP, Perpres, peraturan menteri,</text>
+<text x="48" y="314" class="ink" font-size="12.5" font-weight="400" text-anchor="start">perda</text>
+<rect x="568" y="268" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="297" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Mahkamah Agung (uji materiil)</text>
+<path d="M508 296 L562 296" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="334" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="363" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kerugian akibat pencemaran atau kerusakan</text>
+<rect x="568" y="334" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="363" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pengadilan negeri, perdata: perorangan, kelompok,</text>
+<text x="584" y="380" class="ink" font-size="12.5" font-weight="400" text-anchor="start">organisasi, pemerintah</text>
+<path d="M508 362 L562 362" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="400" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="429" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kelalaian penyelenggara negara memenuhi kewajibannya</text>
+<rect x="568" y="400" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="429" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pengadilan negeri: gugatan warga negara</text>
+<path d="M508 428 L562 428" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="466" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="495" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Dugaan tindak pidana lingkungan</text>
+<rect x="568" y="466" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="495" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Laporan ke penyidik, lalu pengadilan negeri</text>
+<text x="584" y="512" class="ink" font-size="12.5" font-weight="400" text-anchor="start">(pidana)</text>
+<path d="M508 494 L562 494" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="532" width="472" height="56" rx="6" class="plain"/>
+<text x="48" y="561" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Permintaan informasi publik yang ditolak</text>
+<rect x="568" y="532" width="360" height="56" rx="6" class="box"/>
+<text x="584" y="561" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Komisi Informasi, lalu PTUN atau pengadilan</text>
+<text x="584" y="578" class="ink" font-size="12.5" font-weight="400" text-anchor="start">negeri</text>
+<path d="M508 560 L562 560" class="ln" marker-end="url(#h)"/>
+<rect x="32" y="606" width="896" height="60" rx="6" class="box"/>
+<text x="48" y="635" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Indonesia belum mengenal pengaduan konstitusional (constitutional complaint): warga tidak dapat langsung menggugat tindakan</text>
+<text x="48" y="652" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pejabat yang melanggar hak konstitusionalnya ke Mahkamah Konstitusi. Jalur yang tersedia adalah tujuh baris di atas.</text>
+<text x="32" y="702" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 12 bagian 3.1 dan 3.8.</text>
+</svg>

@@ -183,6 +183,9 @@ Gugatan warga negara adalah gugatan yang diajukan warga negara terhadap penyelen
 
 Contoh yang paling dikenal adalah gugatan pencemaran udara Jakarta. Pengadilan Negeri Jakarta Pusat dalam Putusan 374/Pdt.G/LH/2019/PN.Jkt.Pst (2021) mengabulkan sebagian gugatan 32 warga negara terhadap Presiden, sejumlah menteri, dan Gubernur DKI Jakarta (dengan Gubernur Banten dan Gubernur Jawa Barat sebagai turut tergugat), menyatakan para tergugat lalai, dan memerintahkan perbaikan kebijakan pengendalian pencemaran udara. Rincian perkara ini ada pada Bab 8 dan [[01-Lingkungan/Studi-Kasus|Studi Kasus]].
 
+> [!example] Dari ruang kelas: Menang di pengadilan belum berarti udara bersih
+> Di kelas, perkara udara Jakarta dipakai sebagai contoh kemenangan warga, lalu langsung disertai peringatan: menang belum berarti polusinya hilang. Sumber pencemaran udara banyak, dari kendaraan sampai pembakaran sampah, sehingga perintah "memperbaiki kebijakan" sulit diukur pelaksanaannya. Di kelas juga dicatat bahwa perkara ini sering disebut gugatan perwakilan kelompok, padahal ia gugatan warga negara; bedakan keduanya dalam tulisan Saudara. Pelajaran penyusunannya: petitum yang dapat dilaksanakan menyebut tindakan, tenggat, dan ukuran keberhasilan, bukan hanya arah kebijakan.
+
 #### 3.6 Unsur yang wajib dibuktikan
 
 Untuk gugatan berdasarkan Pasal 1365 KUHPerdata, ada empat unsur:
@@ -208,6 +211,45 @@ Faktanya rekaan; aturannya berlaku.
 > **Posita, disusun per unsur.** (1) Perbuatan melawan hukum: air limbah PT D melampaui baku mutu, dibuktikan hasil uji laboratorium dinas lingkungan hidup dan sanksi administratif bupati. (2) Kesalahan, atau tanggung jawab mutlak bila PT D menghasilkan limbah B3, didalilkan tegas sesuai Pasal 501 PP 22/2021. (3) Kerugian: biaya membeli air bersih dan biaya berobat, dengan kuitansi dan catatan puskesmas. (4) Sebab-akibat: lokasi sumur di hilir titik buang, kesamaan parameter pencemar di air limbah dan air sumur.
 >
 > **Petitum.** Menyatakan PT D melakukan perbuatan melawan hukum; menghukum PT D membayar ganti rugi kepada kelompok dengan mekanisme pembagian yang jelas; memerintahkan PT D memperbaiki instalasi pengolah air limbah dan menyusun rencana pemulihan sungai berdasarkan Pasal 55 ayat (1) Perma 1/2023, dengan standar pulih, jangka waktu, dan pengawasan dinas lingkungan hidup.
+
+#### 3.8 Memilih forum menurut objek
+
+Tabel pada bagian 3.1 memilah jalur menurut siapa yang menggugat. Ada cara memilah yang mendahuluinya: apa sebenarnya yang Saudara persoalkan. Sebuah keputusan pejabat, sebuah norma, sebuah perbuatan perusahaan, kelalaian pemerintah, atau penolakan memberikan dokumen masing-masing punya forumnya sendiri, dan bentuk dokumen yang Saudara susun mengikuti forum itu: gugatan tata usaha negara, permohonan pengujian, gugatan perdata, laporan pidana, atau permohonan informasi.
+
+![Objek yang dipersoalkan dan forumnya, dari keputusan tata usaha negara sampai permintaan informasi publik](bab-12-memilih-forum.svg)
+
+*Gambar 12.2 — Objek yang dipersoalkan menentukan forum dan bentuk dokumennya.*
+
+> [!example] Dari ruang kelas: Forum mengikuti objek, bukan sebaliknya
+> Ketika seorang mahasiswa bertanya ke mana warga harus mengadu bila dirugikan oleh sebuah proyek, jawaban di kelas dimulai dari pertanyaan balik: yang Saudara persoalkan itu apa? Bila yang dipersoalkan persetujuan lingkungannya, jalurnya pengadilan tata usaha negara. Bila yang dipersoalkan norma dalam undang-undang lingkungan, jalurnya pengujian ke Mahkamah Konstitusi. Di kelas juga dicatat bahwa sejumlah negara mengenal pengaduan konstitusional (*constitutional complaint*), yaitu gugatan perorangan atas tindakan pejabat yang melanggar hak konstitusionalnya, sedangkan Indonesia belum. Karena itu warga Indonesia harus menerjemahkan keluhannya ke salah satu objek yang tersedia. Contoh rumah sakit yang diperluas dipakai untuk menunjukkan objek yang sering terlewat: bila kapasitasnya bertambah, volume limbahnya ikut bertambah, dan dokumen lingkungannya wajib diubah. Kegagalan mengubahnya adalah objek yang dapat dipersoalkan.
+
+Tiga catatan penyusunan menyertai gambar itu.
+
+**Gugatan atas persetujuan lingkungan.** Pasal 93 UU 32/2009, yang dahulu secara khusus membuka gugatan ke pengadilan tata usaha negara atas izin lingkungan, dihapus oleh UU 6/2023. Persetujuan lingkungan tetap dapat digugat sepanjang memenuhi unsur keputusan tata usaha negara, tetapi dasarnya kini hukum acara peradilan tata usaha negara yang umum. Perkara jalan 135 km di Merauke memperlihatkan apa yang diuji dalam gugatan semacam itu. Menurut [siaran pers Tim Advokasi Solidaritas Merauke yang dimuat Greenpeace Indonesia (21 September 2026)](https://www.greenpeace.org/indonesia/siaran-pers/67882/kabar-buruk-dari-papua-ptun-jayapura-menolak-gugatan-jalan-135-km-yang-membelah-hutan-adat/), PTUN Jayapura menolak gugatan warga adat Malind terhadap surat keputusan kelayakan lingkungan hidup yang diterbitkan Bupati Merauke; hakim berpendapat penerbitannya telah melalui tahapan AMDAL dan konsultasi publik, sedangkan para penggugat mendalilkan bahwa hutan sudah dibuka sebelum sosialisasi. Pelajarannya bagi penyusun gugatan: dalil prosedural harus dibuktikan dengan tanggal. Kapan konsultasi publik dilakukan, kapan pembukaan lahan dimulai, dan dokumen apa yang mencatat keduanya.
+
+**Permintaan informasi publik.** Sebelum menggugat, warga sering membutuhkan dokumen yang dikuasai pemerintah: persetujuan lingkungan, hasil pengawasan, atau keputusan pencabutan izin. [UU 14/2008 tentang Keterbukaan Informasi Publik](https://peraturan.go.id/id/uu-no-14-tahun-2008) menyediakan jalurnya: permohonan kepada badan publik, keberatan, penyelesaian sengketa di Komisi Informasi, lalu gugatan atas putusan Komisi Informasi. Pasal 47 menentukan forum tahap terakhir itu: pengadilan tata usaha negara bila yang digugat badan publik negara, dan pengadilan negeri bila badan publik selain negara. Permohonan informasi juga sebuah dokumen hukum. Tuliskan dokumen yang diminta seakurat mungkin (nomor dan tanggal keputusan bila diketahui), sebutkan tujuannya, dan simpan bukti pengirimannya.
+
+**Peraturan di bawah undang-undang.** Peraturan pemerintah, peraturan presiden, peraturan menteri, dan perda diuji ke Mahkamah Agung, bukan ke Mahkamah Konstitusi. Permohonannya harus menunjukkan norma mana yang bertentangan dengan peraturan yang lebih tinggi, bukan sekadar bahwa peraturan itu merugikan.
+
+#### 3.9 Memilih tergugat dalam satu grup usaha
+
+Perusahaan yang mencemari sering merupakan anak dari perusahaan lain, yang pada gilirannya dimiliki perusahaan di negara lain. Siapa yang Saudara tarik sebagai tergugat menentukan apa yang harus Saudara buktikan.
+
+- **Badan usaha yang menjalankan kegiatan.** Inilah tergugat yang paling mudah: ia memegang persetujuan lingkungan, ia yang membuang limbah, dan hubungan sebab-akibatnya paling langsung.
+- **Pemegang saham atau perusahaan induk.** Menurut Pasal 3 ayat (1) [UU 40/2007 tentang Perseroan Terbatas](https://peraturan.go.id/id/uu-no-40-tahun-2007), pemegang saham tidak bertanggung jawab atas perikatan perseroan melebihi sahamnya. Menariknya sebagai tergugat menuntut fakta yang memenuhi pengecualian dalam ayat (2), misalnya keterlibatannya dalam perbuatan melawan hukum yang dilakukan perseroan. Posita harus memuat fakta itu secara khusus: siapa memerintahkan apa, kapan, dan dengan bukti apa.
+- **Pejabat pemberi persetujuan.** Bila yang dipersoalkan keputusannya, ia digugat di pengadilan tata usaha negara, bukan dijadikan tergugat dalam gugatan perdata yang sama.
+
+Uraian substansinya, termasuk perbedaan antara menembus tabir perseroan dan kewajiban kehati-hatian perusahaan induk, ada di BAB 11 bagian 3.7. Di sini cukup diingat aturan penyusunannya: setiap tergugat tambahan membutuhkan unsur dan bukti tambahan. Menarik terlalu banyak tergugat tanpa dasar memperlemah gugatan terhadap tergugat yang paling jelas.
+
+#### 3.10 Hasil uji laboratorium dalam posita
+
+Unsur perbuatan melawan hukum dalam gugatan pencemaran hampir selalu bertumpu pada hasil uji laboratorium. Dalil yang lemah biasanya berbunyi "air limbah tergugat melampaui baku mutu" tanpa keterangan lain. Dalil yang kuat menyebut: tanggal dan titik pengambilan contoh; siapa yang mengambilnya; laboratorium yang menguji dan apakah ia teregistrasi; parameter, hasil, satuan, dan baku mutu yang dipakai beserta dasar hukumnya; serta selisihnya. Cara membaca hasil uji itu, termasuk kesalahan yang paling sering terjadi, diuraikan dalam BAB 4 bagian 3.5. Hasil uji yang diambil warga sendiri tetap dapat diajukan, tetapi kekuatannya bergantung pada apakah cara pengambilan dan pengujiannya dapat dipertanggungjawabkan; karena itu gugatan biasanya juga menyandarkan diri pada data pengawasan pemerintah dan, bila ada, sanksi administratif yang telah dijatuhkan.
+
+#### 3.11 Ketika perkara berakhir dengan perdamaian
+
+Tidak semua gugatan berakhir dengan putusan. Mediasi wajib dalam perkara perdata dapat menghasilkan kesepakatan yang dikuatkan dalam akta perdamaian. Gugatan pemerintah atas banjir dan longsor di Sumatera memberi contoh yang baru. Menurut [Kementerian Lingkungan Hidup (15 Januari 2026)](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan), negara menggugat enam perusahaan di Sumatera Utara dengan nilai tuntutan sekitar Rp4,84 triliun. Menurut [Katadata (4 Agustus 2026)](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang), dua perusahaan memilih berdamai, sedangkan empat lainnya melanjutkan ke tahap pembuktian setelah mediasi gagal.
+
+Bagi penyusun dokumen, akta perdamaian adalah dokumen yang sama pentingnya dengan petitum. Ia berkekuatan seperti putusan yang telah berkekuatan hukum tetap, sehingga kelemahannya juga sukar diperbaiki. Pelajaran petitum pada bagian 3.2 berlaku di sini: sebut jumlah dan jadwal pembayaran, kegiatan pemulihan dengan standar pulihnya, jangka waktu, pihak yang memverifikasi, dan akibat bila kewajiban tidak dipenuhi.
 
 ### 4. Ringkasan Kebijakan
 
@@ -279,6 +321,29 @@ Pertanyaannya satu: apakah Saudara sanggup mempertahankan tulisan ini di hadapan
 
 Kalau ada kalimat yang tidak akan Saudara ucapkan di depannya, kalimat itu biasanya kalimat yang paling lemah dasarnya.
 
+> [!example] Dari ruang kelas: Kajian lembaga sebagai bahan gugatan
+> Seorang mahasiswa yang membaca laporan sebuah lembaga kajian tentang nikel di Sulawesi bertanya apakah kajian semacam itu dapat dijadikan dasar gugatan kepada pemerintah. Jawaban di kelas: dapat dipakai, tetapi gugatan perwakilan kelompok dan gugatan warga negara sama-sama perdata dan pelaksanaannya sulit; jalur pidana lebih bergigi tetapi dapat terhenti di tengah jalan. Karena itu pilihan jalur dan pilihan dokumen sebaiknya diputuskan bersama: kajian yang sama dapat menjadi lampiran gugatan, bahan laporan pidana, atau dasar ringkasan kebijakan, dan masing-masing menuntut cara penulisan yang berbeda.
+
+### 7. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Dapatkah laporan sebuah lembaga kajian menjadi alat bukti?
+> Laporan kajian dapat diajukan sebagai bukti surat, tetapi bobotnya bergantung pada apa yang dapat diuji dari laporan itu: metode, data, dan siapa penyusunnya. Cara yang lebih kuat adalah menghadirkan penyusunnya atau ahli lain sebagai ahli di persidangan, sehingga isi kajian dapat diperiksa dan dibantah. Dalam posita, jangan mengutip kesimpulan laporan sebagai fakta; kutip temuan yang relevan dengan unsur yang Saudara buktikan, sebutkan sumbernya, dan sediakan bukti lain yang menguatkannya, misalnya data pengawasan pemerintah.
+
+> [!question]- Pertanyaan dari kelas: Bolehkah satu perkara memakai gugatan perwakilan kelompok sekaligus gugatan warga negara?
+> Keduanya berbeda tergugat, tuntutan, dan syarat penggugatnya (tabel pada bagian 3.5). Gugatan perwakilan kelompok menuntut ganti rugi bagi korban yang kerugiannya sama; gugatan warga negara menuntut penyelenggara negara melakukan kewajibannya. Bila warga dirugikan perusahaan dan sekaligus menilai pemerintah lalai mengawasinya, lebih aman menyusun dua gugatan dengan posita dan petitum masing-masing daripada mencampurnya dalam satu dokumen yang syarat-syaratnya saling bertabrakan.
+
+> [!question]- Pertanyaan dari kelas: Untuk apa menang bila putusan tidak dijalankan?
+> Putusan yang tidak dijalankan biasanya berawal dari petitum yang tidak dapat diukur. Gugatan dapat dirancang sejak awal agar pelaksanaannya dapat dipantau: tindakan yang jelas, tenggat, ukuran keberhasilan, pihak yang memverifikasi, dan laporan berkala. Setelah putusan, pelaksanaannya tetap harus diperjuangkan: permohonan eksekusi, pemantauan, dan publikasi. Perkara udara Jakarta adalah contohnya; lihat butir Perkembangan Terkini di bawah.
+
+### 8. Perkembangan Terkini (per Desember 2026)
+
+- **Gugatan negara atas bencana Sumatera.** KLH menggugat enam perusahaan dengan nilai tuntutan sekitar Rp4,84 triliun pada Januari 2026 ([KLH](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan)); per 4 Agustus 2026 dua tergugat berdamai dan empat lanjut ke pembuktian ([Katadata](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang)). Belum ada putusan yang dapat dikutip (bagian 3.11).
+- **PTUN Jayapura menolak gugatan atas jalan 135 km di Merauke.** Putusan dipublikasikan melalui e-court pada 18 September 2026, menurut [siaran pers yang dimuat Greenpeace Indonesia](https://www.greenpeace.org/indonesia/siaran-pers/67882/kabar-buruk-dari-papua-ptun-jayapura-menolak-gugatan-jalan-135-km-yang-membelah-hutan-adat/). Ini keterangan pihak penggugat; salinan putusannya belum diperiksa (bagian 3.8).
+- **Jalur informasi publik membuka dokumen izin.** Menurut [Greenpeace Indonesia](https://www.greenpeace.org/indonesia/siaran-pers/67809/greenpeace-menang-ptun-perintahkan-pemerintah-buka-sk-pencabutan-izin-4-tambang-nikel-di-raja-ampat/), pada 14 September 2026 PTUN Jakarta menguatkan putusan Komisi Informasi Pusat bahwa surat keputusan pencabutan empat izin tambang nikel di Raja Ampat adalah informasi terbuka. Ini contoh tahap terakhir jalur Pasal 47 UU 14/2008.
+- **Pelaksanaan putusan udara Jakarta.** Menurut [siaran pers Greenpeace Indonesia pada Hari Udara Bersih, 7 September 2026](https://www.greenpeace.org/indonesia/siaran-pers/67777/hari-udara-bersih-2026-menang-di-pengadilan-kapan-warga-menang-di-udara/), yang merupakan pernyataan pihak penggugat, perintah dalam putusan kasasi 2560 K/Pdt/2023 belum dijalankan sepenuhnya.
+- **KUHP dan KUHAP baru.** [UU 1/2023](https://peraturan.go.id/id/uu-no-1-tahun-2023) dan [UU 20/2025](https://peraturan.go.id/id/uu-no-20-tahun-2025) berlaku sejak 2 Januari 2026. Laporan pidana, analisis, dan memorandum tentang perkara pidana lingkungan perlu merujuk keduanya, dan untuk perkara yang sudah berjalan sebelum tanggal itu periksa ketentuan peralihannya sebelum menentukan hukum acara mana yang berlaku.
+- **Pengaduan dan sanksi administratif.** [Permen LH/BPLH 6/2026](https://peraturan.go.id/id/permenklhbph-no-6-tahun-2026) tentang pengawasan dan sanksi administratif, ditetapkan 25 Mei 2026, mencabut Permen LHK 14/2024. Pengaduan warga dan gugatan yang menyandarkan diri pada sanksi administratif perlu merujuk peraturan ini.
+
 ---
 
 ## C. PENUTUP
@@ -291,6 +356,8 @@ Kalau ada kalimat yang tidak akan Saudara ucapkan di depannya, kalimat itu biasa
 4. Organisasi lingkungan hidup hanya dapat menuntut tindakan tertentu, bukan ganti rugi kecuali biaya riil, dan harus berbadan hukum, beranggaran dasar pelestarian lingkungan, serta berkegiatan nyata paling singkat dua tahun.
 5. Ringkasan kebijakan berjudul pernyataan, menyajikan masalah dengan angka, membandingkan pilihan, dan menutup dengan rekomendasi serta langkah yang jelas.
 6. Legal opinion menyatakan tingkat keyakinan dengan kata yang dipilih secara sadar.
+7. Objek yang dipersoalkan menentukan forum: keputusan ke pengadilan tata usaha negara, undang-undang ke Mahkamah Konstitusi, peraturan di bawahnya ke Mahkamah Agung, perbuatan dan kelalaian ke pengadilan negeri, dan penolakan informasi ke Komisi Informasi. Indonesia belum mengenal pengaduan konstitusional.
+8. Setiap tergugat tambahan, misalnya perusahaan induk, membutuhkan unsur dan bukti tambahan. Hasil uji laboratorium dalam posita harus lengkap dengan titik, waktu, laboratorium, satuan, dan baku mutunya; akta perdamaian disusun secermat petitum.
 
 ### 2. Latihan / Soal Diskusi
 
@@ -299,6 +366,8 @@ Kalau ada kalimat yang tidak akan Saudara ucapkan di depannya, kalimat itu biasa
 3. Dalam ringkasan kebijakan, mengapa menuliskan rentang angka lebih baik daripada memilih satu angka yang paling meyakinkan?
 4. Warga sebuah kota ingin memaksa pemerintah daerah membangun instalasi pengolahan air limbah domestik yang sudah dijanjikan dalam rencana tata ruang. Jalur gugatan apa yang paling tepat? Jelaskan mengapa jalur tata usaha negara mungkin tidak tersedia.
 5. Tulis ulang petitum "memerintahkan tergugat memulihkan lahan seluas 1.000 hektare" agar kewajiban pemulihan dapat diawasi.
+6. Warga sebuah desa menduga persetujuan lingkungan sebuah smelter diterbitkan tanpa konsultasi publik, tetapi mereka tidak memegang salinannya. Susun urutan dokumen yang harus mereka buat, dari permohonan informasi sampai gugatan, dan sebutkan forum setiap tahap beserta dasar hukumnya.
+7. Susun satu paragraf posita yang mendalilkan pelampauan baku mutu air limbah berdasarkan hasil uji laboratorium rekaan. Pastikan paragraf itu memuat semua keterangan yang disebut pada bagian 3.10.
 
 ### 3. Studi Kasus: Pencemaran Sungai Gupit, Sukoharjo (Putusan MA 4441 K/Pdt/2024)
 
@@ -318,6 +387,11 @@ Sejak 2017, warga di sekitar Sungai Gupit, Kecamatan Nguter, Kabupaten Sukoharjo
 - [UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/uu-no-32-tahun-2009), sebagaimana diubah dengan [UU 6/2023](https://peraturan.go.id/id/uu-no-6-tahun-2023).
 - [UU 5/1986 tentang Peradilan Tata Usaha Negara](https://peraturan.go.id/id/uu-no-5-tahun-1986), sebagaimana telah diubah.
 - [UU 12/2011 tentang Pembentukan Peraturan Perundang-undangan](https://peraturan.go.id/id/uu-no-12-tahun-2011).
+- [UU 14/2008 tentang Keterbukaan Informasi Publik](https://peraturan.go.id/id/uu-no-14-tahun-2008), Pasal 47.
+- [UU 40/2007 tentang Perseroan Terbatas](https://peraturan.go.id/id/uu-no-40-tahun-2007), Pasal 3.
+- [UU 1/2023 tentang Kitab Undang-Undang Hukum Pidana](https://peraturan.go.id/id/uu-no-1-tahun-2023).
+- [UU 20/2025 tentang Kitab Undang-Undang Hukum Acara Pidana](https://peraturan.go.id/id/uu-no-20-tahun-2025).
+- [Permen LH/BPLH 6/2026 tentang Pengawasan dan Sanksi Administratif](https://peraturan.go.id/id/permenklhbph-no-6-tahun-2026).
 - [PP 22/2021 tentang Penyelenggaraan Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/pp-no-22-tahun-2021).
 - [Perpres 21/2019 tentang Rencana Aksi Nasional Pengurangan dan Penghapusan Merkuri](https://peraturan.go.id/id/perpres-no-21-tahun-2019).
 - [Perpres 55/2019](https://peraturan.go.id/id/perpres-no-55-tahun-2019), sebagaimana diubah dengan [Perpres 79/2023](https://peraturan.go.id/id/perpres-no-79-tahun-2023).
@@ -333,7 +407,18 @@ Sejak 2017, warga di sekitar Sungai Gupit, Kecamatan Nguter, Kabupaten Sukoharjo
 - Santosa, Mas Achmad. (2016). *Alam pun Butuh Hukum dan Keadilan*. Jakarta: Prima Pustaka.
 - Rahmadi, Takdir. (2020). *Hukum Lingkungan di Indonesia*. Depok: Rajawali Pers (RajaGrafindo Persada).
 - Indonesian Center for Environmental Law. *Panduan Beracara dalam Perkara Lingkungan Hidup*. Jakarta: ICEL.
+- Kementerian Lingkungan Hidup. (2026, 15 Januari). [Negara Gugat Enam Perusahaan Perusak Lingkungan di Sumatera Utara Rp4,84 Triliun, Menteri LH: Tidak Ada Toleransi bagi Perusak Lingkungan](https://kemenlh.go.id/news/detail/negara-gugat-enam-perusahaan-perusak-lingkungan-di-sumatera-utara-rp484-triliun-menteri-lh-tidak-ada-toleransi-bagi-perusak-lingkungan). Siaran pers.
+- Katadata. (2026, 4 Agustus). [Gugatan Ganti Rugi Bencana Sumatra: Dua Perusahaan Berdamai, Empat Lanjut Sidang](https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a718733bc8a3/gugatan-ganti-rugi-bencana-sumatra-dua-perusahaan-berdamai-empat-lanjut-sidang).
+- Greenpeace Indonesia. (2026, 7 September). [Hari Udara Bersih 2026: Menang di Pengadilan, Kapan Warga Menang di Udara?](https://www.greenpeace.org/indonesia/siaran-pers/67777/hari-udara-bersih-2026-menang-di-pengadilan-kapan-warga-menang-di-udara/). Siaran pers.
+- Greenpeace Indonesia. (2026, 14 September). [Greenpeace Menang, PTUN Perintahkan Pemerintah Buka SK Pencabutan Izin 4 Tambang Nikel di Raja Ampat](https://www.greenpeace.org/indonesia/siaran-pers/67809/greenpeace-menang-ptun-perintahkan-pemerintah-buka-sk-pencabutan-izin-4-tambang-nikel-di-raja-ampat/). Siaran pers.
+- Tim Advokasi Solidaritas Merauke, dimuat Greenpeace Indonesia. (2026, 21 September). [Kabar Buruk dari Papua: PTUN Jayapura Menolak Gugatan Jalan 135 km yang Membelah Hutan Adat](https://www.greenpeace.org/indonesia/siaran-pers/67882/kabar-buruk-dari-papua-ptun-jayapura-menolak-gugatan-jalan-135-km-yang-membelah-hutan-adat/). Siaran pers.
 - Spiegel, S. J., dkk. (2018). "Phasing Out Mercury? Ecological Economics and Indonesia's Small-Scale Gold Mining Sector." *Ecological Economics*, 144. [https://doi.org/10.1016/j.ecolecon.2017.07.025](https://doi.org/10.1016/j.ecolecon.2017.07.025).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Genie AI. [Drafting a Legal Opinion](https://www.genieai.co/blog/drafting-a-legal-opinion). Panduan praktis tentang ruang lingkup, asumsi, pembatasan, dan rumusan pendapat; pelengkap bagian 5.
+- Pemerintah Kabupaten Sukoharjo. (2022). [*Ringkasan Eksekutif Informasi Kinerja Pengelolaan Lingkungan Hidup Daerah (IKPLHD) Kabupaten Sukoharjo 2021*](https://portal.sukoharjokab.go.id/wp-content/uploads/2022/08/Ringkasan-Eksekutif-IKPLHD-Sukoharjo-2021.pdf). Contoh data pemerintah daerah yang dapat dipakai dalam posita dan ringkasan kebijakan; bandingkan dengan studi kasus Sungai Gupit.
+- UNDP. (2022). [*Asia in Focus: Clean Air and the Business and Human Rights Agenda*](https://www.undp.org/sites/g/files/zskgke326/files/2022-08/UNDP-BRH-Clean-Air-and-Business-and-Human-Rights-Agenda-2022_0.pdf). Kerangka tanggung jawab negara dan bisnis atas pencemaran udara; bahan untuk ringkasan kebijakan dan untuk memikirkan pelaksanaan putusan udara Jakarta.
 
 ### 5. Tautan Terkait
 

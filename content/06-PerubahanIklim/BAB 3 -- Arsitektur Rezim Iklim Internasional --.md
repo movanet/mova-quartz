@@ -56,7 +56,7 @@ graph LR
     B --> F[BAB 7: Hukum Indonesia]
 ```
 
-Bab ini merupakan kelanjutan dari [[Buku-Ajar-Hukum-06-PerubahanIklim-02-Prinsip-Hukum-Lingkungan-Internasional_BAB-02|BAB 2 tentang Prinsip-Prinsip]] dan menjadi fondasi untuk memahami kewajiban spesifik dalam [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4 (Mitigasi)]], [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5 (Adaptasi)]], dan [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|BAB 6 (Pendanaan)]].
+Bab ini merupakan kelanjutan dari [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --|BAB 2 tentang Prinsip-Prinsip]] dan menjadi fondasi untuk memahami kewajiban spesifik dalam [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4 (Mitigasi)]], [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5 (Adaptasi)]], dan [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6 (Pendanaan)]].
 
 ### 5. Peta Konsep Bab
 
@@ -95,6 +95,14 @@ Perjalanan hukum iklim internasional dimulai secara resmi pada tahun 1992. Pada 
 Mengapa disebut "konvensi kerangka" (*framework convention*)? Istilah ini merujuk pada teknik pembuatan perjanjian internasional yang sengaja dirancang bersifat umum dan fleksibel, yang kemudian dapat dikembangkan melalui protokol-protokol atau instrumen hukum tambahan.[^3] Bodansky menjelaskan bahwa pendekatan konvensi kerangka memungkinkan negara-negara untuk membangun konsensus awal tanpa harus langsung menyepakati kewajiban-kewajiban spesifik yang kontroversial.[^4] UNFCCC tidak menetapkan kewajiban emisi spesifik, melainkan menyediakan fondasi normatif dan kelembagaan yang terdiri dari beberapa elemen kunci.
 
 Pertama, Pasal 2 UNFCCC menetapkan tujuan umum konvensi yaitu stabilisasi konsentrasi gas rumah kaca. Kedua, Pasal 3 mengkodifikasi prinsip-prinsip fundamental termasuk *common but differentiated responsibilities* dan prinsip kehati-hatian. Ketiga, Pasal 4 memuat komitmen umum yang dibedakan berdasarkan kategori negara. Keempat, Pasal 7 hingga 10 membangun struktur kelembagaan termasuk Conference of the Parties (COP) dan badan-badan subsidier. Kelima, konvensi menyediakan mekanisme untuk pengembangan lebih lanjut melalui protokol dan keputusan COP.[^5]
+
+> [!example] Dari ruang kelas: Konvensi sebagai payung, protokol berdiri di bawahnya
+> Perkuliahan menggambarkan UNFCCC sebagai payung. Payung itu sendiri tidak menentukan berapa ton emisi yang harus dipangkas suatu negara; ia menetapkan tujuan, prinsip, lembaga, dan cara membuat aturan lanjutan. Di bawah payung itu berdiri dua perjanjian yang lebih rinci: Protokol Kyoto (1997) dan Persetujuan Paris (2015). Keduanya hanya dapat diikuti oleh Pihak UNFCCC, dan keduanya memakai lembaga yang sama, yaitu COP yang sekaligus bersidang sebagai pertemuan para pihak Kyoto (CMP) dan Paris (CMA).
+>
+> Gambaran ini juga menjelaskan satu salah kaprah yang sering muncul. Tidak ada "Protokol Paris". Instrumen 2015 bernama *Paris Agreement*, dalam terjemahan resmi Indonesia Persetujuan Paris, dan disahkan dengan UU No. 16 Tahun 2016. Bentuknya memang perjanjian internasional yang mengikat, tetapi namanya bukan protokol.
+
+![Lini masa rezim iklim dari UNFCCC 1992 sampai COP31 Antalya 2026, dipasangkan dengan jejak tiap tonggak dalam hukum Indonesia](hpi-bab-03-lini-masa-rezim.svg)
+*Kyoto dan Paris berdiri di atas konvensi payung yang sama; di bawah garis, jejak tiap tonggak dalam hukum dan praktik Indonesia.*
 
 > [!info] **Definisi**
 > **UNFCCC** (*United Nations Framework Convention on Climate Change*): Konvensi kerangka yang diadopsi pada 1992 sebagai fondasi rezim iklim internasional, dengan tujuan menstabilkan konsentrasi gas rumah kaca pada tingkat yang mencegah interferensi berbahaya dengan sistem iklim.
@@ -142,6 +150,9 @@ Ketiga, Pasal 4.3 hingga 4.5 membebankan kewajiban pendanaan dan transfer teknol
 > - **Non-Annex I:** Negara berkembang, termasuk Indonesia
 >
 > Pembagian ini mencerminkan prinsip CBDR, namun menjadi sumber perdebatan karena beberapa negara "berkembang" (seperti China, Korea Selatan, Singapura) kini memiliki ekonomi besar.
+
+> [!question]- Pertanyaan dari kelas: Apakah Indonesia termasuk Annex II?
+> Tidak. Indonesia bukan Annex I, apalagi Annex II. Annex II adalah bagian dari Annex I yang berisi negara-negara anggota OECD pada 1992 ditambah Uni Eropa, yang berkewajiban menyediakan pendanaan dan teknologi menurut Pasal 4 ayat (3) sampai (5) UNFCCC. Indonesia tercatat sebagai Pihak non-Annex I. Status ini berarti Indonesia penerima, bukan penyedia wajib, pendanaan iklim dalam kerangka Konvensi. Namun status non-Annex I tidak membebaskan Indonesia dari kewajiban umum Pasal 4 ayat (1), dan di bawah Persetujuan Paris semua Pihak tetap wajib menyampaikan NDC.
 
 ---
 
@@ -236,7 +247,12 @@ Penting untuk dipahami bahwa meskipun kewajiban prosedural dalam Persetujuan Par
 >
 > Target ini mencakup sektor-sektor: energi, limbah, IPPU, pertanian, dan kehutanan (FOLU).
 >
-> Lihat: [[03-Peraturan-Indonesia_NDC_Indonesia]]
+> Pada Oktober 2025 Indonesia menyampaikan [Second NDC](https://climate-laws.org/document/indonesia-nationally-determined-contribution-ndc3-0_8a89) untuk periode 2031-2035. Perubahan terpentingnya bersifat metodologis: tahun acuan 2019 dan target berupa tingkat emisi absolut, menggantikan persentase terhadap skenario BAU. Penyelenggaraannya di dalam negeri kini diatur oleh [Permen LH/BPLH No. 7 Tahun 2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) tentang Penyelenggaraan Kontribusi yang Ditetapkan Secara Nasional.
+>
+> Lihat: [NDC Indonesia](https://unfccc.int/NDCREG)
+
+> [!question]- Pertanyaan dari kelas: Kalau target NDC tidak mengikat, mengapa Indonesia mau repot menyusunnya?
+> Pertama, menyusun, menyampaikan, dan mempertahankan NDC adalah kewajiban hukum menurut Pasal 4 ayat (2) Persetujuan Paris yang telah disahkan dengan UU No. 16 Tahun 2016; yang tidak mengikat adalah pencapaian angkanya. Kedua, NDC menjadi pintu masuk pendanaan. Contohnya, Green Climate Fund pada Agustus 2020 menyetujui pembayaran berbasis hasil REDD+ sebesar sekitar USD 103,8 juta kepada Indonesia atas pengurangan emisi deforestasi periode 2014-2016 ([GCF, FP130](https://www.greenclimate.fund/project/fp130)). Pembayaran semacam itu hanya mungkin bila ada target, data, dan pelaporan yang dapat diverifikasi. Ketiga, NDC menjadi rujukan bagi kebijakan dalam negeri, termasuk perdagangan karbon.
 
 #### 3.3 Global Stocktake (GST)
 
@@ -275,6 +291,20 @@ Aspek penting dari ETF adalah fleksibilitas yang diberikan kepada negara berkemb
 > | Diferensiasi | Kategori kaku | Spektrum fleksibel |
 > | Penegakan | Sanksi | Transparansi + tekanan |
 > | Cakupan emisi | ~15% | ~97% |
+
+#### 3.5 Kewajiban Hasil dan Kewajiban Upaya
+
+Perbedaan Kyoto dan Paris paling mudah dipahami dengan dua kategori kewajiban yang dikenal dalam hukum perdata maupun hukum internasional. **Kewajiban hasil** (*obligation of result*, dalam tradisi hukum Belanda *resultaatsverbintenis*) mewajibkan tercapainya suatu keadaan tertentu; usaha keras tidak membebaskan bila hasilnya tidak tercapai. **Kewajiban upaya** atau kewajiban perilaku (*obligation of conduct*, *inspanningsverbintenis*) mewajibkan pihak berupaya sungguh-sungguh menurut standar tertentu, tanpa menjamin hasilnya.
+
+Target Protokol Kyoto bagi negara Annex I adalah kewajiban hasil: Pasal 3 Protokol mewajibkan emisi tidak melampaui jumlah yang ditetapkan dalam Annex B. Bila terlampaui, cabang penegakan Komite Kepatuhan memotong jatah periode berikutnya sebesar 1,3 kali kelebihan emisi.[^51] Persetujuan Paris mencampur keduanya. Menyiapkan, menyampaikan, dan mempertahankan NDC secara berturut-turut adalah kewajiban hasil: suatu negara melanggar bila tidak menyampaikan NDC. Mencapai target di dalam NDC adalah kewajiban upaya: Pasal 4 ayat (2) hanya mewajibkan Para Pihak "*pursue domestic mitigation measures*" dengan tujuan mencapainya. Pendapat Penasihat ICJ 2025 mengikuti pembedaan ini dan menambahkan bahwa upaya itu harus memenuhi standar uji tuntas yang ketat, serta bahwa kebebasan menentukan isi NDC dibatasi oleh tujuan 1,5°C.[^52]
+
+![Perbandingan kewajiban dalam Protokol Kyoto dan Persetujuan Paris: pemegang target, penetap angka, yang mengikat, jenis kewajiban, dan akibat kegagalan, disertai analogi pemborong dan dokter](hpi-bab-03-kewajiban-kyoto-paris.svg)
+*Kyoto mengikat angka emisi; Paris mengikat prosedur NDC dan kesungguhan upaya untuk mencapainya.*
+
+> [!example] Dari ruang kelas: Dokter tidak menjamin pasien sembuh
+> Perkuliahan memakai analogi dokter untuk menjelaskan kewajiban upaya. Seorang dokter tidak dapat dituntut hanya karena pasiennya tidak sembuh, sebab tidak ada dokter yang dapat menjanjikan kesembuhan. Yang dapat dituntut adalah bila ia tidak bekerja menurut standar profesi: salah mendiagnosis karena lalai, tidak memeriksa, atau memberi obat yang jelas keliru. Kontraktor bangunan berbeda: ia dibayar untuk menyerahkan rumah yang jadi, dan alasan "saya sudah berusaha" tidak membebaskannya.
+>
+> Dalam Persetujuan Paris, negara berada pada posisi dokter terhadap target NDC-nya: tidak tercapainya target belum tentu pelanggaran. Namun ICJ menegaskan bahwa standar profesinya tinggi. Negara yang menetapkan target terlalu rendah, tidak membuat kebijakan untuk mencapainya, atau terus memberi izin dan subsidi yang bertentangan dengan targetnya dapat dinilai tidak menjalankan uji tuntas. Dari sinilah gugatan seperti *Urgenda* dan *Neubauer* menemukan pijakannya.
 
 ---
 
@@ -326,7 +356,7 @@ graph TD
 
 **Gambar 3.1.** Struktur kelembagaan rezim iklim internasional
 
-Di bidang pendanaan, *Green Climate Fund* (GCF) yang berbasis di Incheon, Korea Selatan, merupakan mekanisme pendanaan utama di bawah UNFCCC dengan target mobilisasi USD 100 miliar per tahun. *Adaptation Fund* yang awalnya didirikan di bawah Protokol Kyoto kini juga melayani Persetujuan Paris, fokus pada proyek-proyek adaptasi di negara berkembang rentan. *Standing Committee on Finance* (SCF) memberikan panduan kepada COP tentang isu-isu keuangan iklim. Di bidang teknologi, *Technology Executive Committee* (TEC) memberikan analisis kebijakan, sementara *Climate Technology Centre and Network* (CTCN) menyediakan bantuan teknis langsung kepada negara berkembang. *Warsaw International Mechanism for Loss and Damage* (WIM) menangani isu loss and damage yang semakin penting dalam negosiasi iklim, termasuk pengoperasian dana loss and damage yang baru didirikan di COP28.[^45]
+Di bidang pendanaan, *Green Climate Fund* (GCF) yang berbasis di Incheon, Korea Selatan, merupakan entitas operasional mekanisme keuangan UNFCCC yang terbesar. Perlu dibedakan: angka USD 100 miliar per tahun pada 2020 bukan target GCF, melainkan tujuan kolektif negara maju untuk memobilisasi pendanaan iklim dari berbagai sumber. Pada COP29 di Baku (2024) tujuan itu diganti dengan [tujuan kolektif kuantitatif baru (NCQG)](https://unfccc.int/topics/climate-finance/workstreams/new-collective-quantified-goal-on-climate-finance) sekurang-kurangnya USD 300 miliar per tahun pada 2035. *Adaptation Fund* yang awalnya didirikan di bawah Protokol Kyoto kini juga melayani Persetujuan Paris, fokus pada proyek-proyek adaptasi di negara berkembang rentan. *Standing Committee on Finance* (SCF) memberikan panduan kepada COP tentang isu-isu keuangan iklim. Di bidang teknologi, *Technology Executive Committee* (TEC) memberikan analisis kebijakan, sementara *Climate Technology Centre and Network* (CTCN) menyediakan bantuan teknis langsung kepada negara berkembang. *Warsaw International Mechanism for Loss and Damage* (WIM), yang dibentuk pada COP19 di Warsawa (2013), menangani pengetahuan, koordinasi, dan dukungan teknis tentang loss and damage. WIM berbeda dari dana loss and damage. Dana itu disepakati pembentukannya di COP27 Sharm el-Sheikh (2022), dioperasionalkan di COP28 Dubai (2023), dan kini bernama [*Fund for responding to Loss and Damage*](https://unfccc.int/process-and-meetings/bodies/funds-and-financial-entities/fund-for-responding-to-loss-and-damage) (FRLD), dengan dewan dan sekretariat sendiri.[^45]
 
 ---
 
@@ -358,7 +388,7 @@ Sebagai anggota G77 + China, Indonesia secara konsisten memperjuangkan prinsip C
 
 Indonesia telah menunjukkan komitmen iklimnya melalui berbagai kontribusi substantif dalam rezim iklim internasional. Enhanced NDC Indonesia yang disampaikan pada tahun 2022 menetapkan target pengurangan emisi 31,89% secara unconditional dan 43,20% secara conditional terhadap skenario *business as usual* pada tahun 2030. Target ini mencakup seluruh sektor perekonomian utama termasuk energi, limbah, proses industri dan penggunaan produk (IPPU), pertanian, dan kehutanan.[^50]
 
-Lebih ambisius lagi, Indonesia berkomitmen untuk mencapai FOLU Net Sink pada tahun 2030, yang berarti sektor kehutanan dan penggunaan lahan akan menjadi penyerap karbon bersih. Indonesia juga tengah mengembangkan pasar karbon domestik melalui Peraturan Presiden Nomor 98 Tahun 2021 tentang Penyelenggaraan Nilai Ekonomi Karbon, yang diharapkan dapat menjadi instrumen penting dalam mencapai target NDC. Dalam diplomasi iklim, Indonesia memainkan peran aktif di forum ASEAN dan G20, termasuk mempromosikan Energy Transition Mechanism selama kepresidenan G20 Indonesia tahun 2022.
+Lebih ambisius lagi, Indonesia berkomitmen untuk mencapai FOLU Net Sink pada tahun 2030, yang berarti sektor kehutanan dan penggunaan lahan akan menjadi penyerap karbon bersih. Indonesia juga mengembangkan pasar karbon domestik. Dasarnya semula Peraturan Presiden Nomor 98 Tahun 2021 tentang Penyelenggaraan Nilai Ekonomi Karbon, yang telah dicabut dan diganti oleh [Peraturan Presiden Nomor 110 Tahun 2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional, yang berlaku sejak 10 Oktober 2025. Rinciannya dibahas di [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]]. Dalam diplomasi iklim, Indonesia memainkan peran aktif di forum ASEAN dan G20, termasuk mempromosikan Energy Transition Mechanism selama kepresidenan G20 Indonesia tahun 2022.
 
 > [!example] **Contoh: Indonesia di COP**
 > Indonesia secara aktif berpartisipasi dalam negosiasi COP. Beberapa momen penting:
@@ -366,6 +396,22 @@ Lebih ambisius lagi, Indonesia berkomitmen untuk mencapai FOLU Net Sink pada tah
 > - **COP21 Paris (2015):** Indonesia berkontribusi aktif dalam negosiasi Persetujuan Paris
 > - **COP26 Glasgow (2021):** Indonesia menandatangani *Glasgow Leaders' Declaration on Forests*
 > - **G20 Bali (2022):** Indonesia mempromosikan *Energy Transition Mechanism*
+
+> [!example] Dari ruang kelas: COP31 Antalya dan dua presiden
+> Perkuliahan menyinggung COP31 yang digelar di Antalya, Turki, pada November 2026, sebagai contoh bahwa COP adalah arena politik, bukan sekadar rapat teknis. Turki dan Australia sama-sama ingin menjadi tuan rumah, dan sengketa itu baru selesai dengan kompromi yang tidak biasa: Turki menjadi tuan rumah dan presiden COP (Murat Kurum), sedangkan Australia memegang peran "presiden negosiasi" (Chris Bowen). Hasilnya juga tidak biasa. Menurut [Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya), rancangan keputusan sampul ditolak di sidang penutup, sehingga COP31 menjadi COP pertama sejak 2009 tanpa kesepakatan politik menyeluruh. Pelajaran hukumnya terletak pada aturan pengambilan keputusan: karena COP memutus dengan konsensus, segelintir negara dapat menahan sebuah teks, dan agenda yang tidak selesai dibawa ke sidang berikutnya menurut aturan 16 rancangan aturan prosedur.
+
+### 6. Perkembangan Terkini (per Desember 2026)
+
+Arsitektur rezim yang diuraikan di atas diuji keras sepanjang 2026. Butir-butir berikut memperbarui bab ini.
+
+1. **COP31 tanpa keputusan sampul.** COP31 di Antalya (9-22 November 2026) berakhir tanpa keputusan politik menyeluruh; keputusan yang diadopsi sebagian besar prosedural. Program kerja mitigasi dan panduan lanjutan NDC tidak disepakati dan dibawa ke sidang Bonn Juni 2027 berdasarkan aturan 16 ([Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Ini menguji sub-bab 4.1: tanpa pemungutan suara, konsensus menjadi hak veto de facto. COP32 dijadwalkan di Ethiopia pada November 2027.
+2. **Global Stocktake kedua dimulai.** GST kedua diluncurkan di COP31 dan berlangsung sampai 2028, mengikuti siklus lima tahunan yang diuraikan pada sub-bab 3.3 ([Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Belum pasti laporan IPCC AR7 tersedia tepat waktu untuk mendukungnya.
+3. **Amerika Serikat keluar dari Persetujuan Paris.** Penarikan diri AS berlaku efektif 27 Januari 2026, satu tahun setelah pemberitahuannya diterima, sesuai [Pasal 28 Persetujuan Paris](https://unfccc.int/sites/default/files/english_paris_agreement.pdf). Persetujuan tetap berlaku bagi Pihak lain; inilah perbedaan perjanjian multilateral dengan kontrak dua pihak.
+4. **Perintah keluar dari UNFCCC dan IPCC.** Pada Januari 2026 Presiden AS memerintahkan penarikan diri dari UNFCCC, IPCC, dan sejumlah badan lain termasuk Green Climate Fund ([Climate Home News](https://climatechangenews.com/2026/01/08/trump-to-pull-us-out-of-un-climate-convention-and-climate-science-body/)). Menurut Pasal 25 UNFCCC, penarikan dari Konvensi baru berlaku satu tahun setelah pemberitahuan diterima depositari, sehingga tanggal efektifnya bergantung pada kapan pemberitahuan itu disampaikan. Sah tidaknya penarikan tanpa persetujuan Senat masih diperdebatkan di AS.
+5. **Pendanaan: target lama, tanpa uang baru.** NCQG sebesar USD 300 miliar per tahun pada 2035 tetap berlaku, tetapi COP31 tidak menghasilkan janji pendanaan baru yang berarti ([Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya)). Ini menegaskan koreksi pada sub-bab 4.4: angka-angka pendanaan adalah tujuan kolektif, bukan kewajiban yang dapat ditagih dari satu negara tertentu.
+6. **Green Climate Fund mencetak rekor.** Pada rapat dewan B.46 (Oktober 2026), GCF menyetujui sekitar USD 1,97 miliar untuk 21 proyek, terbesar dalam satu rapat, dengan total persetujuan 2026 sekitar USD 3,3 miliar ([GCF](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver)). Lembaga pendanaan tetap bekerja meskipun proses politik di COP buntu.
+7. **Dana loss and damage mulai menyalurkan hibah.** Dewan FRLD pada Oktober 2026 menyetujui hibah USD 20 juta untuk Nepal ([MyRepublica](https://www.myrepublica.nagariknetwork.com/news/loss-and-damage-fund-board-approves-20-million-grant-for-nepal-93-27.html)). Dana yang dibentuk di COP27 dan dioperasionalkan di COP28 kini benar-benar berfungsi.
+8. **NDC Indonesia dan aturan pelaksananya.** Indonesia telah menyampaikan Second NDC pada Oktober 2025 dengan tahun acuan 2019 dan target tingkat emisi absolut. Penilaian [Climate Action Tracker (September 2026)](https://climateactiontracker.org/countries/indonesia/2026-09-28/targets/) menunjukkan dokumen ini belum memperkuat target 2030. Di dalam negeri, Permen LH/BPLH No. 7 Tahun 2026 menjadi aturan pelaksana NDC dan mencabut Permen LHK 12/2024 tentang NDC.
 
 ---
 
@@ -400,6 +446,8 @@ Pasal 4.3 Persetujuan Paris menyatakan bahwa NDC setiap Pihak harus mencerminkan
 3. **Sintesis:** Jika Anda adalah negosiator Indonesia di COP, bagaimana Anda akan mempertahankan posisi bahwa NDC Indonesia sudah mencerminkan "highest possible ambition"?
 
 4. **Aplikasi:** Menurut Anda, bagaimana Global Stocktake 2023 dapat mempengaruhi NDC Indonesia berikutnya? Langkah apa yang harus diambil pemerintah?
+
+5. **Pembaruan 2025-2026:** Indonesia telah menyampaikan Second NDC (Oktober 2025) dengan tahun acuan 2019 dan target emisi absolut, sementara ICJ (Juli 2025) menyatakan kebebasan negara menentukan isi NDC dibatasi oleh tujuan 1,5°C dan standar uji tuntas yang ketat. Dengan dua perkembangan ini, apakah "highest possible ambition" kini menjadi ukuran yang dapat diuji di pengadilan? Gunakan pembedaan kewajiban hasil dan kewajiban upaya pada sub-bab 3.5!
 
 > [!note] **Petunjuk Diskusi**
 > Kasus ini dapat didiskusikan dalam format simulasi negosiasi (45-60 menit). Bagi kelas menjadi delegasi berbagai negara (Indonesia, EU, Small Island States, AS, China) dan simulasikan diskusi tentang ambisi NDC.
@@ -448,6 +496,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 4. Analisis kelebihan dan kekurangan sistem NDC dibandingkan target yang dinegosiasikan!
 
 5. Cari informasi tentang hasil COP terbaru dan identifikasi keputusan penting yang relevan dengan Indonesia!
+
+6. Gunakan analogi dokter dan pemborong untuk menjelaskan perbedaan kewajiban dalam Protokol Kyoto dan Persetujuan Paris. Dalam keadaan apa sebuah negara dapat dikatakan melanggar Persetujuan Paris walaupun tidak ada target angka yang mengikat?
+
+7. COP31 di Antalya berakhir tanpa keputusan sampul karena rancangannya ditolak sejumlah negara. Jelaskan mengapa hal ini dapat terjadi dengan merujuk pada cara COP mengambil keputusan, dan apa akibatnya bagi agenda yang belum selesai!
 
 ---
 
@@ -503,7 +555,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-b, 4-c, 5-c, 6-S, 7-B, 8-S, 9-B, 10-S
 
@@ -515,7 +567,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -546,9 +598,9 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- United Nations Framework Convention on Climate Change, 1992. [[01-Traktat_UNFCCC_1992]]
-- Kyoto Protocol, 1997. [[01-Traktat_Kyoto_Protocol_1997]]
-- Paris Agreement, 2015. [[01-Traktat_Paris_Agreement_2015]]
+- United Nations Framework Convention on Climate Change, 1992. [UNFCCC 1992](https://unfccc.int/resource/docs/convkp/conveng.pdf)
+- Kyoto Protocol, 1997. [Protokol Kyoto 1997](https://unfccc.int/kyoto_protocol)
+- Paris Agreement, 2015. [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement)
 
 **Sumber Sekunder:**
 - Bodansky, D., Brunnée, J., & Rajamani, L. (2017). *International Climate Change Law*. Oxford: OUP.
@@ -557,22 +609,27 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 **Sumber Pendukung:**
 - UNFCCC. (2023). *Technical dialogue of the first global stocktake: Synthesis report*.
-- Indonesia Enhanced NDC, 2022. [[03-Peraturan-Indonesia_NDC_Indonesia]]
+- Indonesia Enhanced NDC, 2022. [NDC Indonesia](https://unfccc.int/NDCREG)
+
+**Bacaan lanjutan pilihan pengajar**
+- Maslin, M. (2021). [*Climate Change: A Very Short Introduction*](https://global.oup.com/academic/product/climate-change-a-very-short-introduction-9780198867869) (edisi ke-4). Oxford: OUP. Dibaca untuk kisah ringkas perjalanan Kyoto dari 1997 sampai berlaku pada 2005 dan kegagalan Kopenhagen.
+- Chatham House (2025). ["The ICJ's climate ruling: Is inaction on climate change now a legal liability?"](https://www.chathamhouse.org/2025/08/icjs-climate-ruling-inaction-climate-change-now-legal-liability). Dibaca untuk melihat bagaimana pendapat ICJ mengubah cara membaca kewajiban NDC pada sub-bab 3.5.
+- Republik Indonesia (2025). [*Second Nationally Determined Contribution*](https://climate-laws.org/document/indonesia-nationally-determined-contribution-ndc3-0_8a89). Dibaca langsung dari sumbernya untuk membandingkan rumusan target dengan Enhanced NDC 2022 pada Studi Kasus.
 
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[01-Traktat_UNFCCC_1992]] - Teks konvensi kerangka
-- [[01-Traktat_Kyoto_Protocol_1997]] - Teks protokol pertama
-- [[01-Traktat_Paris_Agreement_2015]] - Teks persetujuan terkini
-- [[03-Peraturan-Indonesia_NDC_Indonesia]] - Kontribusi nasional Indonesia
+- [UNFCCC 1992](https://unfccc.int/resource/docs/convkp/conveng.pdf) - Teks konvensi kerangka
+- [Protokol Kyoto 1997](https://unfccc.int/kyoto_protocol) - Teks protokol pertama
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Teks persetujuan terkini
+- [NDC Indonesia](https://unfccc.int/NDCREG) - Kontribusi nasional Indonesia
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-02-Prinsip-Hukum-Lingkungan-Internasional_BAB-02|BAB 2: Prinsip-Prinsip Hukum Lingkungan Internasional]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4: Kewajiban Mitigasi dalam Hukum Internasional]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 2 -- Prinsip-Prinsip Hukum Lingkungan Internasional --|BAB 2: Prinsip-Prinsip Hukum Lingkungan Internasional]]
+- → [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4: Kewajiban Mitigasi dalam Hukum Internasional]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 
@@ -677,6 +734,10 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 [^49]: Fitrian Ardiansyah, 'Indonesia's Climate Politics: Navigating Between Forests and Fossil Fuels' in Paul G Harris (ed), *Routledge Handbook of Global Environmental Politics* (2nd edn, Routledge 2022) 380-395.
 
 [^50]: Government of Indonesia, *Enhanced Nationally Determined Contribution* (2022) submitted to UNFCCC NDC Registry.
+
+[^51]: Kyoto Protocol to the United Nations Framework Convention on Climate Change (adopted 11 December 1997, entered into force 16 February 2005) 2303 UNTS 162, art 3; Decision 27/CMP.1, 'Procedures and mechanisms relating to compliance under the Kyoto Protocol' (2005) Annex, section XV para 5.
+
+[^52]: *Obligations of States in respect of Climate Change* (Advisory Opinion) [2025] ICJ, 23 July 2025.
 
 ---
 

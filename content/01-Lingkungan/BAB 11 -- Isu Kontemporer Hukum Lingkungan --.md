@@ -82,7 +82,7 @@ Pilar pertama dibahas di mata kuliah Hukum Perubahan Iklim, pilar kedua pada sub
 
 #### 2.2 Kebijakan Indonesia
 
-Di Indonesia, ekonomi hijau tersebar dalam dokumen perencanaan dan peraturan sektoral, bukan dalam satu undang-undang. [Perpres 98/2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021) tentang Penyelenggaraan Nilai Ekonomi Karbon memberi insentif bagi kegiatan rendah karbon dan disinsentif bagi kegiatan tinggi karbon; rinciannya pokok bahasan HKL-302. [RPJMN 2020–2024 (Perpres 18/2020)](https://peraturan.go.id/id/perpres-no-18-tahun-2020) memuat pembangunan rendah karbon, ketahanan iklim, dan ekonomi sirkular; periode itu sudah berakhir dan digantikan [RPJMN 2025–2029 (Perpres 12/2025)](https://peraturan.go.id/id/perpres-no-12-tahun-2025). RPJMN mengarahkan program pemerintah, tetapi tidak melahirkan hak yang dapat digugat warga.
+Di Indonesia, ekonomi hijau tersebar dalam dokumen perencanaan dan peraturan sektoral, bukan dalam satu undang-undang. Instrumen nilai ekonomi karbon, yang memberi insentif bagi kegiatan rendah karbon dan disinsentif bagi kegiatan tinggi karbon, semula diatur [Perpres 98/2021](https://peraturan.go.id/id/perpres-no-98-tahun-2021). Perpres itu telah dicabut dan diganti [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional, yang berlaku sejak 10 Oktober 2025. Rinciannya pokok bahasan HKL-302; yang perlu diingat di sini, rujukan pada Perpres 98/2021 dalam tulisan sebelum Oktober 2025 kini menunjuk peraturan yang sudah tidak berlaku. [RPJMN 2020–2024 (Perpres 18/2020)](https://peraturan.go.id/id/perpres-no-18-tahun-2020) memuat pembangunan rendah karbon, ketahanan iklim, dan ekonomi sirkular; periode itu sudah berakhir dan digantikan [RPJMN 2025–2029 (Perpres 12/2025)](https://peraturan.go.id/id/perpres-no-12-tahun-2025). RPJMN mengarahkan program pemerintah, tetapi tidak melahirkan hak yang dapat digugat warga.
 
 #### 2.3 Transisi energi
 
@@ -120,7 +120,7 @@ Taksonomi adalah sistem klasifikasi kegiatan ekonomi menurut dampak lingkunganny
 | **Kuning** | Tidak merugikan lingkungan secara signifikan dan sedang dalam transisi |
 | **Merah** | Berdampak negatif terhadap lingkungan |
 
-OJK kemudian menyempurnakannya menjadi Taksonomi untuk Keuangan Berkelanjutan Indonesia (TKBI). Taksonomi bukan larangan, melainkan kamus: ia menentukan kegiatan mana yang boleh diberi label hijau dalam produk keuangan.
+OJK kemudian menyempurnakannya menjadi Taksonomi untuk Keuangan Berkelanjutan Indonesia (TKBI); versi terbarunya, [TKBI Versi 3](https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Pages/TKBI-Versi-3-2026.aspx), diterbitkan pada 5 Februari 2026. Taksonomi bukan larangan, melainkan kamus: ia menentukan kegiatan mana yang boleh diberi label hijau dalam produk keuangan.
 
 #### 3.3 Obligasi hijau
 
@@ -156,6 +156,47 @@ Di Indonesia, pengungkapan ESG berjalan di tiga jalur.
 | **Pemeringkatan ESG** | Penilaian oleh lembaga pemeringkat independen |
 
 Kinerja ESG yang baik umumnya membuka akses ke pembiayaan hijau yang lebih murah, menarik investor institusional, dan mengurangi risiko regulasi; kinerja yang buruk membawa risiko divestasi, kesulitan pembiayaan, litigasi, dan reputasi negatif. Namun indeks dan peringkat ESG disusun lembaga swasta dengan metodologi masing-masing. Peringkat tinggi bukan bukti ketaatan hukum, yang tetap diukur dengan izin, baku mutu, dan putusan pengadilan.
+
+#### 3.6 Laporan keberlanjutan, uji tuntas, dan aturan Uni Eropa
+
+**Isi laporan keberlanjutan.** Laporan keberlanjutan memuat informasi yang tidak ada dalam laporan keuangan: jejak karbon, pemakaian energi dan air, pengolahan limbah, jam kerja dan pekerja anak, serta hubungan dengan masyarakat sekitar. Agar laporan dapat dibandingkan, perusahaan memakai standar. Yang paling luas dipakai adalah [Standar GRI](https://www.globalreporting.org/standards/) (*Global Reporting Initiative*), yang tersusun per topik dengan nomor, misalnya GRI 303 untuk air dan efluen. Seorang sarjana hukum yang membaca laporan keberlanjutan perlu tahu standar mana yang dipakai, karena standar itulah yang menentukan apa yang wajib diungkapkan dan apa yang boleh dilewati.
+
+**Dua instrumen Uni Eropa.** Uni Eropa memisahkan kewajiban melapor dari kewajiban bertindak. [Corporate Sustainability Reporting Directive (CSRD), Directive (EU) 2022/2464](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2464), mewajibkan perusahaan tertentu melaporkan dampak dan risiko keberlanjutannya. [Corporate Sustainability Due Diligence Directive (CSDDD), Directive (EU) 2024/1760](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1760), melangkah lebih jauh: perusahaan besar wajib melakukan uji tuntas (*due diligence*), yaitu mengidentifikasi dampak buruk terhadap hak asasi manusia dan lingkungan dalam kegiatannya sendiri, anak perusahaannya, dan mitra usahanya dalam rantai kegiatan, lalu mencegah, menghentikan, dan memulihkannya, menyediakan saluran pengaduan, memantau, dan melaporkannya.
+
+![Rantai pasok baterai kendaraan listrik dan langkah uji tuntas CSDDD](bab-11-rantai-pasok-uji-tuntas.svg)
+
+*Gambar 11.2 — Uji tuntas menelusuri rantai pasok dari pasar ke tambang.*
+
+Gambar 11.2 menunjukkan mengapa aturan Eropa penting bagi Indonesia. Yang terikat CSDDD adalah perusahaan besar, tetapi yang diperiksa adalah kegiatan mitranya di hulu, termasuk tambang dan smelter di Indonesia. Dalam praktik, kewajiban itu turun melalui kontrak: pembeli Eropa meminta pemasoknya membuka data, mengizinkan audit, dan memperbaiki pelanggaran. Pemasok yang tidak sanggup akan kehilangan pembeli, meskipun tidak ada hukum Indonesia yang dilanggarnya.
+
+**Aturan yang berubah sebelum berlaku penuh.** Kedua instrumen itu diubah sebelum sempat berlaku penuh. Paket Omnibus I diusulkan Komisi Eropa pada Februari 2025 untuk menyederhanakannya. Menurut ringkasan [Clifford Chance (Februari 2026)](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html), hasil akhirnya mempersempit CSDDD menjadi perusahaan dengan lebih dari 5.000 pekerja dan omzet di atas EUR 1,5 miliar, menunda kepatuhannya sampai 26 Juli 2029, menghapus rezim tanggung gugat perdata yang diseragamkan di tingkat UE, dan menghapus kewajiban rencana transisi iklim; CSRD dipersempit menjadi perusahaan dengan lebih dari 1.000 pekerja dan omzet di atas EUR 450 juta. Bacalah teks konsolidasinya sebelum mengutip ambang mana pun.
+
+Satu instrumen lain berlaku lebih dekat. [Regulation (EU) 2023/1115](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1115) tentang produk bebas deforestasi (EUDR) melarang komoditas seperti minyak sawit, kopi, kakao, karet, dan kayu masuk pasar UE kecuali bebas deforestasi dan diproduksi sesuai hukum negara asalnya. Menurut [Access2Markets](https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation), kewajiban itu berlaku bagi operator besar dan menengah mulai 30 Desember 2026. Syarat "sesuai hukum negara asal" membuat hukum Indonesia, termasuk hak tenurial masyarakat atas lahan, ikut diperiksa oleh pembeli di Eropa.
+
+![Lini masa CSRD, CSDDD, EUDR, Directive 2024/825, dan Omnibus I, 2022 sampai 2029](bab-11-lini-masa-esg-ue.svg)
+
+*Gambar 11.3 — Lini masa aturan keberlanjutan Uni Eropa, 2022 sampai 2029.*
+
+> [!example] Dari ruang kelas: Dua lapis uji tuntas bagi eksportir
+> Pertanyaan yang muncul di kelas datang dari mahasiswa yang bekerja dekat dengan rantai nilai ekspor. Jawabannya: eksportir ke Uni Eropa menghadapi dua lapis pemeriksaan. Lapis pertama menyangkut produknya sendiri, yang tidak boleh mengandung bahan kimia yang dibatasi di pasar tujuan, misalnya timbal dalam cat mainan; pengujiannya kadang harus dilakukan di luar negeri karena laboratorium yang sesuai belum tersedia. Lapis kedua menyangkut cara produk itu dibuat. Contohnya industri tekstil dengan rantai panjang dari benang, kain, sampai pencelupan: bila tahap pencelupan mencemari sungai, produk akhirnya dapat ditolak pembeli, sekalipun pabrik penjahitnya bersih. Karena itulah importir meminta eksportir melakukan uji tuntas atas pemasoknya sendiri, dan laporan keberlanjutan menjadi syarat dagang, bukan sekadar citra.
+
+#### 3.7 Tanggung jawab korporasi: dari UNGP sampai menembus tabir perseroan
+
+**Tanggung jawab untuk menghormati.** Prinsip-Prinsip Panduan PBB tentang Bisnis dan Hak Asasi Manusia (*UN Guiding Principles on Business and Human Rights*, UNGP), yang didukung Dewan Hak Asasi Manusia PBB pada 2011, membagi peran menjadi tiga: negara wajib melindungi, perusahaan bertanggung jawab menghormati (*to respect*), dan korban berhak atas pemulihan. Tanggung jawab perusahaan itu tidak bergantung pada apakah negara tempatnya beroperasi menegakkan hukumnya. UNGP sendiri bukan perjanjian yang mengikat, tetapi CSDDD dan banyak syarat pembiayaan menerjemahkannya menjadi kewajiban.
+
+**Gugatan lintas negara.** Bila hukum di negara tempat kerugian terjadi tidak memadai, korban kadang menggugat perusahaan induk di negara asalnya. Contoh yang paling dekat dengan Indonesia adalah gugatan empat nelayan Pulau Pari, Kepulauan Seribu, terhadap Holcim di Swiss.
+
+> [!example] Dari ruang kelas: Mengapa nelayan Pulau Pari menggugat di Swiss
+> Pulau Pari makin sering terendam banjir rob. Empat warganya menggugat Holcim, produsen semen yang berkantor pusat di Swiss, dengan dalil bahwa emisi historis perusahaan itu ikut menyebabkan kenaikan muka laut. Mereka menuntut, antara lain, ganti rugi sebanding kontribusi emisi Holcim, dana perlindungan banjir, dan pengurangan emisi. Pengadilan Kanton Zug menyatakan gugatan itu dapat diterima pada Desember 2025, dan menurut [ECCHR](https://www.ecchr.eu/en/press-release/zuger-gericht-erklaert-klimaklage-gegen-holcim-fuer-zulaessig/) dan [Swissinfo](https://www.swissinfo.ch/eng/emissions-reduction/explainer-swiss-court-admits-indonesia-islanders-climate-case-against-holcim/90676675), inilah gugatan iklim pertama terhadap korporasi besar yang dinyatakan dapat diterima di Swiss. Perhatikan batasnya: putusan itu hanya menyangkut syarat formil, belum final karena Holcim menyatakan akan banding, dan pokok perkaranya, seperti hubungan sebab-akibat dan besarnya ganti rugi, belum diperiksa. Pelajarannya bagi bab ini: forum dapat dipilih, dan perusahaan induk tidak selalu terlindung oleh jarak.
+
+**Menembus tabir perseroan.** Hukum perseroan Indonesia berpangkal pada tanggung jawab terbatas. Pasal 3 ayat (1) [UU 40/2007 tentang Perseroan Terbatas](https://peraturan.go.id/id/uu-no-40-tahun-2007) menyatakan pemegang saham tidak bertanggung jawab secara pribadi atas perikatan perseroan dan tidak menanggung kerugian melebihi saham yang dimilikinya. Ayat (2) membuka pengecualian, antara lain bila pemegang saham dengan itikad buruk memanfaatkan perseroan untuk kepentingan pribadi, atau terlibat dalam perbuatan melawan hukum yang dilakukan perseroan. Inilah yang disebut menembus tabir perseroan (*piercing the corporate veil*): tanggung jawab dibebankan kepada pemegang saham karena ia menyalahgunakan perseroan.
+
+Doktrin itu perlu dibedakan dari tanggung jawab perusahaan induk atas dasar kewajiban kehati-hatiannya sendiri (*duty of care*). Dalam *Vedanta Resources v Lungowe* (2019), Mahkamah Agung Inggris menerima bahwa perusahaan induk dapat memikul kewajiban kehati-hatian terhadap warga yang terdampak kegiatan anak perusahaannya, misalnya bila induk menetapkan dan mengendalikan kebijakan lingkungan anak perusahaan itu. Di sini tabir tidak ditembus; induk digugat atas perbuatannya sendiri.
+
+> [!example] Dari ruang kelas: Pemegang saham restoran ayam goreng
+> Analogi yang dipakai di kelas: Saudara memegang saham perusahaan ayam goreng, lalu pembeli keracunan. Pada umumnya Saudara cukup berkata "saya hanya pemegang saham", dan kerugian Saudara terbatas pada nilai saham. Tetapi bila ditemukan surel Saudara yang memerintahkan agar ayam yang sudah mati tetap dipakai supaya untung, Saudara tidak lagi sekadar pemodal. Saudara ikut dalam perbuatan melawan hukum itu, dan tabir perseroan dapat ditembus. Di kelas dicatat pula bahwa pola ini muncul dalam kasus lingkungan: jejak perintah, misalnya surel direksi atau pemilik, sering menjadi bukti yang menentukan.
+
+**Pidana korporasi dan pemilik manfaat.** Pasal 116 UU 32/2009 mengatur tindak pidana lingkungan yang dilakukan oleh, untuk, atau atas nama badan usaha: tuntutan dapat ditujukan kepada badan usahanya dan/atau kepada orang yang memberi perintah atau memimpin kegiatan itu. KUHP baru menegaskan hal yang sama dalam rumusan umum: Pasal 45 [UU 1/2023](https://peraturan.go.id/id/uu-no-1-tahun-2023) menyatakan korporasi merupakan subjek tindak pidana. Dalam praktik, yang paling dulu terseret biasanya direksi di Indonesia, sedangkan pemilik modal dapat bersembunyi di balik rangkaian perusahaan di beberapa negara. Untuk menelusurinya, [Perpres 13/2018](https://peraturan.go.id/id/perpres-no-13-tahun-2018) mewajibkan korporasi mengenali dan melaporkan pemilik manfaatnya (*beneficial owner*), yaitu orang perseorangan yang pada akhirnya menikmati atau mengendalikan korporasi, berapa pun lapis perusahaan di antaranya.
 
 ### 4. Ekonomi Sirkular dan Tanggung Jawab Produsen
 
@@ -226,11 +267,13 @@ Pembahasan mendalam tersedia di [[01-Lingkungan/Lanjutan/BAB 2 -- Hukum Bahan Ki
 
 ### 8. Jejak Lingkungan Kecerdasan Buatan dan Pusat Data
 
-Kecerdasan buatan (*artificial intelligence*, AI) berjalan di pusat data, gedung berisi ribuan server yang memakai listrik untuk komputasi dan pendinginan; pendinginan evaporatif juga menguapkan air. Menurut [Badan Energi Internasional (IEA)](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai), pusat data memakai sekitar 415 TWh listrik pada 2024, kira-kira 1,5 persen konsumsi listrik dunia, dan angkanya diperkirakan naik menjadi sekitar 945 TWh pada 2030.
+Kecerdasan buatan (*artificial intelligence*, AI) berjalan di pusat data, gedung berisi ribuan server yang memakai listrik untuk komputasi dan pendinginan; pendinginan evaporatif juga menguapkan air. Menurut [Badan Energi Internasional (IEA)](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary), pusat data memakai sekitar 485 TWh listrik pada 2025, dan angkanya diperkirakan naik menjadi sekitar 950 TWh pada 2030. Laporan IEA sebelumnya mencatat sekitar 415 TWh untuk 2024; angka semacam ini diperbarui hampir setiap tahun, sehingga sebutlah tahun dan edisi laporannya.
 
 Hukum dapat menjangkau dampak ini lewat pengungkapan, standar kinerja, atau perizinan. Uni Eropa memakai jalan pertama: Pasal 12 [Energy Efficiency Directive (EU) 2023/1791](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L1791) mewajibkan pusat data berdaya minimal 500 kW melaporkan setiap tahun data energi, pemakaian air, dan energi terbarukannya. Kewajiban itu mengikat dan dapat ditegakkan; kelemahannya adalah bahwa basis datanya hanya dipublikasikan secara agregat, bukan per fasilitas. [EU AI Act, Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng), hanya mewajibkan penyedia model AI serbaguna mendokumentasikan konsumsi energi modelnya yang diketahui atau diperkirakan ([Annex XI](https://artificialintelligenceact.eu/annex/11/)); tidak ada batas energi atau air.
 
 Indonesia memakai jalan ketiga, tetapi dengan ukuran yang berbeda. Pusat data (KBLI 63111/63112) disaring kewajiban AMDAL-nya oleh [Permen LHK 4/2021](https://peraturan.go.id/id/permen-lhk-no-4-tahun-2021): AMDAL diwajibkan bila luas lahan atau luas bangunannya melampaui ambang tertentu, dan di bawah ambang itu cukup UKL-UPL atau SPPL. Ukurannya luas lahan dan lantai, bukan daya listrik atau pemakaian air. Akibatnya, pusat data yang padat daya di lahan sempit dapat lolos dari AMDAL.
+
+Dua perkembangan perlu diikuti. Uni Eropa mengusulkan [Cloud and AI Development Act (CADA)](https://digital-strategy.ec.europa.eu/lt/library/proposal-cloud-and-ai-development-act-cada) pada 3 Juni 2026. Usulan itu bertujuan melipatgandakan kapasitas pusat data UE sedikitnya tiga kali, sambil memasang kewajiban efisiensi energi; ia masih harus dibahas Parlemen dan Dewan. Di Indonesia, menurut [pemberitaan Bisnis.com (November 2026)](https://teknologi.bisnis.com/read/20261118/84/2022355/data-center-bakal-diatur-berdasarkan-konsumsi-listrik), pemerintah menyiapkan rancangan Perpres yang akan mengelompokkan pusat data menurut beban listrik peralatan TI dan menetapkan batas efisiensi energi (PUE) dan air (WUE). Rancangan itu belum terbit. Bila kelak terbit, ia memakai ukuran daya dan air, sedangkan penapisan AMDAL dalam Permen LHK 4/2021 tetap memakai ukuran luas; keduanya perlu dibaca bersama.
 
 Pembahasan mendalam tersedia di [[01-Lingkungan/Lanjutan/BAB 5 -- Kecerdasan Buatan dan Lingkungan --|Jalur Lanjutan BAB 5: Kecerdasan Buatan dan Lingkungan]].
 
@@ -267,6 +310,28 @@ Dasar hukumnya di Indonesia antara lain kewajiban pemulihan fungsi lingkungan hi
 
 Pembahasan mendalam tentang KM-GBF, UU 32/2024, perlindungan habitat, dan perdagangan satwa liar tersedia di [[01-Lingkungan/Lanjutan/BAB 6 -- Keanekaragaman Hayati dan Perlindungan Habitat --|Jalur Lanjutan BAB 6: Keanekaragaman Hayati dan Perlindungan Habitat]].
 
+### 11. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Apakah perusahaan Indonesia terikat CSDDD?
+> Pada umumnya tidak secara langsung. CSDDD mengikat perusahaan yang memenuhi ambang pekerja dan omzetnya, termasuk perusahaan dari luar UE yang omzetnya di UE melampaui ambang tertentu; ambang itu dipersempit oleh Omnibus I. Namun perusahaan Indonesia terkena secara tidak langsung sebagai pemasok. Pembeli Eropa yang wajib melakukan uji tuntas akan memasukkan kewajiban itu ke dalam kontrak pembelian, meminta data, dan dapat memutus hubungan bila dampak buruk tidak diperbaiki. Bagi pemasok, kewajibannya lahir dari kontrak, bukan dari hukum Indonesia.
+
+> [!question]- Pertanyaan dari kelas: Apa bedanya laporan keberlanjutan dengan AMDAL?
+> AMDAL adalah kajian sebelum kegiatan dimulai, disusun untuk memperoleh persetujuan lingkungan, dan berlaku untuk satu rencana usaha di satu lokasi. Laporan keberlanjutan adalah pengungkapan berkala tentang kinerja seluruh perusahaan yang sudah berjalan, ditujukan kepada investor, pembeli, dan publik. AMDAL diuji oleh pemerintah; laporan keberlanjutan dinilai pasar. Keduanya dapat saling menguji: janji pengelolaan dalam AMDAL dapat dicocokkan dengan apa yang dilaporkan bertahun-tahun kemudian.
+
+> [!question]- Pertanyaan dari kelas: Bila pemilik modal bersembunyi di balik perusahaan luar negeri, siapa yang dapat dimintai pertanggungjawaban?
+> Yang paling mudah dijangkau adalah korporasi di Indonesia dan orang yang memberi perintah atau memimpin kegiatannya (Pasal 116 UU 32/2009). Pemilik modal di luar negeri dapat dijangkau bila ada bukti keterlibatannya: perintah, aliran dana, atau penyalahgunaan perseroan (Pasal 3 ayat (2) UU 40/2007). Data pemilik manfaat menurut Perpres 13/2018 membantu menelusuri siapa orangnya. Jurnalisme investigasi dan kebocoran dokumen seperti Panama Papers sering menjadi pintu masuknya, tetapi di pengadilan semua itu tetap harus dibuktikan.
+
+### 12. Perkembangan Terkini (per Desember 2026)
+
+- **Nilai ekonomi karbon.** [Perpres 110/2025](https://peraturan.go.id/id/perpres-no-110-tahun-2025) mencabut Perpres 98/2021 dan berlaku sejak 10 Oktober 2025. Teks bagian 2.2 telah disesuaikan.
+- **Taksonomi.** OJK menerbitkan [TKBI Versi 3](https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Pages/TKBI-Versi-3-2026.aspx) pada 5 Februari 2026. Klasifikasi "hijau" dalam produk keuangan Indonesia kini merujuk versi ini.
+- **Standar pengungkapan keberlanjutan.** Menurut [IDXChannel](https://www.idxchannel.com/market-news/ojk-pastikan-standar-ifrs-untuk-laporan-esg-berlaku-efektif-mulai-1-januari-2027/all), standar pengungkapan keberlanjutan berbasis IFRS S1 dan S2 mulai berlaku 1 Januari 2027; IFRS S2 khusus mengatur pengungkapan terkait iklim. Pengungkapan ESG di Indonesia bergerak dari format laporan POJK 51/2017 ke standar yang dapat dibandingkan secara internasional.
+- **Omnibus I.** Menurut [Clifford Chance](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html), perubahan CSDDD dan CSRD disepakati awal 2026: ambang dipersempit dan kepatuhan CSDDD ditunda sampai 26 Juli 2029. Angka ambang dalam bagian 3.6 berasal dari ringkasan itu; periksalah teks resmi di EUR-Lex.
+- **EUDR.** Menurut [Access2Markets](https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation), kewajiban EUDR berlaku bagi operator besar dan menengah mulai 30 Desember 2026. Eksportir sawit, kopi, kakao, karet, dan kayu dari Indonesia perlu membuktikan asal dan legalitas lahannya.
+- **Klaim hijau.** Directive 2024/825 diterapkan mulai 27 September 2026, sedangkan Green Claims Directive masih berstatus *Blocked* (bagian 5.2).
+- **Gugatan Pulau Pari.** Gugatan terhadap Holcim dinyatakan dapat diterima oleh Pengadilan Kanton Zug pada Desember 2025 ([Loyens & Loeff](https://www.loyensloeff.com/insights/news--events/news/swiss-court-declares-private-climate-lawsuit-against-a-corporation-admissible-for-the-first-time--why-it-matters-for-swiss-companies/); [The Jakarta Post](https://www.thejakartapost.com/indonesia/2025/12/23/swiss-court-admits-north-jakarta-islanders-climate-case-against-holcim)). Putusan itu belum final, dan pokok perkaranya belum diperiksa.
+- **Pusat data.** IEA memperkirakan konsumsi listrik pusat data naik dari sekitar 485 TWh (2025) menjadi sekitar 950 TWh (2030). Uni Eropa mengusulkan CADA pada 3 Juni 2026; rancangan Perpres pusat data Indonesia belum terbit (bagian 8).
+
 ---
 
 ## C. PENUTUP
@@ -279,6 +344,8 @@ Pembahasan mendalam tentang KM-GBF, UU 32/2024, perlindungan habitat, dan perdag
 4. EPR di Indonesia bersumber dari Pasal 15 UU 18/2008, dirinci dalam PP 81/2012 dan Permen LHK P.75/2019 (target 30 persen pada 2029), dan paling tegas dalam kewajiban penarikan kembali sampah yang mengandung B3 menurut Pasal 11 PP 27/2020.
 5. Greenwashing belum diatur secara khusus di Indonesia, tetapi dapat dijangkau Pasal 8 ayat (1) huruf f UU 8/1999. Di Uni Eropa, Directive 2024/825 diterapkan mulai 27 September 2026, sedangkan Green Claims Directive berstatus *Blocked* dan belum ditarik.
 6. Limbah baterai, PFAS, jejak lingkungan pusat data, karhutla, dan target 30x30 memiliki pola yang sama: instrumen dasarnya ada, tetapi parameter, peraturan pelaksana, atau lembaga penegaknya belum lengkap.
+7. CSRD mewajibkan pelaporan dan CSDDD mewajibkan uji tuntas sepanjang rantai kegiatan; keduanya dipersempit oleh Omnibus I. EUDR berlaku mulai 30 Desember 2026. Perusahaan Indonesia terkena terutama sebagai pemasok, melalui kontrak.
+8. UNGP menempatkan tanggung jawab perusahaan untuk menghormati hak asasi manusia di luar hukum negara tempatnya beroperasi. Pemegang saham dapat dimintai tanggung jawab bila tabir perseroan ditembus (Pasal 3 ayat (2) UU 40/2007); korporasi dan pemberi perintah dapat dipidana (Pasal 116 UU 32/2009; Pasal 45 KUHP baru); pemilik manfaat ditelusuri berdasarkan Perpres 13/2018.
 
 ### 2. Latihan / Soal Diskusi
 
@@ -287,6 +354,8 @@ Pembahasan mendalam tentang KM-GBF, UU 32/2024, perlindungan habitat, dan perdag
 3. Sebuah produsen air minum dalam kemasan mencetak label "100% ramah lingkungan" pada botol plastiknya. Susun unsur-unsur Pasal 8 ayat (1) huruf f UU 8/1999 dan tentukan bukti apa yang dibutuhkan konsumen untuk memenuhinya.
 4. Seorang penulis menyatakan bahwa "tingkat pemulihan karhutla hanya 1,35 persen" dengan membagi Rp128,68 miliar dengan Rp9,5 triliun. Apa yang keliru dalam penalaran itu?
 5. KM-GBF tidak mengikat secara hukum. Apakah itu berarti target 30x30 tidak relevan bagi hukum Indonesia? Jelaskan dengan merujuk UU 5/1994 dan UU 32/2024.
+6. Sebuah smelter nikel di Sulawesi memasok bahan baku sel baterai untuk produsen mobil di Jerman. Warga sekitar mengadukan pencemaran pesisir. Uraikan jalur yang tersedia bagi warga: di Indonesia (perdata, pidana, administratif) dan melalui rantai pasok (uji tuntas pembeli, BHRRC). Mana yang paling mungkin menghasilkan perbaikan cepat, dan mengapa?
+7. Bedakan menembus tabir perseroan dari tanggung jawab perusahaan induk atas kewajiban kehati-hatiannya sendiri. Untuk masing-masing, sebutkan bukti apa yang harus dikumpulkan penggugat.
 
 ### 3. Studi Kasus: Eksekusi Putusan PT Kallista Alam
 
@@ -306,6 +375,8 @@ PT Kallista Alam digugat Kementerian Lingkungan Hidup atas pembakaran lahan gamb
 - [UU 32/2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup](https://peraturan.go.id/id/uu-no-32-tahun-2009), sebagaimana diubah dengan [UU 6/2023](https://peraturan.go.id/id/uu-no-6-tahun-2023).
 - [UU 18/2008 tentang Pengelolaan Sampah](https://peraturan.go.id/id/uu-no-18-tahun-2008).
 - [UU 8/1999 tentang Perlindungan Konsumen](https://peraturan.go.id/id/uu-no-8-tahun-1999).
+- [UU 40/2007 tentang Perseroan Terbatas](https://peraturan.go.id/id/uu-no-40-tahun-2007), Pasal 3.
+- [UU 1/2023 tentang Kitab Undang-Undang Hukum Pidana](https://peraturan.go.id/id/uu-no-1-tahun-2023), Pasal 45.
 - [UU 41/1999 tentang Kehutanan](https://peraturan.go.id/id/uu-no-41-tahun-1999), sebagaimana diubah dengan UU 6/2023.
 - [UU 5/1994 tentang Pengesahan Konvensi Keanekaragaman Hayati](https://peraturan.go.id/id/uu-no-5-tahun-1994).
 - [UU 19/2009 tentang Pengesahan Konvensi Stockholm](https://peraturan.go.id/id/uu-no-19-tahun-2009).
@@ -317,7 +388,9 @@ PT Kallista Alam digugat Kementerian Lingkungan Hidup atas pembakaran lahan gamb
 - [PP 81/2012 tentang Pengelolaan Sampah Rumah Tangga dan Sampah Sejenis Sampah Rumah Tangga](https://peraturan.go.id/id/pp-no-81-tahun-2012).
 - [PP 71/2014 tentang Perlindungan dan Pengelolaan Ekosistem Gambut](https://peraturan.go.id/id/pp-no-71-tahun-2014), sebagaimana diubah dengan [PP 57/2016](https://peraturan.go.id/id/pp-no-57-tahun-2016).
 - [Perpres 55/2019](https://peraturan.go.id/id/perpres-no-55-tahun-2019), sebagaimana diubah dengan [Perpres 79/2023](https://peraturan.go.id/id/perpres-no-79-tahun-2023).
-- [Perpres 98/2021 tentang Penyelenggaraan Nilai Ekonomi Karbon](https://peraturan.go.id/id/perpres-no-98-tahun-2021).
+- [Perpres 98/2021 tentang Penyelenggaraan Nilai Ekonomi Karbon](https://peraturan.go.id/id/perpres-no-98-tahun-2021), dicabut oleh Perpres 110/2025.
+- [Perpres 110/2025 tentang Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional](https://peraturan.go.id/id/perpres-no-110-tahun-2025).
+- [Perpres 13/2018 tentang Penerapan Prinsip Mengenali Pemilik Manfaat dari Korporasi dalam rangka Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang dan Tindak Pidana Pendanaan Terorisme](https://peraturan.go.id/id/perpres-no-13-tahun-2018).
 - [Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik](https://peraturan.go.id/id/perpres-no-112-tahun-2022).
 - [Perpres 12/2025 tentang RPJMN 2025–2029](https://peraturan.go.id/id/perpres-no-12-tahun-2025).
 - [Permen LHK P.75/2019 tentang Peta Jalan Pengurangan Sampah oleh Produsen](https://peraturan.go.id/id/permen-lhk-no-p-75-menlhk-setjen-kum-1-10-2019-tahun-2019).
@@ -325,6 +398,12 @@ PT Kallista Alam digugat Kementerian Lingkungan Hidup atas pembakaran lahan gamb
 - [Permenkes 2/2023 tentang Peraturan Pelaksanaan PP 66/2014 tentang Kesehatan Lingkungan](https://peraturan.go.id/id/permenkes-no-2-tahun-2023).
 - POJK 51/POJK.03/2017 tentang Penerapan Keuangan Berkelanjutan bagi Lembaga Jasa Keuangan, Emiten, dan Perusahaan Publik.
 - [Directive (EU) 2024/825](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024L0825) tentang pemberdayaan konsumen untuk transisi hijau.
+- [Directive (EU) 2022/2464](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2464) tentang pelaporan keberlanjutan korporasi (CSRD).
+- [Directive (EU) 2024/1760](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024L1760) tentang uji tuntas keberlanjutan korporasi (CSDDD).
+- [Regulation (EU) 2023/1115](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1115) tentang produk bebas deforestasi (EUDR).
+- Komisi Eropa. (2026). [Proposal for a Cloud and AI Development Act (CADA)](https://digital-strategy.ec.europa.eu/lt/library/proposal-cloud-and-ai-development-act-cada).
+- UN Human Rights Council. (2011). *Guiding Principles on Business and Human Rights: Implementing the United Nations "Protect, Respect and Remedy" Framework*. HR/PUB/11/04.
+- *Vedanta Resources PLC and another v Lungowe and others* [2019] UKSC 20.
 - [Regulation (EU) 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/oj/eng) tentang baterai dan limbah baterai, sebagaimana diubah dengan [Regulation (EU) 2025/1561](https://eur-lex.europa.eu/eli/reg/2025/1561/oj/eng).
 - [Directive (EU) 2023/1791](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L1791) tentang efisiensi energi.
 - [Regulation (EU) 2024/1689](https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng) (EU AI Act).
@@ -335,10 +414,28 @@ PT Kallista Alam digugat Kementerian Lingkungan Hidup atas pembakaran lahan gamb
 - UNEP. (2011). *Towards a Green Economy: Pathways to Sustainable Development and Poverty Eradication*. Nairobi: UNEP.
 - OJK. (2022). *Taksonomi Hijau Indonesia Edisi 1.0*. Jakarta: Otoritas Jasa Keuangan.
 - International Energy Agency. (2025). [*Energy and AI: Energy Demand from AI*](https://www.iea.org/reports/energy-and-ai/energy-demand-from-ai). Paris: IEA.
+- International Energy Agency. [*Key Questions on Energy and AI: Executive Summary*](https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary). Paris: IEA.
+- OJK. (2026). [*Taksonomi untuk Keuangan Berkelanjutan Indonesia Versi 3*](https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Pages/TKBI-Versi-3-2026.aspx). Jakarta: Otoritas Jasa Keuangan.
+- Clifford Chance. (2026, Februari). [Omnibus I: The European Union Concludes CSDDD and CSRD Reforms](https://www.cliffordchance.com/insights/resources/blogs/business-and-human-rights-insights/2026/02/omnibus-i-the-european-union-concludes-csddd-and-csrd-reforms.html).
+- Komisi Eropa, Access2Markets. [Delay until December 2026 and other developments in the implementation of the EUDR](https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation).
+- ECCHR. [Zuger Gericht erklärt Klimaklage gegen Holcim für zulässig](https://www.ecchr.eu/en/press-release/zuger-gericht-erklaert-klimaklage-gegen-holcim-fuer-zulaessig/). Siaran pers.
+- Swissinfo. [Explainer: Swiss court admits Indonesia islanders' climate case against Holcim](https://www.swissinfo.ch/eng/emissions-reduction/explainer-swiss-court-admits-indonesia-islanders-climate-case-against-holcim/90676675).
+- Loyens & Loeff. [Swiss court declares private climate lawsuit against a corporation admissible for the first time](https://www.loyensloeff.com/insights/news--events/news/swiss-court-declares-private-climate-lawsuit-against-a-corporation-admissible-for-the-first-time--why-it-matters-for-swiss-companies/).
+- The Jakarta Post. (2025, 23 Desember). [Swiss court admits North Jakarta islanders' climate case against Holcim](https://www.thejakartapost.com/indonesia/2025/12/23/swiss-court-admits-north-jakarta-islanders-climate-case-against-holcim).
+- IDXChannel. [OJK Pastikan Standar IFRS untuk Laporan ESG Berlaku Efektif mulai 1 Januari 2027](https://www.idxchannel.com/market-news/ojk-pastikan-standar-ifrs-untuk-laporan-esg-berlaku-efektif-mulai-1-januari-2027/all).
+- Bisnis.com. (2026, 18 November). [Data Center Bakal Diatur Berdasarkan Konsumsi Listrik](https://teknologi.bisnis.com/read/20261118/84/2022355/data-center-bakal-diatur-berdasarkan-konsumsi-listrik).
+- Global Reporting Initiative. [GRI Standards](https://www.globalreporting.org/standards/).
+- Business and Human Rights Resource Centre. [Company Response Mechanism](https://www.business-humanrights.org/en/from-us/company-response-mechanism/).
 - Parlemen Eropa. [*Legislative Train Schedule: Substantiating Green Claims*](https://www.europarl.europa.eu/legislative-train/theme-a-european-green-deal/file-substantiating-green-claims).
 - Pantau Gambut. (2024). [*Gelisah di Lahan Basah*](https://pantaugambut.id/storage/widget_multiple/gelisah-di-lahan-basah-1-ElnaW.pdf).
 - World Bank. (2021). *State and Trends of Carbon Pricing 2021*. Washington, DC: World Bank.
 - LSE Grantham Research Institute. (2024). *Global Trends in Climate Change Litigation: 2024 Snapshot*. London: LSE.
+
+**Bacaan lanjutan pilihan pengajar**
+
+- UNDP. (2024). [*Asia in Focus: ESG Investing and the Business and Human Rights Agenda*](https://www.undp.org/sites/g/files/zskgke326/files/2024-06/final_esg_investment_in_asia_report.pdf). Gambaran regulasi investasi ESG di Asia dan masalah greenwashing pada produk dana; pembanding untuk bagian 3 dan 5.
+- AlAfghani, Mohamad Mova & Motik, Suryani. (2023, 8 September). [New EU sustainability rules will impact ASEAN industries](https://www.thejakartapost.com/opinion/2023/09/08/new-eu-sustainability-rules-will-impact-asean-industries). The Jakarta Post. Tulisan pengajar tentang jangkauan CSRD dan CSDDD ke perusahaan ASEAN; ditulis sebelum Omnibus I, sehingga ambang yang disebutnya sudah berubah.
+- Kourtchev, Ivan. [How the UK government plans to limit "forever chemical" pollution, and what's missing](https://theconversation.com/how-the-uk-government-plans-to-limit-forever-chemical-pollution-and-whats-missing-275191). The Conversation. Mengapa PFAS sulit diatur sebagai satu kelompok; pelengkap bagian 7.
 
 Rujukan iklim selengkapnya berada di [[06-PerubahanIklim/Daftar-Pustaka|Daftar Pustaka Hukum Perubahan Iklim]]. Indeks peraturan lingkungan tersedia di [[01-Lingkungan/Referensi/Indeks-Regulasi-Lingkungan|Indeks Regulasi Lingkungan]] dan [[01-Lingkungan/Referensi/Panduan-Navigasi-Regulasi|Panduan Navigasi Regulasi]].
 

@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 610" width="960" height="610" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Lini masa keanekaragaman hayati, 2022 sampai 2027</title>
+<desc id="d">Lini masa horizontal dari Desember 2022 sampai Januari 2027. Peristiwa global di atas sumbu: KM-GBF, Cali Fund, BBNJ berlaku, COP17, COP-1 BBNJ. Peristiwa nasional di bawah: UU 32/2024, IBSAP, putusan sela dan putusan akhir MK, tenggat Pasal 43B, dan status PP per Desember 2026.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.peat{fill:#e9e4da;stroke:#c5ccd4;stroke-width:1}
+.soil{fill:#f6f6f4;stroke:#c5ccd4;stroke-width:1}
+.water{fill:#e3edf5;stroke:none}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.peat{fill:#2a2721;stroke:#3a434e}
+.soil{fill:#181c22;stroke:#3a434e}
+.water{fill:#16222d}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="610" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Lini masa keanekaragaman hayati, 2022 sampai 2027</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Di atas sumbu, kerangka global; di bawahnya, Indonesia. Traktat dan keputusan global terus bergerak, sementara rantai pelaksanaan UU</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">32/2024 berhenti di PP yang belum ditemukan.</text>
+<path d="M88 330 L888 330" class="axis"/>
+<text x="32" y="132" class="mut" font-size="11" font-weight="600" text-anchor="start">GLOBAL</text>
+<text x="32" y="548" class="acct" font-size="11" font-weight="600" text-anchor="start">NASIONAL</text>
+<circle cx="104.0" cy="330" r="5" class="mk"/>
+<path d="M104.0 324 L104.0 296" class="ln"/>
+<text x="104.0" y="234" class="ink" font-size="12" font-weight="600" text-anchor="middle">Des 2022</text>
+<text x="104.0" y="252" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">KM-GBF (Keputusan</text>
+<text x="104.0" y="269" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">15/4): 23 target,</text>
+<text x="104.0" y="286" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Target 3 30x30</text>
+<circle cx="180.8" cy="330" r="5" class="accsolid"/>
+<path d="M180.8 336 L180.8 448" class="ln"/>
+<text x="180.8" y="464" class="acct" font-size="12" font-weight="600" text-anchor="middle">7 Agu 2024</text>
+<text x="180.8" y="482" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">UU 32/2024</text>
+<text x="180.8" y="499" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">diundangkan; tenggat</text>
+<text x="180.8" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">PP Pasal 43B setahun</text>
+<circle cx="257.6" cy="330" r="5" class="mk"/>
+<path d="M257.6 336 L257.6 356" class="ln"/>
+<text x="257.6" y="372" class="ink" font-size="12" font-weight="600" text-anchor="middle">8 Agu 2024</text>
+<text x="257.6" y="390" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">IBSAP 2025-2045</text>
+<text x="257.6" y="407" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">diluncurkan, tidak</text>
+<text x="257.6" y="424" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">diundangkan</text>
+<circle cx="334.4" cy="330" r="5" class="mk"/>
+<path d="M334.4 336 L334.4 448" class="ln"/>
+<text x="334.4" y="464" class="ink" font-size="12" font-weight="600" text-anchor="middle">14 Nov 2024</text>
+<text x="334.4" y="482" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Putusan sela MK:</text>
+<text x="334.4" y="499" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">larangan peraturan</text>
+<text x="334.4" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">pelaksana baru</text>
+<circle cx="411.2" cy="330" r="5" class="mk"/>
+<path d="M411.2 324 L411.2 296" class="ln"/>
+<text x="411.2" y="252" class="ink" font-size="12" font-weight="600" text-anchor="middle">24 Feb 2025</text>
+<text x="411.2" y="270" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Cali Fund</text>
+<text x="411.2" y="287" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">diluncurkan</text>
+<circle cx="488.0" cy="330" r="5" class="mk"/>
+<path d="M488.0 336 L488.0 448" class="ln"/>
+<text x="488.0" y="464" class="ink" font-size="12" font-weight="600" text-anchor="middle">17 Jul 2025</text>
+<text x="488.0" y="482" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">MK menolak uji</text>
+<text x="488.0" y="499" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">formil; pembekuan</text>
+<text x="488.0" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">berakhir</text>
+<circle cx="564.8" cy="330" r="5" class="accsolid"/>
+<path d="M564.8 336 L564.8 356" class="ln"/>
+<text x="564.8" y="372" class="acct" font-size="12" font-weight="600" text-anchor="middle">7 Agu 2025</text>
+<text x="564.8" y="390" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Tenggat Pasal 43B</text>
+<text x="564.8" y="407" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">lewat</text>
+<circle cx="641.6" cy="330" r="5" class="accsolid"/>
+<path d="M641.6 324 L641.6 204" class="ln"/>
+<text x="641.6" y="124" class="acct" font-size="12" font-weight="600" text-anchor="middle">17 Jan 2026</text>
+<text x="641.6" y="142" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">Perjanjian BBNJ</text>
+<text x="641.6" y="159" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">berlaku; Indonesia</text>
+<text x="641.6" y="176" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">lewat Perpres</text>
+<text x="641.6" y="193" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">67/2025</text>
+<circle cx="718.4" cy="330" r="5" class="mk"/>
+<path d="M718.4 324 L718.4 296" class="ln"/>
+<text x="718.4" y="234" class="ink" font-size="12" font-weight="600" text-anchor="middle">Okt 2026</text>
+<text x="718.4" y="252" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">COP17 Yerevan:</text>
+<text x="718.4" y="269" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">tertinggal pada 22</text>
+<text x="718.4" y="286" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">dari 23 target</text>
+<circle cx="795.1999999999999" cy="330" r="5" class="accsolid"/>
+<path d="M795.1999999999999 336 L795.1999999999999 448" class="ln"/>
+<text x="795.1999999999999" y="464" class="acct" font-size="12" font-weight="600" text-anchor="middle">Des 2026</text>
+<text x="795.1999999999999" y="482" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">PP pelaksana UU</text>
+<text x="795.1999999999999" y="499" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">32/2024 belum</text>
+<text x="795.1999999999999" y="516" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">ditemukan</text>
+<circle cx="872.0" cy="330" r="5" class="mk"/>
+<path d="M872.0 324 L872.0 296" class="ln"/>
+<text x="872.0" y="270" class="ink" font-size="12" font-weight="600" text-anchor="middle">Jan 2027</text>
+<text x="872.0" y="288" class="mut" font-size="11.5" font-weight="400" text-anchor="middle">COP-1 BBNJ, New York</text>
+<text x="32" y="575" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 6 bagian 2, 3, 4, dan 10 jalur Lanjutan; CBD Keputusan 15/4 dan 16/2; un.org/bbnjagreement; Perpres 67/2025; Carbon Brief</text>
+<text x="32" y="590" class="mut" font-size="11" font-weight="400" text-anchor="start">tentang COP17.</text>
+</svg>

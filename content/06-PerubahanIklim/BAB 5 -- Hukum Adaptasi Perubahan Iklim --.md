@@ -56,13 +56,13 @@ graph LR
     B --> H[BAB 15: Loss & Damage]
 ```
 
-Bab ini melengkapi [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4 tentang Mitigasi]] dan terkait erat dengan [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|BAB 6 tentang Pendanaan]] karena adaptasi memerlukan sumber daya yang signifikan.
+Bab ini melengkapi [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4 tentang Mitigasi]] dan terkait erat dengan [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6 tentang Pendanaan]] karena adaptasi memerlukan sumber daya yang signifikan.
 
 > [!tip] **Bab Lanjutan tentang Adaptasi**
 > Untuk pembahasan lebih mendalam, lihat:
-> - [[Buku-Ajar-Hukum-06-PerubahanIklim-13-Kerangka-Hukum-Adaptasi-Intl_BAB-13|BAB 13: Kerangka Hukum Adaptasi Internasional]] - GGA, NAP, dan kelembagaan internasional
-> - [[Buku-Ajar-Hukum-06-PerubahanIklim-14-Hukum-Adaptasi-Sektoral_BAB-14|BAB 14: Hukum Adaptasi Sektoral Indonesia]] - Regulasi adaptasi per sektor
-> - [[Buku-Ajar-Hukum-06-PerubahanIklim-15-Loss-and-Damage_BAB-15|BAB 15: Loss and Damage dalam Hukum Iklim]] - Pembahasan mendalam L&D
+> - [[BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13: Kerangka Hukum Adaptasi Internasional]] - GGA, NAP, dan kelembagaan internasional
+> - [[BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14: Hukum Adaptasi Sektoral Indonesia]] - Regulasi adaptasi per sektor
+> - [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15: Loss and Damage dalam Hukum Iklim]] - Pembahasan mendalam L&D
 
 ### 5. Peta Konsep Bab
 
@@ -93,7 +93,12 @@ mindmap
 
 ### 1. Konsep Adaptasi Perubahan Iklim
 
-Perubahan iklim sudah terjadi dan dampaknya sudah dirasakan di seluruh dunia. Menurut Panel Antarpemerintah tentang Perubahan Iklim (IPCC), pemanasan global telah mencapai sekitar 1,1 derajat Celsius di atas tingkat pra-industri, dan dampaknya semakin nyata dalam bentuk peristiwa cuaca ekstrem, kenaikan muka laut, dan perubahan pola presipitasi.[^1] Bahkan jika semua emisi berhenti hari ini, efek dari emisi historis akan terus berlanjut selama beberapa dekade karena inersia sistem iklim global.[^2] Oleh karena itu, adaptasi---penyesuaian terhadap realitas iklim yang berubah---bukan lagi pilihan tetapi menjadi keharusan yang mendesak bagi seluruh masyarakat global.
+Perubahan iklim sudah terjadi dan dampaknya sudah dirasakan di seluruh dunia. Menurut Panel Antarpemerintah tentang Perubahan Iklim (IPCC), pemanasan global pada dekade 2011 sampai 2020 telah mencapai sekitar 1,1 derajat Celsius di atas tingkat pra-industri, dan dampaknya semakin nyata dalam bentuk peristiwa cuaca ekstrem, kenaikan muka laut, dan perubahan pola presipitasi.[^1] Data yang lebih baru menunjukkan laju yang lebih cepat. Organisasi Meteorologi Dunia (WMO) mencatat suhu rata-rata global 2024 sekitar 1,55 derajat dan 2025 sekitar 1,43 derajat di atas rata-rata 1850 sampai 1900 ([WMO, 2026](https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance)). Satu tahun di atas 1,5 derajat belum berarti batas Persetujuan Paris terlampaui, karena batas itu diukur sebagai rata-rata jangka panjang, tetapi arahnya jelas. Bahkan jika semua emisi berhenti hari ini, efek dari emisi historis akan terus berlanjut selama beberapa dekade karena inersia sistem iklim global.[^2] Oleh karena itu, adaptasi---penyesuaian terhadap realitas iklim yang berubah---bukan lagi pilihan tetapi menjadi keharusan yang mendesak bagi seluruh masyarakat global.
+
+> [!example] Dari ruang kelas: Kalau seluruh dunia berhenti mengemisi hari ini
+> Pengajar mengajukan pengandaian: seandainya besok seluruh dunia berhenti memakai bahan bakar fosil lalu kembali naik kuda atau bersepeda, apakah kekeringan dan banjir langsung berhenti? Tidak. Gas rumah kaca yang sudah terkumpul di atmosfer tetap bekerja selama puluhan tahun, sehingga dampaknya tetap datang. (Kuda pun, kata pengajar sambil bercanda, menghasilkan metana.) Yang berubah adalah besarnya dampak: dunia yang berhenti di sekitar 1,5 derajat sangat berbeda dengan dunia yang terus melaju ke 2 atau 3 derajat.
+>
+> Dari pengandaian ini lahir pembagian kerja yang dipakai sepanjang mata kuliah. Mitigasi mengurangi penyebab, yaitu emisi. Adaptasi menyesuaikan diri dengan akibat yang tetap datang walaupun mitigasi berhasil. Adaptasi karena itu bukan tanda menyerah; ia pengakuan bahwa sebagian dampak sudah terkunci. Sisi mitigasi dibahas di [[06-PerubahanIklim/BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4]].
 
 #### 1.1 Definisi Adaptasi
 
@@ -148,6 +153,41 @@ Hubungan antara mitigasi dan adaptasi juga dapat bersifat sinergis atau konflikt
 
 Konsep maladaptasi menjadi perhatian khusus dalam perencanaan adaptasi. IPCC mendefinisikan maladaptasi sebagai tindakan yang dapat meningkatkan risiko dampak buruk terkait iklim, termasuk melalui peningkatan emisi gas rumah kaca, peningkatan kerentanan terhadap perubahan iklim, atau pengurangan kesejahteraan saat ini atau masa depan.[^11] Contoh klasik maladaptasi termasuk penggunaan berlebihan air tanah untuk irigasi yang menyebabkan penurunan permukaan tanah (*land subsidence*), atau pembangunan infrastruktur pesisir yang mendorong pembangunan lebih lanjut di zona berisiko tinggi.
 
+#### 1.4 Risiko: Bahaya, Keterpaparan, dan Kerentanan
+
+Agar adaptasi bisa diatur, hukum perlu tahu apa yang hendak dikurangi. Jawabannya adalah risiko. IPCC memandang risiko iklim sebagai hasil interaksi tiga faktor. Pertama, bahaya (*hazard*), yaitu kejadian iklim seperti kekeringan, gelombang panas, banjir, atau naiknya muka laut. Kedua, keterpaparan (*exposure*), yaitu keberadaan orang, mata pencaharian, dan aset di tempat bahaya itu datang. Ketiga, kerentanan (*vulnerability*), yaitu kecenderungan untuk dirugikan, termasuk lemahnya kemampuan untuk menghadapi dan memulihkan diri.[^11] Di kelas, interaksi itu disederhanakan menjadi rumus kerja: risiko = bahaya × keterpaparan × kerentanan. Rumus ini bukan perhitungan matematis. Gunanya untuk menunjukkan bahwa risiko turun bila salah satu faktornya turun.
+
+Konsekuensinya bagi hukum cukup praktis. Hukum hampir tidak dapat mengubah bahaya dalam jangka pendek; itu tugas mitigasi global. Yang dapat diatur adalah keterpaparan, misalnya lewat tata ruang yang tidak mengizinkan permukiman baru di pantai yang terus mundur, dan kerentanan, misalnya lewat jaminan akses air, standar bangunan, perlindungan sosial, dan sistem peringatan dini. Cara pandang ini juga menjelaskan mengapa dua desa yang dilanda kekeringan yang sama dapat menderita kerugian yang sangat berbeda.
+
+![Risiko iklim sebagai hasil bahaya, keterpaparan, dan kerentanan, dengan dua sisi kerentanan, batas adaptasi, dan tiga contoh maladaptasi](hpi-bab-05-risiko-dan-maladaptasi.svg)
+
+*Gambar 5.1 — Rumus kerja risiko iklim, dua sisi kerentanan, batas adaptasi, dan tiga bentuk maladaptasi yang dibahas di kelas.*
+
+> [!example] Dari ruang kelas: Jonggol dan kota Bogor
+> Untuk menjelaskan kerentanan, pengajar membandingkan dua tempat di wilayah Bogor. Kota Bogor dikenal sebagai kota hujan dan warganya relatif mudah memperoleh air tanah. Wilayah perbukitan seperti Jonggol berbeda: air tanah dalam sulit dijangkau, dan warga bergantung pada mata air yang debitnya turun ketika kemarau panjang. Bahaya yang datang sama, yaitu kemarau, tetapi kerugiannya tidak sama.
+>
+> Pengajar lalu memisahkan dua sisi kerentanan. Sisi pertama adalah kondisi sosial-ekonomi: orang yang mampu membeli pendingin ruangan dan tinggal di rumah yang layak lebih aman dari gelombang panas daripada pekerja yang tinggal di bedeng seng. Pengajar mencontohkan suhu yang mencapai sekitar 50 derajat di India dan gelombang panas di Eropa, tempat banyak rumah memang tidak dirancang dengan pendingin ruangan. Sisi kedua adalah lokasi, seperti perbandingan Jonggol dan kota Bogor tadi. Salah satu adaptasi sederhana yang disebut di kelas adalah memperbanyak penampung air hujan. Itu menurunkan kerentanan tanpa menunggu hujan kembali normal. Pengaturan sektor air untuk soal ini dibahas di [[06-PerubahanIklim/BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]].
+
+> [!question]- Pertanyaan dari kelas: Mengapa kekeringan yang sama mengenai sebagian rumah tetapi tidak rumah tetangganya?
+> Pertanyaan ini muncul ketika kelas membicarakan kemarau panjang di sekitar Bogor. Jawabannya ada pada faktor ketiga rumus risiko. Bahaya dan keterpaparan dua rumah bertetangga praktis sama, tetapi kerentanannya bisa berbeda. Rumah dengan sumur yang dalam dan terawat masih mendapat air ketika sumur dangkal di sebelahnya kering. Rumah yang punya penampung air hujan punya cadangan ketika aliran mata air berhenti. Pelajaran hukumnya: kebijakan adaptasi yang hanya bicara tentang "wilayah terdampak" akan melewatkan perbedaan di dalam wilayah itu. Data kerentanan sampai tingkat rumah tangga dan desa diperlukan agar bantuan dan aturan tepat sasaran (lihat juga sub-bab 5.3 tentang keterbatasan data).
+
+#### 1.5 Maladaptasi dan Batas Adaptasi
+
+Sub-bab 1.3 sudah memperkenalkan maladaptasi. Rumus risiko memperlihatkan mengapa maladaptasi berbahaya: tindakan itu menurunkan risiko di satu tempat dengan menaikkan keterpaparan atau kerentanan di tempat lain, atau bagi kelompok lain. Risikonya tidak hilang, hanya dipindahkan. Dalam pengertian IPCC, maladaptasi umumnya tidak disengaja; ia lahir dari perencanaan yang hanya melihat satu sisi.[^11]
+
+> [!example] Dari ruang kelas: Bendungan, sumur perusahaan, dan kewajiban untuk tidak menimbulkan maladaptasi
+> Pengajar memberi dua contoh. Pertama, untuk beradaptasi terhadap kemarau orang membangun bendungan. Hulu aman, tetapi wilayah hilir kehilangan aliran sungai. Risiko kekurangan air hanya pindah dari hulu ke hilir. Kedua, sebuah perusahaan yang sudah tahu bahwa air di suatu wilayah langka, seperti di Jonggol, tetap menyedot sumber air di sana. Perusahaan itu menaikkan kerentanan warga di sekitarnya.
+>
+> Pengajar lalu menunjukkan draf rancangan undang-undang tentang perubahan iklim yang beredar di lingkungan DPR. Draf itu memuat ketentuan tentang larangan meningkatkan kerentanan, ketimpangan, dan kerusakan ekosistem, tetapi menurut pengajar belum memuat sanksi atas pelanggarannya. Usulnya: kewajiban untuk tidak menimbulkan maladaptasi perlu disertai sanksi, agar warga punya dasar yang jelas untuk menggugat. Perlu dicatat, naskah itu masih rancangan dan statusnya di DPR belum pasti (lihat sub-bab 6). Ketentuan yang disebut di atas belum menjadi hukum yang berlaku.
+
+Maladaptasi punya pasangan konseptual, yaitu **batas adaptasi** (*limits to adaptation*). IPCC membedakan batas lunak (*soft limits*), ketika pilihan adaptasi sebenarnya ada tetapi belum terjangkau karena hambatan dana, teknologi, atau kelembagaan, dan batas keras (*hard limits*), ketika tidak ada lagi tindakan adaptasi yang dapat mencegah risiko yang tidak dapat ditoleransi.[^11] Batas keras paling mudah dipahami lewat tubuh manusia. Tubuh mendinginkan diri dengan menguapkan keringat. Bila udara panas sekaligus sangat lembap, yang diukur sebagai suhu bola basah (*wet-bulb temperature*), keringat tidak lagi menguap dan tubuh kehilangan cara untuk mendinginkan diri. Kipas angin tidak menolong karena hanya mengalirkan udara panas yang sama. Di titik itu adaptasi berhenti dan kerugian dimulai; persoalan berpindah ke rezim kerugian dan kerusakan yang dibahas di bagian 3.
+
+> [!example] Dari ruang kelas: Haji dan batas tubuh manusia
+> Pengajar memakai ibadah haji sebagai contoh yang dekat dengan mahasiswa. Pada musim haji 2024, otoritas Arab Saudi melaporkan lebih dari seribu jemaah meninggal di tengah suhu yang sangat tinggi ([VOA, Juni 2024](https://www.voanews.com/a/over-1-000-pilgrims-died-during-this-year-s-hajj-pilgrimage-in-saudi-arabia-officials-say-/7666904.html)). Karena kalender hijriah bergeser sekitar sebelas hari tiap tahun, musim haji dalam beberapa dekade mendatang akan kembali jatuh pada musim panas. Pengajar mengajak kelas memikirkan apa artinya bila pemanasan global bertambah: ada yang menilai pelaksanaan haji di luar ruang akan makin sulit, ada pula yang menilai mungkin dilaksanakan dengan persiapan yang sangat ketat. Contoh ini memperlihatkan bahwa batas adaptasi bukan konsep abstrak. Ia menyangkut hak orang untuk beribadah, bekerja di luar ruang, atau bertani. Bagi hukum, pertanyaannya adalah siapa yang wajib memperkirakan risiko itu dan menyiapkan perlindungan bagi warga yang terpapar.
+
+> [!question]- Pertanyaan dari kelas: Apakah kekeringan dan kebakaran hutan merupakan dampak perubahan iklim?
+> Sebagian besar, ya, tetapi jawaban hukumnya harus hati-hati. Pengajar menjelaskan bahwa pemanasan mengubah "mesin cuaca": kemarau menjadi lebih kering dan panjang, hujan menjadi lebih lebat, dan peralihan dari kekeringan ke banjir atau longsor bisa terjadi dalam hitungan hari. Tanah yang kehilangan kelembapan membuat serasah dan daun kering mudah terbakar. Namun kebakaran hutan di Indonesia juga sangat sering dipicu pembukaan lahan dan pengeringan gambut, sehingga sebabnya bertumpuk. Bagi hukum, perbedaan ini penting. Dalam perencanaan adaptasi, cukup diketahui bahwa risiko kekeringan dan kebakaran naik. Dalam gugatan, penggugat harus membuktikan hubungan sebab akibat antara kejadian tertentu, perubahan iklim, dan perbuatan tergugat. Soal pembuktian ini dibahas di [[06-PerubahanIklim/BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
+
 ---
 
 ### 2. Adaptasi dalam UNFCCC dan Persetujuan Paris
@@ -195,13 +235,13 @@ National Adaptation Plans (NAPs) merupakan instrumen perencanaan strategis yang 
 Pedoman teknis yang dikembangkan oleh Least Developed Countries Expert Group (LEG) mengidentifikasi empat elemen utama proses NAP. Pertama, meletakkan dasar dan mengatasi kesenjangan (*laying the groundwork and addressing gaps*), yang mencakup pembentukan mandat nasional, penilaian kapasitas, dan identifikasi kebutuhan informasi. Kedua, elemen persiapan (*preparatory elements*), termasuk sintesis informasi yang tersedia, penilaian kerentanan, dan identifikasi opsi adaptasi. Ketiga, strategi implementasi (*implementation strategies*), yang meliputi prioritisasi tindakan, pengembangan rencana implementasi, dan mobilisasi sumber daya. Keempat, pelaporan, pemantauan, dan peninjauan (*reporting, monitoring and review*) untuk memastikan pembelajaran berkelanjutan dan penyesuaian strategi.[^20]
 
 > [!example] **Contoh: NAP Indonesia**
-> Indonesia telah menyusun Rencana Aksi Nasional Adaptasi Perubahan Iklim (RAN-API) yang mencakup:
+> Selama sekitar satu dekade Indonesia menempuh perencanaan adaptasi lewat Rencana Aksi Nasional Adaptasi Perubahan Iklim (RAN-API) yang disusun Bappenas pada 2014, mencakup:
 > - Sektor ketahanan pangan dan energi
 > - Sektor kesehatan
 > - Sektor permukiman dan infrastruktur
 > - Sektor ekosistem
 >
-> RAN-API diintegrasikan ke dalam RPJMN dan RPJMD.
+> RAN-API diintegrasikan ke dalam RPJMN dan RPJMD. Pada 13 November 2025 Kementerian Lingkungan Hidup menyampaikan dokumen NAP formal pertama, *National Adaptation Plan 2026-2030, On the Pathway Toward 2035*, kepada UNFCCC ([NAP Indonesia di UNFCCC](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)). Isi dan kedudukan dokumen itu dalam rezim internasional dibahas di [[06-PerubahanIklim/BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]].
 
 Hingga akhir 2023, lebih dari 50 negara telah menyampaikan NAP mereka ke UNFCCC, meskipun banyak negara berkembang masih menghadapi kendala kapasitas dan pendanaan dalam proses penyusunan dan implementasi NAP mereka.[^21]
 
@@ -277,7 +317,7 @@ Arsitektur dana ini dikembangkan oleh Transitional Committee yang bekerja sepanj
 >
 > COP27 berhasil karena kepresidenan Mesir, tekanan dari negara berkembang, dan momen bencana banjir Pakistan 2022 yang menelan korban 1.700 jiwa dan kerugian USD 30 miliar.
 
-Meskipun pembentukan dana ini merupakan pencapaian simbolis yang sangat penting, tantangan substansial tetap ada. Komitmen awal sekitar USD 700 juta jauh di bawah perkiraan kebutuhan yang mencapai ratusan miliar dolar per tahun untuk negara-negara berkembang.[^32] Pertanyaan tentang siapa yang berkontribusi, bagaimana mengakses dana, dan kriteria alokasi masih terus dinegosiasikan dan akan menentukan efektivitas mekanisme ini dalam praktik.
+Meskipun pembentukan dana ini merupakan pencapaian simbolis yang sangat penting, tantangan substansial tetap ada. Komitmen awal sekitar USD 700 juta jauh di bawah perkiraan kebutuhan yang mencapai ratusan miliar dolar per tahun untuk negara-negara berkembang.[^32] Pertanyaan tentang siapa yang berkontribusi, bagaimana mengakses dana, dan kriteria alokasi masih terus dinegosiasikan dan akan menentukan efektivitas mekanisme ini dalam praktik. Perkembangan dana ini setelah 2024, termasuk kelembagaan dan penyalurannya, dibahas di [[06-PerubahanIklim/BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]].
 
 ---
 
@@ -304,7 +344,7 @@ Pada tingkat intranegara, kerentanan tidak terdistribusi secara merata di dalam 
 
 Kesenjangan adaptasi (*adaptation gap*) merujuk pada perbedaan antara kebutuhan adaptasi aktual dan tingkat adaptasi yang telah dicapai atau direncanakan. UNEP Adaptation Gap Report 2023 memberikan gambaran yang mengkhawatirkan tentang kondisi saat ini.[^36] Laporan tersebut mengidentifikasi tiga jenis kesenjangan utama yang saling terkait.
 
-Pertama, **kesenjangan pendanaan** merupakan yang paling terukur dan mencolok. Perkiraan terbaru menunjukkan bahwa kebutuhan pendanaan adaptasi untuk negara-negara berkembang mencapai USD 215-387 miliar per tahun hingga 2030, sementara pendanaan adaptasi yang mengalir ke negara-negara ini hanya sekitar USD 21 miliar per tahun---menciptakan kesenjangan 10-18 kali lipat.[^37] Kedua, **kesenjangan implementasi** menunjukkan bahwa bahkan ketika rencana adaptasi telah disusun, terdapat hambatan signifikan dalam mengubah rencana menjadi aksi nyata di lapangan. Ketiga, **kesenjangan pengetahuan** mencerminkan keterbatasan data dan informasi tentang kerentanan lokal, proyeksi iklim skala halus, dan efektivitas berbagai opsi adaptasi.
+Pertama, **kesenjangan pendanaan** merupakan yang paling terukur dan mencolok. Perkiraan terbaru menunjukkan bahwa kebutuhan pendanaan adaptasi untuk negara-negara berkembang mencapai USD 215-387 miliar per tahun hingga 2030, sementara pendanaan adaptasi yang mengalir ke negara-negara ini hanya sekitar USD 21 miliar per tahun---menciptakan kesenjangan 10-18 kali lipat.[^37] Laporan edisi 2026 memperbarui angka itu: kebutuhan adaptasi negara berkembang diperkirakan sekitar USD 305 miliar per tahun pada 2035, sedangkan aliran pendanaan publik internasional pada 2024 baru USD 28,2 sampai 31,7 miliar ([UNEP, November 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)). Kedua, **kesenjangan implementasi** menunjukkan bahwa bahkan ketika rencana adaptasi telah disusun, terdapat hambatan signifikan dalam mengubah rencana menjadi aksi nyata di lapangan. Ketiga, **kesenjangan pengetahuan** mencerminkan keterbatasan data dan informasi tentang kerentanan lokal, proyeksi iklim skala halus, dan efektivitas berbagai opsi adaptasi.
 
 > [!warning] **Perhatian**
 > Kesenjangan adaptasi terus melebar seiring meningkatnya dampak iklim. Tanpa peningkatan drastis pendanaan dan aksi, banyak komunitas---terutama di negara berkembang---akan menghadapi dampak yang tidak dapat diatasi.
@@ -348,7 +388,7 @@ Indonesia telah mengembangkan kerangka kebijakan adaptasi yang cukup komprehensi
 
 Rencana Aksi Nasional Adaptasi Perubahan Iklim (RAN-API) merupakan dokumen strategis utama yang mengidentifikasi prioritas adaptasi nasional dan menetapkan target serta indikator untuk berbagai sektor.[^46] RAN-API mencakup empat klaster utama: ketahanan ekonomi (pertanian, perikanan, energi), ketahanan sistem kehidupan (kesehatan, permukiman, infrastruktur), ketahanan ekosistem (hutan, pesisir, lautan), dan ketahanan wilayah khusus (perkotaan, pesisir, pulau kecil). Dokumen ini menjadi acuan bagi kementerian/lembaga dan pemerintah daerah dalam menyusun program adaptasi sektoral dan spasial.
 
-Integrasi iklim dalam perencanaan pembangunan nasional dilakukan melalui Rencana Pembangunan Jangka Menengah Nasional (RPJMN). RPJMN 2020-2024 memasukkan isu perubahan iklim sebagai salah satu agenda prioritas dengan target-target spesifik untuk adaptasi.[^47] Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup menyediakan kerangka hukum umum yang mencakup prinsip-prinsip yang relevan dengan adaptasi, meskipun tidak secara spesifik mengatur adaptasi perubahan iklim. Di tingkat daerah, berbagai provinsi telah menyusun Rencana Aksi Daerah Adaptasi Perubahan Iklim (RAD-API) yang mengoperasionalkan RAN-API sesuai konteks lokal.
+Integrasi iklim dalam perencanaan pembangunan nasional dilakukan melalui Rencana Pembangunan Jangka Menengah Nasional (RPJMN). RPJMN 2020-2024 memasukkan isu perubahan iklim sebagai salah satu agenda prioritas dengan target-target spesifik untuk adaptasi.[^47] Periode itu kini dilanjutkan oleh RPJMN 2025-2029 yang ditetapkan dengan [Perpres 12/2025](https://peraturan.go.id/id/perpres-no-12-tahun-2025). Undang-Undang Nomor 32 Tahun 2009 tentang Perlindungan dan Pengelolaan Lingkungan Hidup menyediakan kerangka hukum umum yang mencakup prinsip-prinsip yang relevan dengan adaptasi, meskipun tidak secara spesifik mengatur adaptasi perubahan iklim. Di tingkat daerah, berbagai provinsi telah menyusun Rencana Aksi Daerah Adaptasi Perubahan Iklim (RAD-API) yang mengoperasionalkan RAN-API sesuai konteks lokal.
 
 > [!example] **Contoh: Program Adaptasi Indonesia**
 > - **Kampung Iklim (ProKlim):** Program komunitas adaptasi dan mitigasi
@@ -363,6 +403,22 @@ Meskipun kemajuan kelembagaan dan kebijakan telah dicapai, Indonesia masih mengh
 Kesenjangan pendanaan merupakan tantangan paling mendasar. Perkiraan kebutuhan pendanaan adaptasi Indonesia mencapai puluhan miliar dolar per tahun, sementara alokasi anggaran yang tersedia---baik dari sumber domestik maupun internasional---jauh di bawah kebutuhan tersebut.[^48] Koordinasi lintas sektor menjadi tantangan berikutnya, mengingat adaptasi bersifat *cross-cutting* dan memerlukan kerja sama antara berbagai kementerian/lembaga yang memiliki mandat, budaya organisasi, dan kepentingan yang berbeda. Kapasitas pemerintah daerah sangat bervariasi, dengan banyak kabupaten/kota yang belum memiliki kapasitas teknis, finansial, dan kelembagaan yang memadai untuk merancang dan mengimplementasikan program adaptasi.
 
 Keterbatasan data dan informasi juga menjadi hambatan serius. Proyeksi iklim skala halus (*downscaled projections*) yang diperlukan untuk perencanaan adaptasi lokal masih sangat terbatas, dan data kerentanan di tingkat komunitas sering kali tidak tersedia atau tidak mutakhir.[^49] Terakhir, partisipasi masyarakat dalam proses perencanaan dan implementasi adaptasi belum optimal, padahal pengetahuan lokal dan kepemilikan komunitas sangat krusial bagi keberhasilan dan keberlanjutan program adaptasi. Mengintegrasikan kearifan lokal dengan pengetahuan ilmiah modern menjadi tantangan tersendiri yang memerlukan pendekatan yang lebih inklusif dan partisipatif.[^50]
+
+### 6. Perkembangan Terkini (per Desember 2026)
+
+Bagian ini mencatat perkembangan sampai awal Desember 2026 yang mengubah atau menambah materi bab ini. Perkembangan rezim internasional (indikator GGA, Dana Adaptasi, hasil COP31) dibahas di [[06-PerubahanIklim/BAB 13 -- Kerangka Hukum Adaptasi Internasional --|BAB 13]]; penerapannya pada sektor di Indonesia dibahas di [[06-PerubahanIklim/BAB 14 -- Hukum Adaptasi Sektoral Indonesia --|BAB 14]].
+
+1. **Suhu 2024 dan 2025.** WMO mencatat 2024 sebagai tahun terpanas dalam rekaman (sekitar 1,55 derajat di atas 1850 sampai 1900) dan 2025 sekitar 1,43 derajat; sebelas tahun 2015 sampai 2025 adalah sebelas tahun terpanas ([WMO, 23 Maret 2026](https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance)). Artinya bagi bab ini: angka "1,1 derajat" dalam banyak buku teks menggambarkan dekade 2011 sampai 2020, bukan keadaan sekarang. Perencanaan adaptasi harus memakai proyeksi, bukan rata-rata masa lalu.
+
+2. **Melampaui 1,5 derajat dianggap tidak terhindarkan.** Emissions Gap Report UNEP 2026 menyatakan dunia akan melampaui 1,5 derajat; kebijakan yang berlaku sekarang mengarah ke sekitar 2,8 derajat ([UNEP, 21 Oktober 2026](https://www.unep.org/en/news-and-stories/press-release/new-unep-report-lays-out-emission-cuts-needed-return-15degc)). Artinya: makin kecil keberhasilan mitigasi, makin besar beban adaptasi, dan makin cepat sebagian wilayah mendekati batas adaptasi (sub-bab 1.5).
+
+3. **Kesenjangan pendanaan adaptasi melebar.** Adaptation Gap Report 2026 memperkirakan kebutuhan negara berkembang sekitar USD 305 miliar per tahun pada 2035, jauh di atas aliran publik internasional 2024 sebesar USD 28,2 sampai 31,7 miliar ([UNEP, 4 November 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow)). Artinya: angka 2023 pada sub-bab 4.2 kini perlu dibaca bersama angka baru ini. Rinciannya ada di BAB 13 sub-bab 5.4.
+
+4. **Indonesia menyampaikan NAP formal pertama.** Dokumen *National Adaptation Plan 2026-2030, On the Pathway Toward 2035* disampaikan ke UNFCCC pada 13 November 2025, menurut catatan UNDP Indonesia dan registri UNFCCC ([NAP Indonesia](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf)). Artinya: pernyataan lama bahwa Indonesia "belum memiliki NAP" tidak berlaku lagi. Kekuatan hukum NAP di dalam negeri tetap perlu dicermati karena ia dokumen perencanaan, bukan peraturan perundang-undangan.
+
+5. **Pedoman adaptasi lama dicabut.** [Permen LH/BPLH 7/2026](https://peraturan.bpk.go.id/Details/353160/permen-lhbplh-no-7-tahun-2026) tentang Penyelenggaraan Kontribusi yang Ditetapkan Secara Nasional (berlaku 15 Juni 2026) mencabut, antara lain, Permen LHK P.33/2016 tentang pedoman penyusunan aksi adaptasi dan P.7/2018 tentang pedoman kajian kerentanan, risiko, dan dampak perubahan iklim. Artinya: rujukan pada kedua pedoman itu dalam bahan lama tidak lagi tepat; pengaturan adaptasi di tingkat menteri kini harus dibaca melalui kerangka NDC yang baru.
+
+6. **RUU tentang perubahan iklim tertahan.** Pada 4 Februari 2026 Badan Legislasi DPR menunda harmonisasi RUU Pengelolaan Perubahan Iklim atas usul Komisi XII agar materinya dilebur ke revisi UU 32/2009 ([DPR, 4 Februari 2026](https://www.dpr.go.id/kegiatan-dpr/berita/Baleg+Tunda+Harmonisasi+RUU+Perubahan+Iklim-62986); [Hukumonline](https://www.hukumonline.com/berita/a/komisi-xii-dpr-usul-ruu-perubahan-iklim-ruu-pplh-digabung-lt69840acde68c4)). Daftar Prolegnas Prioritas 2027 yang disepakati akhir November 2026 memuat revisi UU 32/2009 tetapi tidak memuat RUU perubahan iklim sebagai RUU tersendiri ([Kompas, 25 November 2026](https://nasional.kompas.com/read/2026/11/25/20154251/ini-daftar-62-ruu-prolegnas-prioritas-tahun-2027)). Artinya: draf yang dibahas di kelas, termasuk ketentuan tentang maladaptasi (sub-bab 1.5), adalah rancangan yang nasibnya belum pasti.
 
 ---
 
@@ -445,6 +501,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari informasi tentang satu program adaptasi di daerah Anda dan evaluasi efektivitasnya!
 
+6. Pilih satu bahaya iklim di daerah Anda (misalnya kekeringan atau banjir rob). Uraikan risikonya dengan rumus bahaya × keterpaparan × kerentanan, lalu tunjukkan faktor mana yang paling mungkin diturunkan lewat peraturan daerah atau perizinan!
+
+7. Sebuah perusahaan air minum kemasan meminta izin mengambil air tanah di kecamatan yang setiap kemarau mengalami kekeringan. Dengan memakai konsep maladaptasi, susun argumen hukum untuk menolak atau memberi syarat pada izin itu. Apakah argumen Anda lebih kuat bila rancangan kewajiban untuk tidak menimbulkan maladaptasi kelak menjadi undang-undang?
+
 ---
 
 ### 3. Tes Formatif
@@ -499,7 +559,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-b, 2-c, 3-c, 4-c, 5-c, 6-S, 7-S, 8-B, 9-B, 10-S
 
@@ -511,7 +571,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|BAB 6]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -534,31 +594,38 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- Paris Agreement, Pasal 7 dan 8. [[01-Traktat_Paris_Agreement_2015]]
+- Paris Agreement, Pasal 7 dan 8. [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement)
 - COP27 Decision on Loss and Damage Fund, 2022.
 
 **Sumber Sekunder:**
-- Verschuuren, J. (Ed.). (2022). *Research Handbook on Climate Change Adaptation Law*. Edward Elgar. [[04-Akademik-Buku_Verschuuren_2022_Adaptation]]
+- Verschuuren, J. (Ed.). (2022). *Research Handbook on Climate Change Adaptation Law*. Edward Elgar. Verschuuren 2022 Adaptation
 - Mechler, R. et al. (Eds.). (2019). *Loss and Damage from Climate Change*. Springer.
 
 **Sumber Pendukung:**
-- UNEP. (2023). *Adaptation Gap Report 2023*. [[05-Laporan_UNEP_Adaptation_Gap]]
+- UNEP. (2023). *Adaptation Gap Report 2023*. Unep Adaptation Gap
 - Indonesia RAN-API (Rencana Aksi Nasional Adaptasi Perubahan Iklim).
+
+**Bacaan lanjutan pilihan pengajar**
+
+- [IPCC AR6 WGII, Annex II: Glossary](https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf). Definisi resmi risiko, kerentanan, maladaptasi, dan batas adaptasi yang dipakai di sub-bab 1.4 dan 1.5; rujukan terbaik bila istilah di peraturan atau putusan tampak kabur.
+- [UNEP, Adaptation Gap Report 2023](https://www.unep.org/resources/adaptation-gap-report-2023). Laporan yang angkanya dipakai di sub-bab 4.2; baca ringkasan eksekutifnya untuk memahami cara kebutuhan dan aliran dana adaptasi dihitung.
+- [UNEP, siaran pers Adaptation Gap Report 2026](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow). Pembaruan angka kesenjangan pendanaan adaptasi; berguna untuk membandingkan dengan edisi 2023 dan melihat seberapa cepat kesenjangan itu melebar.
+- [WMO, laporan keadaan iklim global (Maret 2026)](https://wmo.int/news/media-centre/earths-climate-swings-increasingly-out-of-balance). Data suhu 2024 dan 2025 yang menjadi titik awal sub-bab 1 dan sub-bab 6; singkat dan mudah dibaca.
 
 ---
 
 ### 7. Tautan Terkait
 
 **Sumber dalam Vault:**
-- [[01-Traktat_Paris_Agreement_2015]] - Pasal 7 dan 8 tentang adaptasi dan L&D
-- [[04-Akademik-Buku_Verschuuren_2022_Adaptation]] - Handbook adaptasi
-- [[05-Laporan_UNEP_Adaptation_Gap]] - Laporan kesenjangan adaptasi
-- [[03-Peraturan-Indonesia_NDC_Indonesia]] - Komponen adaptasi NDC Indonesia
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Pasal 7 dan 8 tentang adaptasi dan L&D
+- Verschuuren 2022 Adaptation - Handbook adaptasi
+- Unep Adaptation Gap - Laporan kesenjangan adaptasi
+- [NDC Indonesia](https://unfccc.int/NDCREG) - Komponen adaptasi NDC Indonesia
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4: Kewajiban Mitigasi dalam Hukum Internasional]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-06-Pendanaan-Mekanisme-Iklim_BAB-06|BAB 6: Pendanaan dan Mekanisme Iklim]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4: Kewajiban Mitigasi dalam Hukum Internasional]]
+- → [[BAB 6 -- Pendanaan dan Mekanisme Iklim --|BAB 6: Pendanaan dan Mekanisme Iklim]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 

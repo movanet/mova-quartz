@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Empat uji FPIC</title>
+<desc id="d">Empat kotak berderet: bebas, didahulukan, diinformasikan, dan persetujuan, masing-masing dengan pertanyaan uji dan contoh kegagalan. Garis dari keempatnya menuju dua hasil: persetujuan yang sah bila semua uji terpenuhi, dan persetujuan semu bila satu uji gagal, misalnya warga diajak makan bersama lalu tanda tangan daftar hadir dijadikan bukti persetujuan.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.grid{stroke:#e2e6ea;stroke-width:1}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+.dot0{fill:#ffffff;stroke:#5c6675;stroke-width:1.5}
+.dot1{fill:#18202b}
+.dot1a{fill:#17704b}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.grid{stroke:#262d35}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+.dot0{fill:#12161b;stroke:#9ba5b1}
+.dot1{fill:#e7eaee}
+.dot1a{fill:#5fcf98}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="540" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Empat uji FPIC</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Setiap huruf dalam free, prior and informed consent adalah uji tersendiri. Banyaknya tanda tangan tidak menolong bila satu uji saja</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">gagal.</text>
+<rect x="32" y="112" width="212" height="200" rx="6" class="box"/>
+<text x="48" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">UJI 1 · FREE</text>
+<text x="48" y="158" class="acct" font-size="14" font-weight="600" text-anchor="start">Bebas</text>
+<text x="48" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Apakah masyarakat boleh</text>
+<text x="48" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menolak tanpa tekanan?</text>
+<text x="48" y="213" class="mut" font-size="11" font-weight="400" text-anchor="start">GAGAL BILA</text>
+<text x="48" y="230" class="ink" font-size="12.5" font-weight="400" text-anchor="start">ada tekanan atau ancaman,</text>
+<text x="48" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">atau menolak tidak</text>
+<text x="48" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dianggap pilihan.</text>
+<rect x="260" y="112" width="212" height="200" rx="6" class="box"/>
+<text x="276" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">UJI 2 · PRIOR</text>
+<text x="276" y="158" class="acct" font-size="14" font-weight="600" text-anchor="start">Didahulukan</text>
+<text x="276" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Diminta sebelum keputusan</text>
+<text x="276" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">diambil dan sebelum</text>
+<text x="276" y="209" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pekerjaan dimulai?</text>
+<text x="276" y="230" class="mut" font-size="11" font-weight="400" text-anchor="start">GAGAL BILA</text>
+<text x="276" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">diminta setelah izin</text>
+<text x="276" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">terbit atau setelah</text>
+<text x="276" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pekerjaan berjalan.</text>
+<rect x="488" y="112" width="212" height="200" rx="6" class="box"/>
+<text x="504" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">UJI 3 · INFORMED</text>
+<text x="504" y="158" class="acct" font-size="14" font-weight="600" text-anchor="start">Diinformasikan</text>
+<text x="504" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Informasinya lengkap,</text>
+<text x="504" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dapat dipahami, dalam</text>
+<text x="504" y="209" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bahasa mereka?</text>
+<text x="504" y="230" class="mut" font-size="11" font-weight="400" text-anchor="start">GAGAL BILA</text>
+<text x="504" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jalur dan dampak proyek</text>
+<text x="504" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tidak dijelaskan, atau</text>
+<text x="504" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dijelaskan dalam bahasa</text>
+<text x="504" y="298" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang tidak dipahami.</text>
+<rect x="716" y="112" width="212" height="200" rx="6" class="box"/>
+<text x="732" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">UJI 4 · CONSENT</text>
+<text x="732" y="158" class="acct" font-size="14" font-weight="600" text-anchor="start">Persetujuan</text>
+<text x="732" y="175" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Diputuskan menurut cara</text>
+<text x="732" y="192" class="ink" font-size="12.5" font-weight="400" text-anchor="start">masyarakat itu sendiri</text>
+<text x="732" y="209" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memutuskan?</text>
+<text x="732" y="230" class="mut" font-size="11" font-weight="400" text-anchor="start">GAGAL BILA</text>
+<text x="732" y="247" class="ink" font-size="12.5" font-weight="400" text-anchor="start">diputuskan segelintir</text>
+<text x="732" y="264" class="ink" font-size="12.5" font-weight="400" text-anchor="start">orang di luar cara</text>
+<text x="732" y="281" class="ink" font-size="12.5" font-weight="400" text-anchor="start">masyarakat memutuskan.</text>
+<path d="M138.0 336 L822.0 336" class="lna"/>
+<path d="M138.0 312 L138.0 336" class="lna"/>
+<path d="M366.0 312 L366.0 336" class="lna"/>
+<path d="M594.0 312 L594.0 336" class="lna"/>
+<path d="M822.0 312 L822.0 336" class="lna"/>
+<rect x="32" y="372" width="436" height="112" rx="6" class="acc"/>
+<text x="48" y="399" class="mut" font-size="11" font-weight="600" text-anchor="start">LULUS KEEMPAT UJI</text>
+<text x="48" y="418" class="acct" font-size="14" font-weight="600" text-anchor="start">Persetujuan yang sah</text>
+<text x="48" y="435" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Masyarakat boleh menolak, diminta sebelum keputusan,</text>
+<text x="48" y="452" class="ink" font-size="12.5" font-weight="400" text-anchor="start">memahami informasinya, dan memutuskan menurut caranya</text>
+<text x="48" y="469" class="ink" font-size="12.5" font-weight="400" text-anchor="start">sendiri.</text>
+<rect x="492" y="372" width="436" height="112" rx="6" class="plain"/>
+<text x="508" y="399" class="mut" font-size="11" font-weight="600" text-anchor="start">GAGAL SATU UJI SAJA</text>
+<text x="508" y="418" class="ink" font-size="14" font-weight="600" text-anchor="start">Persetujuan semu</text>
+<text x="508" y="435" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Warga diajak berkumpul dan makan bersama, menandatangani</text>
+<text x="508" y="452" class="ink" font-size="12.5" font-weight="400" text-anchor="start">daftar hadir, lalu daftar itu dijadikan bukti persetujuan.</text>
+<path d="M250 336 L250 368" class="lna" marker-end="url(#ha)"/>
+<text x="258" y="358" class="acct" font-size="11.5" font-weight="600" text-anchor="start">semua terpenuhi</text>
+<path d="M710 336 L710 368" class="ln dash" marker-end="url(#h)"/>
+<text x="718" y="358" class="mut" font-size="11.5" font-weight="400" text-anchor="start">satu tidak terpenuhi</text>
+<text x="32" y="520" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 6 bagian 4.1; UNDRIP (A/RES/61/295) Pasal 32 ayat (2).</text>
+</svg>

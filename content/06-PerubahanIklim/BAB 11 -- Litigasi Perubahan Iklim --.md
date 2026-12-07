@@ -34,7 +34,7 @@ Setelah mempelajari bab ini, mahasiswa mampu:
 4. **Mengidentifikasi** potensi dan tantangan litigasi iklim di Indonesia
 
 > [!tip] **Pembahasan Komprehensif**
-> Bab ini memberikan pengantar tentang litigasi iklim. Untuk pembahasan komprehensif dengan analisis Advisory Opinions (ICJ, ITLOS, IACtHR), kasus-kasus terbaru 2024-2025, dan detail litigasi Indonesia, lihat [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16: Litigasi Perubahan Iklim (Komprehensif)]].
+> Bab ini memetakan litigasi iklim: siapa yang digugat, dengan jalur hukum apa, dan perkara tonggak yang membentuk bidang ini. Soal pembuktian dan atribusi, pendapat penasihat ITLOS, Mahkamah HAM Inter-Amerika, dan ICJ, serta perkara mutakhir di Indonesia dibahas di [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16: Litigasi Perubahan Iklim (Komprehensif)]]. Kedua bab dibaca berurutan; isi yang sudah ada di satu bab tidak diulang di bab lain.
 
 ### 2. Peta Konsep Bab
 
@@ -82,8 +82,13 @@ Pertumbuhan litigasi iklim dalam dekade terakhir sangat pesat. Data dari Sabin C
 | 2019 | ~1.500 kasus | +67% |
 | 2023 | ~2.400 kasus | +60% |
 | 2024 | ~2.600 kasus | +8% (proyeksi) |
+| 2025 | lebih dari 3.600 kasus (dihitung sejak 1986) | 249 perkara baru sepanjang 2025 |
 
 **Tabel 11.1.** Pertumbuhan litigasi iklim global[^3]
+
+Angka dalam tabel bergantung pada basis data dan cara menghitung, sehingga jangan dibaca sebagai hitungan tunggal yang pasti. Laporan [UNEP dan Sabin Center 2025](https://climate.law.columbia.edu/content/unep-climate-litigation-report-2025-climate-change-courtroom-trends-impacts-and-emerging) mencatat 3.099 perkara per 30 Juni 2025 di 55 yurisdiksi nasional dan 24 forum internasional atau regional. [Snapshot Grantham Research Institute Juni 2026](https://www.lse.ac.uk/granthaminstitute/publications/global-trends-in-climate-change-litigation-2026-snapshot/) menghitung lebih dari 3.600 perkara sejak 1986 di 62 negara, dengan 2.078 di antaranya di Amerika Serikat. Kedua sumber sepakat pada arah: jumlah perkara terus naik. Menurut Grantham, lebih dari tiga perempat perkara diajukan sejak 2015, dan perkara kini tercatat di 62 negara, naik dari 17 negara satu dekade sebelumnya; pada 2025 perkara pertama tercatat antara lain di Malaysia dan Singapura.
+
+Di kelas, pengajar membaca grafik pertumbuhan ini dengan kesimpulan yang sederhana: jumlah perkara akan terus naik karena makin banyak orang merasakan dampaknya, dari sumur yang kering setiap kemarau sampai rumah pesisir yang tergenang. Di Indonesia perkara yang secara terang menyebut perubahan iklim masih jarang. Sebabnya bukan ketiadaan dasar hukum (lihat bagian 4), tetapi karena isu ini belum banyak dipahami, termasuk oleh sarjana hukum: mata kuliah hukum perubahan iklim baru diajarkan di sedikit fakultas hukum. Pengajar memperkirakan perkara iklim di Indonesia akan meningkat tajam begitu dampak makin terasa dan undang-undang iklim tersedia.
 
 Distribusi geografis juga mengalami diversifikasi signifikan. Pada dekade pertama, mayoritas kasus (lebih dari 80%) diajukan di Amerika Serikat—mencerminkan tradisi litigasi kepentingan publik dan sistem hukum yang mendukung. Namun sejak 2015, litigasi menyebar ke Eropa, Amerika Latin, Asia, dan Afrika. Belanda, Jerman, Prancis, Inggris, dan Australia menjadi arena utama di luar AS.[^4]
 
@@ -119,6 +124,22 @@ Litigasi iklim dapat dikategorikan berdasarkan tergugat, dasar hukum, atau tujua
 [^8]: Preston BJ, '[The Contribution of the Courts in Tackling Climate Change](https://doi.org/10.1093/jel/eqw004)' (2016) 28 Journal of Environmental Law 11, 15-25.
 [^9]: Setzer dan Higham (n 2) 25-30.
 
+#### 1.3 Matriks Tipologi: Siapa Digugat dan Dengan Jalur Apa
+
+Kategori berdasarkan tergugat (Tabel 11.2) menjawab satu pertanyaan. Perancang gugatan selalu menghadapi pertanyaan kedua: dengan jalur hukum apa. Bila dua pertanyaan itu disilangkan, lahir matriks dua kali empat. Barisnya adalah tergugat (negara atau korporasi); kolomnya adalah dasar hukum (hak asasi manusia, konstitusi, perdata, dan administrasi atau undang-undang khusus).
+
+![Matriks tipologi litigasi iklim: dua baris tergugat (negara dan korporasi) dan empat kolom dasar hukum (hak asasi manusia, konstitusi, perdata, administrasi dan undang-undang khusus), masing-masing berisi contoh perkara](hpi-bab-11-matriks-tipologi.svg)
+*Gambar 11.1. Setiap perkara dalam bab ini dan BAB 16 dapat ditempatkan pada salah satu sel; sel kosong pun memberi pelajaran.*
+
+Matriks ini berguna karena tiga hal. Pertama, ia memperlihatkan bahwa satu perkara bisa memakai lebih dari satu sel. *Urgenda* adalah gugatan perdata di pengadilan Belanda, tetapi isi kewajiban negara dibaca melalui Pasal 2 dan 8 Konvensi Eropa tentang Hak Asasi Manusia (EKHM). Gugatan Milieudefensie terhadap Shell juga perdata, tetapi standar kehati-hatian yang tidak tertulis itu diisi dengan hak asasi manusia dan Persetujuan Paris.
+
+Kedua, sel yang kosong pun bermakna. Hampir tidak ada perkara konstitusional yang langsung menggugat korporasi, karena hak konstitusional terutama mengikat negara. Korporasi biasanya dijangkau secara tidak langsung: penggugat menguji undang-undang yang terlalu longgar, lalu undang-undang yang diperketat itulah yang mengikat perusahaan.
+
+Ketiga, di Indonesia pilihan sel menentukan pengadilan yang berwenang. Gugatan perbuatan melawan hukum terhadap perusahaan diajukan ke pengadilan negeri. Gugatan atas tindakan atau kelalaian pejabat pemerintahan umumnya menjadi sengketa tata usaha negara, sebagaimana perkara banjir Sumatera Barat yang diputus PTUN Padang pada Desember 2026 (lihat [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]]). Gugatan warga negara pun bercabang. [Perma 1/2023 tentang Pedoman Mengadili Perkara Lingkungan Hidup](https://peraturan.go.id/id/peraturan-ma-no-1-tahun-2023) mengatur gugatan warga negara ke PTUN (Pasal 10 dan 11), tetapi membolehkannya ke pengadilan negeri bila petitumnya menyangkut pembentukan peraturan perundang-undangan (Pasal 35).
+
+> [!example] Dari ruang kelas: empat pintu gugatan
+> Pengajar meringkas peta ini menjadi empat pintu. Pintu pertama: menggugat pemerintah karena gagal melakukan mitigasi atau adaptasi. Kegagalan adaptasi sering terlupakan, padahal bagi warga yang rumahnya terendam, yang dipersoalkan bukan emisi tetapi tanggul, tata ruang, dan peringatan dini yang tidak ada. Pintu kedua: menggugat perusahaan dengan perbuatan melawan hukum (*tort*) atau gangguan umum (*public nuisance*). Pintu ketiga: menyerang proyek tertentu lewat izinnya, misalnya izin tambang batubara atau persetujuan lingkungan yang lahir dari AMDAL yang tidak menghitung emisi. Pintu keempat: jalur konstitusional, dengan hak untuk hidup dan hak atas lingkungan hidup yang baik dan sehat sebagai batu uji. Pertanyaan berikutnya selalu sama: kapan gugatan seperti ini berhasil? Jawabannya masih diperdebatkan, dan titik sengketanya hampir selalu pembuktian. Soal itu dibahas di BAB 16.
+
 ---
 
 ### 2. Strategi dan Dasar Hukum
@@ -148,6 +169,8 @@ Kerangka HAM memberikan kekuatan normatif: alih-alih sekadar masalah kebijakan, 
 
 Signifikansi *Urgenda* meliputi: (1) pertama kalinya negara diwajibkan pengadilan mengurangi emisi; (2) penggunaan kreatif hukum HAM untuk kewajiban iklim; (3) penetapan target numerik spesifik oleh pengadilan; dan (4) pengaruh pada litigasi serupa di negara lain (Irlandia, Prancis, Belgia).
 
+*Urgenda* juga contoh paling jelas asas kehati-hatian yang bekerja di ruang sidang. Pemerintah Belanda berargumen bahwa tidak ada yang tahu pasti kapan ambang pemanasan berbahaya terlampaui, dan bahwa sumbangan Belanda terhadap emisi dunia kecil. Pengadilan tidak menerima argumen itu. Bila dampaknya serius dan tidak dapat dipulihkan, ketidakpastian tentang waktunya bukan alasan untuk menunda tindakan. Logika ini sama dengan yang dipelajari di hukum lingkungan nasional: ketidakpastian ilmiah tidak boleh menjadi alasan menunda pencegahan.
+
 [^11]: Knox JH, 'Climate Change and Human Rights' (2019) 50 Virginia Journal of International Law 163.
 [^12]: Staat der Nederlanden v Stichting Urgenda, ECLI:NL:HR:2019:2007 (Hoge Raad, 20 December 2019).
 [^13]: ibid paras 5.3.2-5.8.
@@ -168,12 +191,14 @@ Pengadilan menetapkan bahwa Shell memiliki kewajiban *unwritten standard of care
 - Pertama kalinya korporasi diperintahkan mengurangi emisi oleh pengadilan
 - Kewajiban mencakup seluruh rantai nilai (Scope 3)
 - Target berbasis Paris Agreement diterapkan ke aktor swasta
-- Saat ini dalam proses banding[^17]
+- Dibatalkan di tingkat banding pada 2024; perkara kini di tingkat kasasi[^17]
+
+Pada 12 November 2024 Gerechtshof Den Haag membatalkan perintah pengurangan 45 persen. Pengadilan banding tetap menegaskan dua hal penting: perlindungan dari perubahan iklim yang berbahaya adalah hak asasi manusia, dan Shell memang punya kewajiban kehati-hatian untuk menurunkan emisinya. Yang ditolak adalah angka. Menurut pengadilan banding, belum ada konsensus ilmiah yang cukup untuk menetapkan satu persentase pengurangan yang berlaku bagi satu perusahaan, apalagi untuk emisi Scope 3 yang berasal dari pemakaian produk oleh pihak lain. Milieudefensie mengajukan kasasi; [Hoge Raad menyidangkannya pada 22 Mei 2026](https://en.milieudefensie.nl/news/milieudefensie-and-shell-meet-at-the-supreme-court-for-final-hearing-in-climate-case), dan putusannya belum ada per Desember 2026. Pelajaran bagi mahasiswa: kemenangan di tingkat pertama dapat berubah menjadi pengakuan prinsip tanpa perintah konkret.
 
 [^14]: Ganguly, Setzer dan Heyvaert (n 5) 860-870.
 [^15]: Stuart-Smith RF et al, '[Filling the evidentiary gap in climate litigation](https://doi.org/10.1038/s41558-021-01086-7)' (2021) 11 Nature Climate Change 651.
 [^16]: Milieudefensie v Shell (n 7).
-[^17]: Shell mengajukan banding pada Juni 2021; putusan banding diharapkan 2024-2025.
+[^17]: Shell plc v Vereniging Milieudefensie, ECLI:NL:GHDHA:2024:2100 (Gerechtshof Den Haag, 12 November 2024). Kasasi diperiksa Hoge Raad pada 2026.
 
 #### 2.3 Litigasi Berbasis Konstitusi
 
@@ -206,12 +231,15 @@ Di luar tiga kasus landmark yang telah dibahas—*Urgenda*, *Shell*, dan *Neubau
 |-------|------------|-------|----------------|
 | **Urgenda v. Netherlands** | Belanda | 2019 | Dikabulkan: 25% reduksi pada 2020 |
 | **Neubauer v. Germany** | Jerman | 2021 | Dikabulkan: UU Iklim inkonstitusional |
-| **Milieudefensie v. Shell** | Belanda | 2021 | Dikabulkan: Shell wajib kurangi 45% (banding) |
+| **Milieudefensie v. Shell** | Belanda | 2021, 2024 | Dikabulkan 2021 (45%); dibatalkan banding 2024; kasasi berjalan |
 | **Juliana v. USA** | AS | 2020 | Ditolak prosedural (*standing*) |
 | **Leghari v. Pakistan** | Pakistan | 2015 | Dikabulkan: Pemerintah wajib implementasi |
 | **Commune de Grande-Synthe** | Prancis | 2021 | Dikabulkan: Target Prancis tidak memadai |
 | **Klimaatzaak v. Belgium** | Belgia | 2021 | Dikabulkan: Pelanggaran kewajiban *due care* |
 | **Sharma v. Minister** | Australia | 2022 | Dibatalkan banding: Tidak ada *duty of care* |
+| **KlimaSeniorinnen v. Swiss** | ECtHR | 2024 | Swiss melanggar Pasal 8 EKHM |
+| **Lliuya v. RWE** | Jerman | 2025 | Ditolak karena fakta; tanggung jawab emiter diakui secara prinsip |
+| **Bonaire v. Belanda** | Belanda | 2026 | Negara diperintahkan menetapkan target emisi mutlak |
 
 **Tabel 11.3.** Ringkasan kasus landmark litigasi iklim global
 
@@ -225,6 +253,8 @@ Litigasi iklim tidak terbatas pada negara maju. Kasus-kasus dari Global South me
 
 **Neubauer-style cases di Eropa**: Diinspirasi oleh putusan Jerman, kasus serupa diajukan di Belgia, Prancis, Polandia, dan negara-negara lain. *Commune de Grande-Synthe* di Prancis (2021) mewajibkan pemerintah mengambil langkah tambahan untuk mencapai target 40% pada 2030.[^24]
 
+**Warga Pulau Pari v. Holcim (diajukan 2023)**: Empat warga Pulau Pari, Kepulauan Seribu, menggugat produsen semen Holcim di Kanton Zug, Swiss, tempat perusahaan itu berkantor pusat. Ini perkara iklim pertama yang diajukan warga Indonesia di pengadilan asing, dan arahnya terbalik dari pola lama: penggugat dari negara berkembang, tergugat korporasi dari negara maju. Perkembangan perkara dan soal pembuktiannya dibahas di [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
+
 [^22]: Asghar Leghari v Federation of Pakistan, WP No 25501/2015 (Lahore High Court, 4 September 2015).
 [^23]: Friends of the Irish Environment v Ireland [2020] IESC 49.
 [^24]: Conseil d'État, Grande-Synthe, No 427301 (19 November 2020).
@@ -233,11 +263,11 @@ Litigasi iklim tidak terbatas pada negara maju. Kasus-kasus dari Global South me
 
 Tahun 2024-2025 menyaksikan dua perkembangan penting: **Advisory Opinions** dari pengadilan internasional tentang perubahan iklim.
 
-**ICJ Advisory Opinion on Climate Change**: Atas permintaan Vanuatu dan koalisi Pacific Island States, Majelis Umum PBB meminta Advisory Opinion dari Mahkamah Internasional tentang kewajiban negara terkait perubahan iklim. Meskipun tidak mengikat, putusan ICJ akan sangat berpengaruh dalam mengklarifikasi kewajiban hukum internasional.[^25]
+**ICJ Advisory Opinion on Climate Change**: Atas prakarsa Vanuatu dan koalisi negara kepulauan Pasifik, Majelis Umum PBB meminta pendapat penasihat Mahkamah Internasional tentang kewajiban negara terkait perubahan iklim.[^25] ICJ menyampaikan pendapatnya secara bulat pada 23 Juli 2025. Pendapat penasihat tidak mengikat seperti putusan, tetapi kini menjadi rujukan utama tentang isi kewajiban negara, dan pada Mei 2026 Majelis Umum menyambutnya melalui resolusi. Mahkamah HAM Inter-Amerika juga menyampaikan pendapat penasihat OC-32/25 pada 2025.
 
 **ITLOS Advisory Opinion (2024)**: International Tribunal for the Law of the Sea menerbitkan Advisory Opinion tentang kewajiban negara pihak UNCLOS terkait emisi GRK dan dampaknya pada lingkungan laut. Putusan ini menegaskan bahwa polusi atmosfer yang berujung pada pengasaman laut termasuk dalam cakupan UNCLOS.[^26]
 
-Untuk pembahasan komprehensif tentang Advisory Opinions dan kasus-kasus terbaru, lihat [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16]].
+Isi ketiga pendapat penasihat, kisah mahasiswa Pasifik yang memulai permintaan kepada ICJ, dan lini masanya dibahas di [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]] bagian 3.
 
 [^25]: UN General Assembly Resolution A/RES/77/276 (29 March 2023) 'Request for an advisory opinion of the International Court of Justice on the obligations of States in respect of climate change'.
 [^26]: Request for an Advisory Opinion Submitted by the Commission of Small Island States on Climate Change and International Law, Case No 31, ITLOS (21 May 2024).
@@ -266,10 +296,14 @@ Jalur pengujian undang-undang (*judicial review*) ke Mahkamah Konstitusi memungk
 
 Undang-Undang Perlindungan dan Pengelolaan Lingkungan Hidup memberikan landasan komprehensif untuk litigasi lingkungan:
 
-- **Pasal 91**: Hak gugat masyarakat (*citizen lawsuit*) atas nama kepentingan publik
-- **Pasal 92**: Hak gugat organisasi lingkungan (*legal standing* WALHI, ICEL, dll.)
-- **Pasal 87**: Tanggung jawab mutlak (*strict liability*) untuk kegiatan berisiko tinggi
-- **Pasal 84**: Penyelesaian sengketa lingkungan melalui pengadilan
+- **Pasal 84**: Penyelesaian sengketa lingkungan melalui pengadilan atau di luar pengadilan
+- **Pasal 87**: Kewajiban membayar ganti rugi dan/atau melakukan tindakan tertentu bagi pencemar atau perusak lingkungan
+- **Pasal 88**: Tanggung jawab mutlak (*strict liability*) bagi usaha yang menggunakan B3, menghasilkan atau mengelola limbah B3, atau menimbulkan ancaman serius
+- **Pasal 90**: Hak gugat pemerintah dan pemerintah daerah atas kerugian lingkungan
+- **Pasal 91**: Gugatan perwakilan kelompok (*class action*)
+- **Pasal 92**: Hak gugat organisasi lingkungan hidup (*legal standing* WALHI, ICEL, dan lainnya)
+
+Gugatan warga negara (*citizen lawsuit*) tidak diatur dalam UU 32/2009. Ia tumbuh dari praktik peradilan dan kini diatur dalam Perma 1/2023 (Pasal 1 angka 9, Pasal 10 sampai 12, Pasal 35 dan 36). Perma yang sama menegaskan bahwa perkara lingkungan hidup mencakup perkara yang terkait perubahan iklim (Pasal 4 ayat (1) huruf b).[^36]
 
 Meskipun UU PPLH tidak secara eksplisit menyebut "perubahan iklim," argumen dapat dibangun bahwa emisi GRK adalah bentuk "pencemaran" yang tercakup dalam definisi undang-undang.[^30]
 
@@ -284,14 +318,14 @@ Gugatan ke Pengadilan Tata Usaha Negara dapat menyerang keputusan administrasi�
 | Jalur Hukum | Dasar | Contoh Argumen | Forum |
 |-------------|-------|----------------|-------|
 | Konstitusional | UUD Pasal 28H | Pelanggaran hak atas lingkungan sehat | Mahkamah Konstitusi |
-| UU PPLH | Pasal 91, 92 | Citizen lawsuit, legal standing LSM | Pengadilan Negeri |
+| UU PPLH dan Perma 1/2023 | UU 32/2009 Pasal 87, 88, 91, 92; Perma 1/2023 | Ganti rugi, tanggung jawab mutlak, gugatan kelompok, hak gugat organisasi, gugatan warga negara | Pengadilan Negeri atau PTUN |
 | Perdata | KUH Perdata 1365 | PMH, ganti rugi | Pengadilan Negeri |
 | Administrasi | UU PTUN | Izin tidak mempertimbangkan iklim | PTUN |
 
 **Tabel 11.4.** Jalur hukum untuk litigasi iklim di Indonesia
 
 [^28]: UUD 1945 ps 28H(1).
-[^29]: Mahkamah Konstitusi telah mengakui justiciability hak atas lingkungan dalam beberapa putusan, termasuk Putusan MK No 91/PUU-XVIII/2020.
+[^29]: Pasal 28H ayat (1) UUD 1945 dapat dijadikan batu uji dalam pengujian undang-undang. Sampai Desember 2026 belum ada putusan Mahkamah Konstitusi yang menguji undang-undang semata-mata karena tidak memadai menghadapi perubahan iklim.
 [^30]: UU 32/2009 tentang PPLH, ps 1 angka 14 mendefinisikan pencemaran sebagai "masuknya... makhluk hidup, zat, energi, dan/atau komponen lain ke dalam lingkungan hidup..."
 
 #### 4.2 Hambatan dan Tantangan
@@ -309,7 +343,7 @@ Pengembangan litigasi iklim di Indonesia menghadapi sejumlah hambatan struktural
 **Penegakan putusan**: Bahkan ketika penggugat menang, penegakan putusan (*enforcement*) sering menjadi tantangan. Kasus polusi udara Jakarta menunjukkan bahwa putusan pengadilan tidak selalu diikuti implementasi yang memadai oleh eksekutif.
 
 [^31]: Nicholson D dan Puteri SM, 'Environmental Public Interest Litigation in Indonesia' (2018) 4 Asian Journal of Law and Society 369.
-[^32]: Mahkamah Agung RI, *Pedoman Penanganan Perkara Lingkungan Hidup* (MA 2023).
+[^32]: [Peraturan Mahkamah Agung Nomor 1 Tahun 2023](https://peraturan.go.id/id/peraturan-ma-no-1-tahun-2023) tentang Pedoman Mengadili Perkara Lingkungan Hidup.
 [^33]: ICEL (n 27) 150-165.
 
 #### 4.3 Kasus-Kasus Relevan yang Sudah Ada
@@ -322,10 +356,30 @@ Beberapa kasus Indonesia memberikan preseden yang dapat dikembangkan untuk litig
 
 **Gugatan Izin Tambang**: WALHI dan organisasi lokal telah menggugat izin-izin pertambangan batubara dengan argumen dampak lingkungan. Pengembangan argumen iklim dalam kasus serupa di masa depan sangat mungkin dilakukan.
 
-**Menuju "Urgenda Indonesia"?**: Dengan dasar hukum yang tersedia dan preseden yang sudah ada, Indonesia siap untuk kasus iklim strategis pertamanya. Koalisi organisasi lingkungan dapat mempertimbangkan gugatan terhadap pemerintah atas kegagalan mencapai target NDC atau atas kebijakan yang inkonsisten dengan komitmen Paris Agreement.[^35]
+**Menuju "Urgenda Indonesia"?**: Dengan dasar hukum yang tersedia dan preseden yang sudah ada, Indonesia siap untuk kasus iklim strategis pertamanya. Koalisi organisasi lingkungan dapat mempertimbangkan gugatan terhadap pemerintah atas kegagalan mencapai target NDC atau atas kebijakan yang inkonsisten dengan komitmen Paris Agreement.[^35] Sejak 2025 beberapa langkah ke arah itu sudah diambil: gugatan atas rencana ketenagalistrikan di PTUN Jakarta, gugatan pemerintah terhadap enam perusahaan setelah banjir Sumatera Utara, dan gugatan warga atas penanganan bencana di Sumatera Barat dan Bali. Perkara-perkara itu, beserta hambatan yang mereka temui, dibahas di BAB 16 bagian 7 dan 11.
 
 [^34]: Meliani et al v Presiden RI et al, Putusan PN Jakarta Pusat No 374/Pdt.G/LH/2019/PN Jkt Pst (16 September 2021).
-[^35]: Untuk pembahasan komprehensif tentang litigasi iklim Indonesia dan strategi ke depan, lihat [[Buku-Ajar-Hukum-06-PerubahanIklim-16-Litigasi-06-PerubahanIklim_BAB-16|BAB 16]].
+[^36]: [Perma 1/2023](https://peraturan.go.id/id/peraturan-ma-no-1-tahun-2023), Pasal 1 angka 9, Pasal 4 ayat (1) huruf b, Pasal 10 sampai 12, Pasal 35 dan 36; [UU 32/2009](https://peraturan.go.id/id/uu-no-32-tahun-2009), Pasal 84 sampai 92.
+[^35]: Untuk pembahasan komprehensif tentang litigasi iklim Indonesia dan strategi ke depan, lihat [[BAB 16 -- Litigasi Perubahan Iklim --|BAB 16]].
+
+### 5. Pertanyaan yang Sering Muncul di Kelas
+
+> [!question]- Pertanyaan dari kelas: Apakah litigasi sama dengan perjanjian?
+> Tidak. Litigasi adalah penyelesaian sengketa melalui pengadilan: satu pihak menggugat, hakim memeriksa bukti, lalu memutus siapa yang benar dan apa yang harus dilakukan. Perjanjian adalah kesepakatan yang dibuat para pihak sendiri. Dalam arti luas, penyelesaian sengketa juga dapat ditempuh di luar pengadilan, misalnya melalui arbitrase atau mediasi, dan UU 32/2009 Pasal 84 memang membuka kedua jalur. Litigasi iklim adalah jalur pengadilan. Bedanya penting: perjanjian internasional seperti Persetujuan Paris menetapkan apa yang dijanjikan negara, sedangkan litigasi iklim menguji apakah janji itu, dan kewajiban hukum lain, ditepati.
+
+> [!question]- Pertanyaan dari kelas: Kalau perusahaan sudah membayar pajak karbon, apakah ia masih dapat digugat atas kerusakan yang timbul?
+> Ya. Pajak karbon adalah alat untuk mengubah perilaku, mirip cukai rokok: harga dinaikkan supaya emisi berkurang. Hasil pajak tidak otomatis dipakai untuk memulihkan kerusakan atau membayar korban. Karena itu, membayar pajak tidak menghapus tanggung jawab perdata atas kerugian tertentu; ganti rugi tetap ditempuh lewat gugatan atau mekanisme *loss and damage* (lihat [[BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]]). Perusahaan memang sering berdalih bahwa kegiatannya sah karena berizin. Dalam *Lliuya v. RWE* (2025), pengadilan tinggi Hamm menolak dalih itu secara prinsip walaupun gugatannya kalah karena fakta. Satu-satunya cara menutup pintu gugatan sepenuhnya adalah undang-undang, seperti yang dilakukan Selandia Baru pada 2026 (BAB 16 bagian 11).
+
+### 6. Perkembangan Terkini (per Desember 2026)
+
+Butir di bawah ini memperbarui gambaran global dan perkara tonggak di bab ini. Perkembangan pendapat penasihat, perkara korporasi yang menguji pembuktian, dan perkara Indonesia ada di BAB 16 bagian 11.
+
+1. **Dari menang ke melaksanakan.** [Snapshot Grantham 2026](https://www.lse.ac.uk/granthaminstitute/publications/global-trends-in-climate-change-litigation-2026-snapshot/) mencatat 249 perkara baru pada 2025 dan lebih dari 50 perkara strategis terhadap perusahaan, tetapi belum satu pun menghasilkan perintah ganti rugi atau perubahan perilaku yang sistemik. Sekitar seperlima perkara di Amerika Serikat kini bersifat protektif, yaitu mempertahankan aturan iklim dari pembatalan. Pertanyaan utama bidang ini bergeser dari "bisakah menang?" ke "apakah putusan dilaksanakan?".
+2. **Bonaire v. Belanda (28 Januari 2026).** Rechtbank Den Haag memutus bahwa Belanda melanggar Pasal 8 dan 14 EKHM terhadap warga Bonaire, pulau Karibia bagian Kerajaan Belanda, dan memerintahkan negara menetapkan target pengurangan emisi mutlak lintas ekonomi dalam 18 bulan ([ringkasan Freshfields](https://www.freshfields.com/en/our-thinking/blogs/sustainability/the-bonaire-climate-case-dutch-state-ordered-to-comply-with-reduction-obligation-102meng)). Ini generasi kedua *Urgenda*: pengadilan memakai kerangka *KlimaSeniorinnen* dan pendapat penasihat ICJ, serta menambahkan unsur diskriminasi karena warga pulau kecil lebih rentan.
+3. **Shell di Hoge Raad.** Kasasi atas putusan banding 2024 disidangkan pada 22 Mei 2026 ([Milieudefensie](https://en.milieudefensie.nl/news/milieudefensie-and-shell-meet-at-the-supreme-court-for-final-hearing-in-climate-case)). Putusannya akan menjawab apakah pengadilan boleh menetapkan persentase pengurangan bagi satu perusahaan.
+4. **Milieudefensie v. ING (9 September 2026).** Rechtbank Amsterdam menyatakan gugatan terhadap bank ini dapat diterima; pokok perkaranya belum diperiksa ([CMS](https://cms.law/en/nld/publication/the-first-step-has-been-taken-milieudefensie-declared-admissible-in-climate-case-against-ing)). Litigasi korporasi kini menjangkau pemberi dana, bukan hanya pembakar bahan bakar fosil.
+5. **Notre Affaire à Tous v. TotalEnergies (25 Juni 2026).** Tribunal judiciaire de Paris menyatakan emisi Scope 3 termasuk dalam kewajiban kewaspadaan (*devoir de vigilance*) perusahaan dan memberi waktu enam bulan untuk memperbaiki rencananya, tanpa menentukan sendiri isi strategi iklim perusahaan ([Climate Home News](https://climatechangenews.com/2026/06/26/fossil-fuel-firm-total-must-account-total-emissions-french-court-lawsuit)). Ini contoh jalur "undang-undang khusus" dalam matriks Gambar 11.1.
+6. **Amerika Serikat mundur, penggugat bertahan.** EPA mencabut *endangerment finding* 2009, dasar regulasi gas rumah kaca di bawah Clean Air Act, pada Februari 2026, dan pencabutan itu langsung digugat ([Al Jazeera](https://www.aljazeera.com/news/2026/2/19/advocacy-groups-sue-trump-administration-over-endangerment-findings-repeal)). Contoh ini memperlihatkan wajah lain litigasi iklim: bukan menuntut kebijakan baru, tetapi mempertahankan kebijakan lama.
 
 ---
 
@@ -341,6 +395,8 @@ Koalisi LSM ingin menggugat pemerintah Indonesia atas kegagalan mencapai target 
 2. Di forum mana gugatan diajukan?
 3. Apa remedy yang diminta?
 4. Apa tantangan yang akan dihadapi?
+5. Tempatkan gugatan Anda pada matriks Gambar 11.1. Apakah gugatan terhadap pemerintah sebaiknya digabung dengan gugatan terhadap korporasi, atau dipisah? Pertimbangkan pengadilan yang berwenang untuk masing-masing.
+6. Koalisi ingin memasukkan kegagalan adaptasi, misalnya banjir yang berulang karena tata ruang tidak ditinjau. Apa bedanya dengan gugatan atas kegagalan mitigasi dari segi bukti yang harus diajukan?
 
 ---
 
@@ -348,9 +404,10 @@ Koalisi LSM ingin menggugat pemerintah Indonesia atas kegagalan mencapai target 
 
 ### Rangkuman
 
-- **Litigasi iklim** meningkat pesat secara global dengan lebih dari 2.300 kasus
+- **Litigasi iklim** meningkat pesat secara global: lebih dari 3.600 perkara sejak 1986 menurut Grantham (2026), 3.099 per Juni 2025 menurut UNEP dan Sabin Center
+- **Matriks tipologi** menyilangkan tergugat (negara atau korporasi) dengan dasar hukum (HAM, konstitusi, perdata, administrasi atau undang-undang khusus)
 - **Strategi** meliputi pendekatan HAM, tort, dan konstitusional
-- **Putusan landmark** seperti Urgenda dan Shell menunjukkan potensi pengadilan sebagai arena aksi iklim
+- **Putusan landmark** seperti Urgenda dan Shell menunjukkan potensi pengadilan sebagai arena aksi iklim, tetapi juga batasnya: perintah 45 persen terhadap Shell dibatalkan di tingkat banding (2024) dan kini diuji di tingkat kasasi
 - **Indonesia** memiliki potensi litigasi dengan UUD Pasal 28H dan UU PPLH, meski menghadapi berbagai hambatan
 
 ### Tes Formatif
@@ -369,11 +426,19 @@ Koalisi LSM ingin menggugat pemerintah Indonesia atas kegagalan mencapai target 
 
 **Kunci:** 1-b, 2-b
 
+**Bacaan lanjutan pilihan pengajar**
+
+- [UNEP dan Sabin Center, *Climate Change in the Courtroom: Trends, Impacts and Emerging Lessons* (2025)](https://climate.law.columbia.edu/content/unep-climate-litigation-report-2025-climate-change-courtroom-trends-impacts-and-emerging): peta global terlengkap, termasuk perkara di forum internasional dan regional.
+- [Grantham Research Institute, *Global Trends in Climate Change Litigation: 2026 Snapshot*](https://www.lse.ac.uk/granthaminstitute/publications/global-trends-in-climate-change-litigation-2026-snapshot/): sumber angka terbaru dan analisis pergeseran ke tahap pelaksanaan dan serangan balik.
+- [Floris Tan, "New Standards in Government Framework Litigation", Verfassungsblog (2025)](https://verfassungsblog.de/new-standards-in-government-framework-litigation/): bagaimana pendapat ICJ menjadi tolok ukur bagi gugatan sejenis *Urgenda*, *Neubauer*, dan *KlimaSeniorinnen*.
+- [Agung Wardana, "Governing Through Courts? Law and the Political-Economy of Climate Change Litigation in Indonesia" (2023)](https://doi.org/10.5771/0506-7286-2023-2-351): mengapa litigasi iklim lebih sulit di negara yang pertumbuhannya bergantung pada model ekonomi padat karbon.
+- [BBC Indonesia tentang putusan polusi udara Jakarta (2021)](https://www.bbc.com/indonesia/indonesia-57019074): liputan putusan gugatan warga negara yang menjadi preseden terdekat bagi gugatan iklim terhadap pemerintah.
+
 ---
 
 **Navigasi:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-10-Hukum-Iklim-Sektoral_BAB-10|BAB 10]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-12-Masa-Depan-Hukum-Iklim_BAB-12|BAB 12]]
+- ← [[BAB 10 -- Hukum Iklim Sektoral --|BAB 10]]
+- → [[BAB 12 -- Masa Depan Hukum Perubahan Iklim --|BAB 12]]
 
 ---
 

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 644" width="960" height="644" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Sembilan sektor adaptasi di bawah satu payung yang tipis</title>
+<desc id="d">Pita payung lintas sektor di atas, lalu sembilan kartu sektor (pesisir, air, pertanian, kesehatan, infrastruktur dan perkotaan, hutan dan gambut, kelautan dan perikanan, pulau kecil, adaptasi berbasis ekosistem) dengan instrumen hukum dan kaitan adaptasinya.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="644" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Sembilan sektor adaptasi di bawah satu payung yang tipis</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Setiap sektor punya undang-undangnya sendiri. Yang mengikat mereka menjadi satu rencana baru dokumen perencanaan, belum</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">undang-undang.</text>
+<rect x="32" y="112" width="896" height="76" rx="6" class="acc"/>
+<text x="48" y="139" class="mut" font-size="11" font-weight="600" text-anchor="start">PAYUNG LINTAS SEKTOR</text>
+<text x="48" y="156" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 32/2009 (PPLH) · UU 24/2007 (Penanggulangan Bencana) · Perpres 110/2025 (NEK) · Permen LH/BPLH 7/2026 (penyelenggaraan NDC) ·</text>
+<text x="48" y="173" class="ink" font-size="12.5" font-weight="400" text-anchor="start">NAP 2026-2030 sebagai dokumen perencanaan · belum ada undang-undang perubahan iklim</text>
+<path d="M480 188 L480 216" class="lna" marker-end="url(#ha)"/>
+<rect x="32" y="220" width="288" height="116" rx="6" class="box"/>
+<text x="48" y="251" class="ink" font-size="14" font-weight="600" text-anchor="start">Pesisir</text>
+<text x="48" y="268" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 27/2007 jo. UU 1/2014; Perpres</text>
+<text x="48" y="285" class="ink" font-size="12.5" font-weight="400" text-anchor="start">73/2012 (mangrove)</text>
+<text x="48" y="304" class="mut" font-size="11" font-weight="400" text-anchor="start">Bertahan, mundur, atau mengakomodasi</text>
+<rect x="336" y="220" width="288" height="116" rx="6" class="box"/>
+<text x="352" y="251" class="ink" font-size="14" font-weight="600" text-anchor="start">Sumber daya air</text>
+<text x="352" y="268" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 17/2019; pola dan rencana</text>
+<text x="352" y="285" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengelolaan SDA</text>
+<text x="352" y="304" class="mut" font-size="11" font-weight="400" text-anchor="start">Perizinan air dan pengendalian daya</text>
+<text x="352" y="319" class="mut" font-size="11" font-weight="400" text-anchor="start">rusak air</text>
+<rect x="640" y="220" width="288" height="116" rx="6" class="box"/>
+<text x="656" y="251" class="ink" font-size="14" font-weight="600" text-anchor="start">Pertanian dan pangan</text>
+<text x="656" y="268" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 22/2019; UU 19/2013</text>
+<text x="656" y="287" class="mut" font-size="11" font-weight="400" text-anchor="start">Kalender tanam, varietas adaptif,</text>
+<text x="656" y="302" class="mut" font-size="11" font-weight="400" text-anchor="start">asuransi usaha tani</text>
+<rect x="32" y="352" width="288" height="116" rx="6" class="box"/>
+<text x="48" y="383" class="ink" font-size="14" font-weight="600" text-anchor="start">Kesehatan</text>
+<text x="48" y="400" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 17/2023 tentang Kesehatan</text>
+<text x="48" y="419" class="mut" font-size="11" font-weight="400" text-anchor="start">Surveilans penyakit yang peka iklim</text>
+<rect x="336" y="352" width="288" height="116" rx="6" class="box"/>
+<text x="352" y="383" class="ink" font-size="14" font-weight="600" text-anchor="start">Infrastruktur dan perkotaan</text>
+<text x="352" y="400" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 28/2002; UU 26/2007; PP 21/2021</text>
+<text x="352" y="419" class="mut" font-size="11" font-weight="400" text-anchor="start">Standar desain dan tata ruang yang</text>
+<text x="352" y="434" class="mut" font-size="11" font-weight="400" text-anchor="start">memakai proyeksi iklim</text>
+<rect x="640" y="352" width="288" height="116" rx="6" class="box"/>
+<text x="656" y="383" class="ink" font-size="14" font-weight="600" text-anchor="start">Hutan dan gambut</text>
+<text x="656" y="400" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 41/1999 jo. UU 6/2023; PP 71/2014</text>
+<text x="656" y="417" class="ink" font-size="12.5" font-weight="400" text-anchor="start">jo. PP 57/2016</text>
+<text x="656" y="436" class="mut" font-size="11" font-weight="400" text-anchor="start">Gambut harus tetap basah; hutan</text>
+<text x="656" y="451" class="mut" font-size="11" font-weight="400" text-anchor="start">mengatur air</text>
+<rect x="32" y="484" width="288" height="116" rx="6" class="box"/>
+<text x="48" y="515" class="ink" font-size="14" font-weight="600" text-anchor="start">Kelautan dan perikanan</text>
+<text x="48" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 31/2004 jo. UU 45/2009</text>
+<text x="48" y="551" class="mut" font-size="11" font-weight="400" text-anchor="start">Kawasan konservasi perairan, karbon</text>
+<text x="48" y="566" class="mut" font-size="11" font-weight="400" text-anchor="start">biru</text>
+<rect x="336" y="484" width="288" height="116" rx="6" class="box"/>
+<text x="352" y="515" class="ink" font-size="14" font-weight="600" text-anchor="start">Pulau-pulau kecil</text>
+<text x="352" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UU 27/2007 jo. UU 1/2014; Perpres</text>
+<text x="352" y="549" class="ink" font-size="12.5" font-weight="400" text-anchor="start">78/2005</text>
+<text x="352" y="568" class="mut" font-size="11" font-weight="400" text-anchor="start">Kerentanan paling tinggi, pilihan</text>
+<text x="352" y="583" class="mut" font-size="11" font-weight="400" text-anchor="start">paling sedikit</text>
+<rect x="640" y="484" width="288" height="116" rx="6" class="box"/>
+<text x="656" y="515" class="ink" font-size="14" font-weight="600" text-anchor="start">Adaptasi berbasis ekosistem</text>
+<text x="656" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Lintas regulasi sektoral di atas</text>
+<text x="656" y="551" class="mut" font-size="11" font-weight="400" text-anchor="start">Mangrove sebelum beton bila</text>
+<text x="656" y="566" class="mut" font-size="11" font-weight="400" text-anchor="start">memungkinkan</text>
+<text x="32" y="624" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 14 bagian 1 sampai 12; peraturan yang disebut dalam tabel regulasi tiap sektor; NAP Indonesia 2026-2030.</text>
+</svg>

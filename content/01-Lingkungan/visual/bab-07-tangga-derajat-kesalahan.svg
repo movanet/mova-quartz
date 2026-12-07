@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 628" width="960" height="628" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Tangga derajat kesalahan, dan satu anak tangga di luarnya</title>
+<desc id="d">Empat baris. Tiga anak tangga kesalahan: sengaja, kelalaian berat, kelalaian, masing-masing dengan pertanyaan penentu, contoh dari kelas, dan unsur sikap batin yang dibuktikan. Di bawah garis putus-putus, tanggung jawab mutlak Pasal 88 tanpa unsur sikap batin.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="628" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Tangga derajat kesalahan, dan satu anak tangga di luarnya</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Yang membedakan sengaja dari kelalaian berat adalah apakah pelaku membayangkan akibatnya. Pada tanggung jawab mutlak, pertanyaan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">"siapa yang salah" diganti dengan "kegiatan ini milik siapa".</text>
+<text x="32" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">DERAJAT</text>
+<text x="244" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">PERTANYAAN PENENTU</text>
+<text x="476" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">CONTOH DARI KELAS</text>
+<text x="708" y="112" class="mut" font-size="11.5" font-weight="600" text-anchor="start">UNSUR SIKAP BATIN YANG DIBUKTIKAN</text>
+<rect x="32" y="124" width="200" height="80" rx="6" class="box"/>
+<text x="48" y="151" class="mut" font-size="11" font-weight="600" text-anchor="start">ANAK TANGGA 1</text>
+<text x="48" y="170" class="ink" font-size="14" font-weight="600" text-anchor="start">Sengaja</text>
+<text x="48" y="185" class="mut" font-size="11" font-weight="400" text-anchor="start">dolus, intensional</text>
+<rect x="244" y="124" width="220" height="80" rx="6" class="plain"/>
+<text x="260" y="153" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Apakah pelaku membayangkan</text>
+<text x="260" y="170" class="ink" font-size="12.5" font-weight="400" text-anchor="start">akibatnya dan</text>
+<text x="260" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menghendakinya?</text>
+<rect x="476" y="124" width="220" height="80" rx="6" class="plain"/>
+<text x="492" y="153" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pengemudi yang membenci</text>
+<text x="492" y="170" class="ink" font-size="12.5" font-weight="400" text-anchor="start">seseorang lalu sengaja</text>
+<text x="492" y="187" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menyerempetnya.</text>
+<rect x="708" y="124" width="220" height="80" rx="6" class="plain"/>
+<text x="724" y="153" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kehendak atas akibat: pelaku</text>
+<text x="724" y="170" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tahu dan mau.</text>
+<rect x="32" y="212" width="200" height="96" rx="6" class="box"/>
+<text x="48" y="239" class="mut" font-size="11" font-weight="600" text-anchor="start">ANAK TANGGA 2</text>
+<text x="48" y="258" class="ink" font-size="14" font-weight="600" text-anchor="start">Kelalaian berat</text>
+<text x="48" y="273" class="mut" font-size="11" font-weight="400" text-anchor="start">culpa lata, gross</text>
+<text x="48" y="288" class="mut" font-size="11" font-weight="400" text-anchor="start">negligence</text>
+<rect x="244" y="212" width="220" height="96" rx="6" class="plain"/>
+<text x="260" y="241" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Tanpa membayangkan korban</text>
+<text x="260" y="258" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tertentu, tahukah pelaku</text>
+<text x="260" y="275" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bahwa perbuatannya jelas</text>
+<text x="260" y="292" class="ink" font-size="12.5" font-weight="400" text-anchor="start">berbahaya?</text>
+<rect x="476" y="212" width="220" height="96" rx="6" class="plain"/>
+<text x="492" y="241" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menyetir dalam keadaan</text>
+<text x="492" y="258" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mabuk.</text>
+<rect x="708" y="212" width="220" height="96" rx="6" class="plain"/>
+<text x="724" y="241" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pengabaian bahaya yang nyata</text>
+<text x="724" y="258" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan dapat diduga oleh siapa</text>
+<text x="724" y="275" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pun.</text>
+<rect x="32" y="316" width="200" height="96" rx="6" class="box"/>
+<text x="48" y="343" class="mut" font-size="11" font-weight="600" text-anchor="start">ANAK TANGGA 3</text>
+<text x="48" y="362" class="ink" font-size="14" font-weight="600" text-anchor="start">Kelalaian</text>
+<text x="48" y="377" class="mut" font-size="11" font-weight="400" text-anchor="start">culpa, negligence</text>
+<rect x="244" y="316" width="220" height="96" rx="6" class="plain"/>
+<text x="260" y="345" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Apakah pelaku bertindak di</text>
+<text x="260" y="362" class="ink" font-size="12.5" font-weight="400" text-anchor="start">bawah standar kehati-hatian</text>
+<text x="260" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">yang wajar?</text>
+<rect x="476" y="316" width="220" height="96" rx="6" class="plain"/>
+<text x="492" y="345" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Menyetir sambil menoleh ke</text>
+<text x="492" y="362" class="ink" font-size="12.5" font-weight="400" text-anchor="start">orang yang menyeberang;</text>
+<text x="492" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tindakan medis yang</text>
+<text x="492" y="396" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menyimpang dari SOP.</text>
+<rect x="708" y="316" width="220" height="96" rx="6" class="plain"/>
+<text x="724" y="345" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Standar kehati-hatian (SOP,</text>
+<text x="724" y="362" class="ink" font-size="12.5" font-weight="400" text-anchor="start">due diligence) dan</text>
+<text x="724" y="379" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pelanggarannya.</text>
+<text x="32" y="434" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Pada ketiga anak tangga ini penggugat juga membuktikan perbuatan melawan hukum, kerugian, dan hubungan kausal (Pasal 87; Pasal 1365 KUHPerdata).</text>
+<path d="M32 452 L928 452" class="ln dash"/>
+<text x="32" y="472" class="acct" font-size="11.5" font-weight="600" text-anchor="start">DI LUAR TANGGA KESALAHAN</text>
+<rect x="32" y="484" width="200" height="96" rx="6" class="acc"/>
+<text x="48" y="511" class="mut" font-size="11" font-weight="600" text-anchor="start">PASAL 88</text>
+<text x="48" y="530" class="acct" font-size="14" font-weight="600" text-anchor="start">Tanggung jawab</text>
+<text x="48" y="549" class="acct" font-size="14" font-weight="600" text-anchor="start">mutlak</text>
+<text x="48" y="564" class="mut" font-size="11" font-weight="400" text-anchor="start">strict liability</text>
+<rect x="244" y="484" width="220" height="96" rx="6" class="plain"/>
+<text x="260" y="513" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Apakah kegiatannya memakai</text>
+<text x="260" y="530" class="ink" font-size="12.5" font-weight="400" text-anchor="start">B3, menghasilkan atau</text>
+<text x="260" y="547" class="ink" font-size="12.5" font-weight="400" text-anchor="start">mengelola limbah B3, atau</text>
+<text x="260" y="564" class="ink" font-size="12.5" font-weight="400" text-anchor="start">menimbulkan ancaman serius?</text>
+<rect x="476" y="484" width="220" height="96" rx="6" class="plain"/>
+<text x="492" y="513" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Truk pengangkut B3 terguling</text>
+<text x="492" y="530" class="ink" font-size="12.5" font-weight="400" text-anchor="start">di jalan berlubang, padahal</text>
+<text x="492" y="547" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pengemudi tidak mabuk dan</text>
+<text x="492" y="564" class="ink" font-size="12.5" font-weight="400" text-anchor="start">taat prosedur.</text>
+<rect x="708" y="484" width="220" height="96" rx="6" class="acc"/>
+<text x="724" y="515" class="acct" font-size="14" font-weight="600" text-anchor="start">Tidak ada.</text>
+<text x="724" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Cukup golongan kegiatan,</text>
+<text x="724" y="549" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kerugian, dan hubungan</text>
+<text x="724" y="566" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kausal.</text>
+<text x="32" y="608" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 7 bagian 2.2 dan 2.5; UU 32/2009 Pasal 87 dan 88; KUHPerdata Pasal 1365.</text>
+</svg>

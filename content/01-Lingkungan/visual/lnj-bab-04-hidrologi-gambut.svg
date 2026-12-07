@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" role="img" aria-labelledby="t d" font-size="12.5">
+<title id="t">Mengapa gambut kering terbakar, dan siapa yang menanggungnya</title>
+<desc id="d">Dua penampang: gambut utuh dengan muka air dekat permukaan, dan gambut dikeringkan dengan kanal, permukaan amblas, bara di bawah permukaan, dan muka air lebih dalam dari 0,4 meter. Di bawahnya rantai empat kotak: api di areal usaha, kewajiban membasahi, tiga jalur sanksi, dan pidana pejabat.</desc>
+<style>
+.bg{fill:#ffffff}
+.ink{fill:#18202b}.mut{fill:#5c6675}.acct{fill:#17704b}
+.box{fill:#f3f5f7;stroke:#c5ccd4;stroke-width:1}
+.plain{fill:#ffffff;stroke:#c5ccd4;stroke-width:1}
+.acc{fill:#e7f2ec;stroke:#17704b;stroke-width:1.5}
+.accsolid{fill:#17704b}
+.peat{fill:#e9e4da;stroke:#c5ccd4;stroke-width:1}
+.soil{fill:#f6f6f4;stroke:#c5ccd4;stroke-width:1}
+.water{fill:#e3edf5;stroke:none}
+.ln{stroke:#8b949f;stroke-width:1.2;fill:none}
+.lna{stroke:#17704b;stroke-width:1.6;fill:none}
+.axis{stroke:#18202b;stroke-width:1.2}
+.dash{stroke-dasharray:5 4}
+.mk{fill:#8b949f}.mka{fill:#17704b}
+.onacc{fill:#ffffff}
+text{font-family:'Inter','Segoe UI',system-ui,-apple-system,sans-serif}
+.serif{font-family:'Source Serif 4','Source Serif Pro',Georgia,'Times New Roman',serif}
+@media (prefers-color-scheme:dark){
+.bg{fill:#12161b}
+.ink{fill:#e7eaee}.mut{fill:#9ba5b1}.acct{fill:#5fcf98}
+.box{fill:#1b2027;stroke:#3a434e}
+.plain{fill:#12161b;stroke:#3a434e}
+.acc{fill:#15291f;stroke:#5fcf98}
+.accsolid{fill:#5fcf98}
+.peat{fill:#2a2721;stroke:#3a434e}
+.soil{fill:#181c22;stroke:#3a434e}
+.water{fill:#16222d}
+.ln{stroke:#7d8793}.lna{stroke:#5fcf98}
+.axis{stroke:#e7eaee}
+.mk{fill:#7d8793}.mka{fill:#5fcf98}
+.onacc{fill:#0d1a13}
+}
+</style>
+<defs><marker id="h" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mk"/></marker><marker id="ha" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="mka"/></marker></defs>
+<rect width="960" height="620" class="bg"/>
+<text x="32" y="44" class="ink serif" font-size="22" font-weight="600" text-anchor="start">Mengapa gambut kering terbakar, dan siapa yang menanggungnya</text>
+<text x="32" y="68" class="mut" font-size="13" font-weight="400" text-anchor="start">Kanal menurunkan muka air, gambut amblas dan mengering, lalu api menjalar sebagai bara di bawah permukaan. Hukum menjawab dengan</text>
+<text x="32" y="86" class="mut" font-size="13" font-weight="400" text-anchor="start">batas muka air dan rantai pertanggungjawaban dari pemegang konsesi sampai pejabat.</text>
+<text x="32" y="112" class="mut" font-size="11" font-weight="600" text-anchor="start">GAMBUT UTUH</text>
+<rect x="32" y="196" width="432" height="120" class="peat"/>
+<rect x="32" y="316" width="432" height="40" class="soil"/>
+<rect x="33" y="206" width="430" height="109" class="water"/>
+<path d="M32 206 L464 206" class="lna dash"/>
+<text x="44" y="226" class="ink" font-size="12" font-weight="600" text-anchor="start">Muka air dekat permukaan: gambut basah</text>
+<text x="44" y="244" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Lapisan kayu dan daun yang tidak terurai</text>
+<text x="44" y="260" class="mut" font-size="11.5" font-weight="400" text-anchor="start">cepat; menyimpan karbon dan air</text>
+<path d="M332 196 L332 156" class="ln"/>
+<circle cx="332" cy="148" r="12" class="plain"/>
+<path d="M372 196 L372 156" class="ln"/>
+<circle cx="372" cy="148" r="12" class="plain"/>
+<path d="M412 196 L412 156" class="ln"/>
+<circle cx="412" cy="148" r="12" class="plain"/>
+<text x="496" y="112" class="acct" font-size="11" font-weight="600" text-anchor="start">GAMBUT DIKERINGKAN</text>
+<path d="M496 218 L522 218 L530 270 L542 270 L550 218 L928 218 L928 316 L496 316 Z" class="peat"/>
+<rect x="496" y="316" width="432" height="40" class="soil"/>
+<rect x="497" y="280" width="430" height="36" class="water"/>
+<path d="M496 280 L928 280" class="lna dash"/>
+<path d="M550 196 L928 196" class="ln dash"/>
+<text x="560" y="190" class="mut" font-size="10.5" font-weight="400" text-anchor="start">permukaan semula</text>
+<text x="920" y="232" class="mut" font-size="10.5" font-weight="400" text-anchor="end">amblas</text>
+<text x="536" y="212" class="mut" font-size="10.5" font-weight="400" text-anchor="middle">kanal</text>
+<rect x="626" y="232" width="170" height="34" rx="8" class="acc"/>
+<text x="711" y="253" class="acct" font-size="11.5" font-weight="600" text-anchor="middle">bara di bawah permukaan</text>
+<path d="M826 218 L826 184" class="ln"/>
+<path d="M814 190 L826 180 M838 190 L826 180" class="ln"/>
+<path d="M866 218 L866 184" class="ln"/>
+<path d="M854 190 L866 180 M878 190 L866 180" class="ln"/>
+<path d="M906 218 L906 184" class="ln"/>
+<path d="M894 190 L906 180 M918 190 L906 180" class="ln"/>
+<text x="626" y="298" class="ink" font-size="12" font-weight="600" text-anchor="start">Muka air lebih dari 0,4 m: gambut budidaya</text>
+<text x="626" y="314" class="mut" font-size="11.5" font-weight="400" text-anchor="start">rusak (PP 57/2016 Pasal 23 ayat (3))</text>
+<text x="32" y="372" class="mut" font-size="11.5" font-weight="400" text-anchor="start">Gambut adalah lapisan organik yang selalu basah; ditanami sawit setelah dikeringkan, ia menjadi bahan bakar yang terbakar dari bawah.</text>
+<text x="32" y="404" class="acct" font-size="11" font-weight="600" text-anchor="start">RANTAI PERTANGGUNGJAWABAN</text>
+<rect x="32" y="416" width="200" height="148" rx="6" class="acc"/>
+<text x="48" y="447" class="acct" font-size="14" font-weight="600" text-anchor="start">1. Api di areal</text>
+<circle cx="51" cy="463.5" r="2.2" class="mut"/>
+<text x="62" y="464" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 88 UU 32/2009:</text>
+<text x="62" y="481" class="ink" font-size="12.5" font-weight="400" text-anchor="start">kebakaran "dari usaha</text>
+<text x="62" y="498" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dan/atau kegiatannya"</text>
+<circle cx="51" cy="514.5" r="2.2" class="mut"/>
+<text x="62" y="515" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Kesalahan tidak perlu</text>
+<text x="62" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">dibuktikan</text>
+<rect x="264" y="416" width="200" height="148" rx="6" class="box"/>
+<text x="280" y="447" class="ink" font-size="14" font-weight="600" text-anchor="start">2. Wajib membasahi</text>
+<circle cx="283" cy="463.5" r="2.2" class="mut"/>
+<text x="294" y="464" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Muka air paling dalam</text>
+<text x="294" y="481" class="ink" font-size="12.5" font-weight="400" text-anchor="start">0,4 m</text>
+<circle cx="283" cy="497.5" r="2.2" class="mut"/>
+<text x="294" y="498" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pemulihan menurut Pasal</text>
+<text x="294" y="515" class="ink" font-size="12.5" font-weight="400" text-anchor="start">54</text>
+<rect x="496" y="416" width="200" height="148" rx="6" class="box"/>
+<text x="512" y="447" class="ink" font-size="14" font-weight="600" text-anchor="start">3. Tiga jalur sanksi</text>
+<circle cx="515" cy="463.5" r="2.2" class="mut"/>
+<text x="526" y="464" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Administratif:</text>
+<text x="526" y="481" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pembekuan, pencabutan</text>
+<text x="526" y="498" class="ink" font-size="12.5" font-weight="400" text-anchor="start">izin dan HGU</text>
+<circle cx="515" cy="514.5" r="2.2" class="mut"/>
+<text x="526" y="515" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Perdata: ganti rugi dan</text>
+<text x="526" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">pemulihan</text>
+<circle cx="515" cy="548.5" r="2.2" class="mut"/>
+<text x="526" y="549" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pidana korporasi</text>
+<rect x="728" y="416" width="200" height="148" rx="6" class="box"/>
+<text x="744" y="447" class="ink" font-size="14" font-weight="600" text-anchor="start">4. Pejabat</text>
+<circle cx="747" cy="463.5" r="2.2" class="mut"/>
+<text x="758" y="464" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 111: persetujuan</text>
+<text x="758" y="481" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tanpa Amdal atau</text>
+<text x="758" y="498" class="ink" font-size="12.5" font-weight="400" text-anchor="start">UKL-UPL</text>
+<circle cx="747" cy="514.5" r="2.2" class="mut"/>
+<text x="758" y="515" class="ink" font-size="12.5" font-weight="400" text-anchor="start">Pasal 112: sengaja</text>
+<text x="758" y="532" class="ink" font-size="12.5" font-weight="400" text-anchor="start">tidak mengawasi</text>
+<path d="M234 490.0 L260 490.0" class="lna" marker-end="url(#ha)"/>
+<path d="M466 490.0 L492 490.0" class="lna" marker-end="url(#ha)"/>
+<path d="M698 490.0 L724 490.0" class="lna" marker-end="url(#ha)"/>
+<text x="32" y="585" class="mut" font-size="11" font-weight="400" text-anchor="start">Sumber: BAB 4 bagian 1, 3, 4, dan 8 jalur Lanjutan; PP 71/2014 sebagaimana diubah PP 57/2016 Pasal 23; UU 32/2009 Pasal 54, 88, 111,</text>
+<text x="32" y="600" class="mut" font-size="11" font-weight="400" text-anchor="start">112 sebagaimana diubah UU 6/2023. Penampang skematis, tidak berskala.</text>
+</svg>

@@ -54,7 +54,7 @@ graph LR
     B --> E[BAB 8: Pasar Karbon]
 ```
 
-Bab ini terkait erat dengan [[Buku-Ajar-Hukum-06-PerubahanIklim-04-Kewajiban-Mitigasi_BAB-04|BAB 4 (Mitigasi)]] dan [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5 (Adaptasi)]] karena pendanaan diperlukan untuk kedua upaya tersebut, serta menjadi fondasi untuk [[Buku-Ajar-Hukum-06-PerubahanIklim-08-Nilai-Ekonomi-Karbon_BAB-08|BAB 8 tentang Pasar Karbon Indonesia]].
+Bab ini terkait erat dengan [[BAB 4 -- Kewajiban Mitigasi dalam Hukum Internasional --|BAB 4 (Mitigasi)]] dan [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5 (Adaptasi)]] karena pendanaan diperlukan untuk kedua upaya tersebut, serta menjadi fondasi untuk [[BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8 tentang Pasar Karbon Indonesia]].
 
 ### 5. Peta Konsep Bab
 
@@ -108,6 +108,9 @@ Beberapa elemen penting dalam arsitektur pendanaan Pasal 9 meliputi:
 **Ketiga, prinsip progresi**: Pasal 9.3 mewajibkan upaya pendanaan "represent a progression beyond previous efforts," artinya pendanaan harus terus meningkat dari waktu ke waktu—tidak boleh stagnasi atau menurun.[^7]
 
 **Keempat, transparansi**: Negara maju wajib melaporkan informasi kuantitatif dan kualitatif tentang pendanaan yang disediakan dan dimobilisasi melalui *biennial communications* (Pasal 9.5).[^8]
+
+> [!question]- Pertanyaan dari kelas: Apakah Indonesia juga wajib menyumbang ke dana iklim internasional?
+> Tidak, setidaknya tidak dalam arti kewajiban hukum. Pasal 9 ayat (1) Persetujuan Paris memakai kata *shall* untuk negara maju, sedangkan ayat (2) hanya "mendorong" (*encouraged*) pihak lain untuk menyumbang secara sukarela. Indonesia termasuk pihak non-Annex I dalam Konvensi Perubahan Iklim, sehingga posisinya adalah penerima yang berhak, bukan penyumbang yang wajib. Namun perbedaan ini terus diperdebatkan. Negara maju berargumen bahwa negara berkembang dengan emisi dan ekonomi besar, seperti Tiongkok, seharusnya ikut menyumbang, dan NCQG Baku memuat dorongan semacam itu. Bagi Indonesia, konsekuensinya ganda: Indonesia dapat menuntut negara maju memenuhi kewajibannya, tetapi juga perlu menunjukkan bahwa uang yang diterimanya dipakai dengan akuntabel, karena kepercayaan donor adalah syarat agar dana terus mengalir.
 
 [^3]: [Paris Agreement](https://unfccc.int/process-and-meetings/the-paris-agreement) (adopted 12 December 2015, entered into force 4 November 2016) art 9.1.
 [^4]: Bodansky D, Brunnée J and Rajamani L, *International Climate Change Law* (Oxford University Press 2017) 229-235.
@@ -169,12 +172,12 @@ Struktur tata kelola GCF dirancang untuk keseimbangan antara negara maju dan ber
 
 Akses pendanaan GCF dapat melalui dua jalur. Pertama, **akses tidak langsung** melalui entitas internasional terakreditasi seperti UNDP, World Bank, atau ADB. Kedua, **akses langsung** (*direct access*) melalui entitas nasional atau regional yang terakreditasi. Indonesia memiliki PT Sarana Multi Infrastruktur (SMI) sebagai entitas akreditasi nasional, memungkinkan pengajuan proposal langsung tanpa perantara internasional.[^21]
 
-Hingga 2024, GCF telah mengapprove lebih dari USD 13 miliar untuk 243 proyek di seluruh dunia. Di Indonesia, proyek-proyek yang didanai GCF meliputi pengembangan geotermal Rantau Dedap, program REDD+ dan restorasi gambut Kalimantan, serta pembangunan ketahanan pesisir di Jawa Tengah—mencerminkan keragaman pendekatan mitigasi dan adaptasi.[^22]
+Per Oktober 2026 portofolio GCF mencakup 379 proyek dengan nilai dana GCF USD 22,3 miliar; tahun 2026 sendiri mencatat [rekor persetujuan USD 3,3 miliar](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver), termasuk USD 1,97 miliar pada satu rapat dewan. Di Indonesia, proyek-proyek yang didanai GCF meliputi pengembangan geotermal Rantau Dedap, program REDD+ dan restorasi gambut Kalimantan, serta pembangunan ketahanan pesisir di Jawa Tengah—mencerminkan keragaman pendekatan mitigasi dan adaptasi.[^22]
 
 [^18]: Decision 1/CP.16, *The Cancun Agreements* (UNFCCC 2010) para 102.
 [^19]: GCF, *Governing Instrument for the [Green Climate Fund](https://www.greenclimate.fund/)* (2011) para 50.
 [^20]: ibid para 9-11.
-[^21]: GCF, *[Accredited Entities: Direct Access](https://www.greenclimate.fund/accredited-entities/direct-access)* diakses 15 November 2025.
+[^21]: [GCF](https://www.greenclimate.fund/), *Accredited Entities: Direct Access* diakses 15 November 2025.
 [^22]: GCF, *Indonesia Country Profile* (GCF 2024) 1-5.
 
 #### 2.2 Global Environment Facility (GEF)
@@ -191,11 +194,14 @@ Untuk Indonesia, GEF telah mendanai berbagai proyek strategis termasuk National 
 [^24]: Streck C, 'Financing REDD+: Linking Climate Finance to Forest Conservation' (2021) 11 Climate Law 180, 185.
 [^25]: GEF, *Summary of Negotiations of the Eighth Replenishment of the GEF Trust Fund* (2022) 3.
 
+> [!example] Dari ruang kelas: tiga pintu dana iklim, dan siapa yang boleh mengetuknya
+> Di kelas, GCF, GEF, dan Adaptation Fund digambarkan sebagai tiga pintu dengan kunci yang berbeda. Pintu GCF besar, tetapi hanya dapat diketuk melalui entitas terakreditasi. Pemerintah daerah atau organisasi kecil di Indonesia tidak dapat mengajukan proposal sendiri; mereka harus melalui entitas nasional seperti PT SMI atau lembaga internasional seperti UNDP dan bank pembangunan. GEF lebih tua dan lebih luas cakupannya, dan memiliki jalur yang paling dekat dengan masyarakat, yaitu [GEF Small Grants Programme](https://sgp.undp.org/) yang memberi hibah kecil kepada organisasi masyarakat sipil dan kelompok komunitas. Adaptation Fund paling kecil, tetapi paling awal membuka akses langsung bagi entitas nasional. Pelajarannya bagi ahli hukum: sebelum bertanya "berapa besar dananya", tanyakan dulu "siapa yang berhak mengajukan, melalui siapa, dan dengan syarat fidusia apa". Banyak proposal gagal bukan karena gagasannya lemah, tetapi karena diajukan melalui pintu yang salah.
+
 #### 2.3 Adaptation Fund
 
 **Adaptation Fund** (AF) adalah lembaga pertama dalam rezim iklim yang secara eksklusif mendanai adaptasi—mengisi kesenjangan penting mengingat bias historis pendanaan ke mitigasi. Dibentuk di bawah Protokol Kyoto pada 2001 dan mulai beroperasi 2008, AF memiliki dua inovasi signifikan.
 
-Pertama, **sumber pendanaan inovatif**: AF awalnya didanai dari 2% *share of proceeds* setiap transaksi di bawah Clean Development Mechanism (CDM)—menciptakan mekanisme pendanaan otomatis yang tidak bergantung pada keputusan penganggaran tahunan negara maju.[^26] Di bawah Paris Agreement, mekanisme serupa diterapkan pada Article 6.4 Mechanism dengan kontribusi lebih besar (5%).
+Pertama, **sumber pendanaan inovatif**: AF awalnya didanai dari 2% *share of proceeds* setiap transaksi di bawah Clean Development Mechanism (CDM)—menciptakan mekanisme pendanaan otomatis yang tidak bergantung pada keputusan penganggaran tahunan negara maju.[^26] Di bawah Paris Agreement, mekanisme serupa diterapkan pada Article 6.4 Mechanism dengan kontribusi lebih besar (5%). Pada COP31 (November 2026) para pihak [menegaskan](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya) bahwa Adaptation Fund dapat menerima bagian hasil dari mekanisme Pasal 6.4 tersebut, sekaligus mengubah komposisi dewannya menjadi kuota regional.
 
 Kedua, **akses langsung pionir**: AF adalah lembaga pertama yang memperkenalkan modalitas *direct access*, memungkinkan entitas nasional di negara berkembang mengakses pendanaan tanpa perantara internasional. Model ini kemudian diadopsi oleh GCF.[^27]
 
@@ -208,7 +214,7 @@ Dengan skala lebih kecil dibanding GCF (total kumulatif sekitar USD 1 miliar), A
 
 Lembaga terbaru dalam arsitektur pendanaan iklim adalah **Fund for responding to Loss and Damage**, yang disepakati pada COP27 Sharm el-Sheikh (2022) dan dioperasionalisasikan pada COP28 Dubai (2023). Pembentukan dana ini adalah pencapaian bersejarah bagi negara-negara rentan yang selama tiga dekade memperjuangkan pengakuan atas kerugian dan kerusakan akibat dampak iklim yang melampaui kapasitas adaptasi.[^28]
 
-Fund ini dihosting sementara oleh World Bank dengan pengaturan tata kelola yang masih berkembang. Pledges awal dari berbagai negara mencapai sekitar USD 700 juta—jauh dari estimasi kebutuhan USD 100-580 miliar per tahun untuk loss and damage.[^29] Namun demikian, keberadaan fund ini menandai pergeseran paradigma penting: pengakuan formal bahwa negara-negara berkontributor emisi historis memiliki tanggung jawab atas dampak yang tidak dapat dimitigasi atau diadaptasi.
+Fund ini dihosting sementara oleh World Bank, dan dewannya kini dikenal dengan singkatan FRLD (*Fund for responding to Loss and Damage*). Pledges awal dari berbagai negara mencapai sekitar USD 700 juta—jauh dari estimasi kebutuhan USD 100-580 miliar per tahun untuk loss and damage.[^29] Dana ini mulai bekerja pada 2026: pada Oktober 2026 dewannya [menyetujui hibah USD 20 juta untuk Nepal](https://www.myrepublica.nagariknetwork.com/news/loss-and-damage-fund-board-approves-20-million-grant-for-nepal-93-27.html), respons pertamanya terhadap satu bencana tertentu (lihat [[06-PerubahanIklim/BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15]]). Namun demikian, keberadaan fund ini menandai pergeseran paradigma penting: pengakuan formal bahwa negara-negara berkontributor emisi historis memiliki tanggung jawab atas dampak yang tidak dapat dimitigasi atau diadaptasi.
 
 [^28]: Decision 2/CMA.4, *Funding arrangements for responding to loss and damage* (COP27 2022).
 [^29]: L&D Collaboration, *The Loss and Damage Finance Landscape* (2023) 12.
@@ -254,6 +260,9 @@ Karakteristik fundamental Pasal 6.2 meliputi:
 
 **Pelaporan dan Transparansi**: Para pihak wajib melaporkan transaksi ITMOs secara berkala melalui kerangka transparansi yang diperkuat (Enhanced Transparency Framework) di bawah Pasal 13.[^35]
 
+> [!example] Dari ruang kelas: satu ton yang dijual ke A, lalu dijual lagi ke B
+> Bayangkan sebuah proyek hutan di Kalimantan menghasilkan sertifikat untuk 1.000 ton pengurangan emisi. Pengembang menjualnya kepada Perusahaan A, lalu, karena catatannya tidak rapi, menjual sertifikat yang sama kepada Perusahaan B. Atmosfer hanya diuntungkan 1.000 ton, tetapi di atas kertas ada 2.000 ton. Inilah *double counting* dalam bentuk yang paling kasar, yaitu penjualan ganda, dan obatnya adalah registri yang mencatat setiap unit beserta pemiliknya (lihat SRUK di [[06-PerubahanIklim/BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]]). Ada bentuk yang lebih halus. Unit itu dijual sekali saja kepada Jepang, dan Jepang menghitungnya untuk NDC-nya, tetapi Indonesia juga tetap menghitungnya untuk NDC Indonesia. Tidak ada yang menjual dua kali, tetapi pengurangannya diklaim dua kali. Obatnya adalah *corresponding adjustment*: negara penjual "mengembalikan" angka itu ke dalam catatan emisinya. Jadi registri mencegah penjualan ganda, sedangkan *corresponding adjustment* mencegah klaim ganda antarnegara.
+
 Indonesia dan Jepang memiliki pengalaman panjang kerjasama bilateral melalui **Joint Crediting Mechanism** (JCM) yang telah beroperasi sejak 2013. JCM menyediakan kerangka untuk proyek-proyek pengurangan emisi di Indonesia yang hasilnya dapat diklaim Jepang untuk NDC-nya. Dengan finalisasi aturan Pasal 6.2, JCM dapat diintegrasikan ke dalam kerangka Paris Agreement dengan penerapan corresponding adjustments.[^36]
 
 [^32]: Paris Agreement (n 3) art 6.2.
@@ -285,7 +294,7 @@ Jika Pasal 6.2 menyediakan kerangka desentralisasi, Pasal 6.4 membangun **mekani
 
 **Tabel 6.2.** Perbandingan CDM dan A6.4 Mechanism
 
-Status implementasi A6.4M masih dalam tahap pengembangan. Supervisory Body baru mulai mengadopsi metodologi dan prosedur pada 2023-2024, dengan ekspektasi transaksi pertama pada 2025-2026.[^42]
+Supervisory Body mulai mengadopsi metodologi dan prosedur pada 2023-2024.[^42] Mekanisme ini kini mulai beroperasi: pada 26 Februari 2026 Supervisory Body dilaporkan [menyetujui penerbitan kredit pertama](https://unfccc.int/node/655916) di bawah Pasal 6.4, dari proyek tungku masak hemat energi di Myanmar. Apakah standar Pasal 6.4 benar-benar lebih ketat daripada CDM akan dijawab oleh praktik beberapa tahun ke depan.
 
 [^37]: Paris Agreement (n 3) art 6.4.
 [^38]: Decision 3/CMA.3 (n 30) paras 20-26.
@@ -335,7 +344,13 @@ Enam tujuan lingkungan EU Taxonomy meliputi: mitigasi perubahan iklim, adaptasi 
 
 **ASEAN Taxonomy for Sustainable Finance** mengambil pendekatan berbeda yang lebih sesuai dengan kondisi Asia Tenggara. Alih-alih kategorisasi biner (hijau/tidak hijau), ASEAN Taxonomy menggunakan sistem "traffic light" dengan lima kategori: hijau, hijau muda, kuning, merah, dan merah tua—memungkinkan pengakuan atas aktivitas transisi yang penting bagi negara-negara berkembang.[^50]
 
-Indonesia mengembangkan **Taksonomi Keuangan Berkelanjutan Indonesia** (TKBI) melalui OJK pada 2022. TKBI mengadopsi pendekatan tiga-warna: **Hijau** (aktivitas yang berkontribusi substansial pada tujuan lingkungan), **Kuning** (aktivitas transisi yang bergerak menuju keberlanjutan), dan **Merah** (aktivitas yang tidak sesuai dengan tujuan lingkungan).[^51] Klasifikasi ini memberikan panduan bagi lembaga keuangan dalam mengalokasikan pembiayaan dan melaporkan portofolio berkelanjutan mereka.
+Indonesia mula-mula menerbitkan **Taksonomi Hijau Indonesia** Edisi 1.0 melalui OJK pada 2022, dengan pendekatan tiga warna: **Hijau** (aktivitas yang berkontribusi substansial pada tujuan lingkungan), **Kuning** (aktivitas yang bergerak menuju keberlanjutan), dan **Merah** (aktivitas yang tidak sesuai dengan tujuan lingkungan).[^51] Pada Februari 2024 OJK [meluncurkan](https://www.cnbcindonesia.com/market/20240220190745-17-516156/ojk-luncurkan-taksonomi-keuangan-berkelanjutan-indonesia) penggantinya, **Taksonomi untuk Keuangan Berkelanjutan Indonesia** (TKBI), yang dimulai dari sektor energi dan memberi tempat bagi kegiatan transisi; TKBI kemudian diperluas ke sektor lain dalam versi berikutnya. Klasifikasi ini memberikan panduan bagi lembaga keuangan dalam mengalokasikan pembiayaan dan melaporkan portofolio berkelanjutan mereka.
+
+> [!example] Dari ruang kelas: taksonomi sebagai saringan di meja bank
+> Bayangkan sebuah bank menerima dua permohonan kredit pada hari yang sama: satu untuk memperluas tambang batubara, satu untuk membangun PLTS atap di kawasan industri. Tanpa taksonomi, keduanya dinilai dengan ukuran yang sama, yaitu kemampuan membayar kembali. Dengan taksonomi, bank harus pula bertanya: kegiatan ini masuk golongan apa? Kredit PLTS dapat dilaporkan sebagai pembiayaan berkelanjutan dan dapat dibiayai dari obligasi hijau; kredit tambang tidak. Taksonomi tidak melarang bank memberi kredit kepada batubara, tetapi membuat kredit itu tampak dalam laporan, dan bank dapat pula menolaknya berdasarkan kebijakan keberlanjutannya sendiri atau permintaan investornya. Inilah cara hukum keuangan bekerja dalam perubahan iklim: bukan dengan larangan, tetapi dengan klasifikasi yang mengubah harga dan ketersediaan uang.
+
+> [!question]- Pertanyaan dari kelas: Mengapa taksonomi disusun OJK, bukan Kementerian Lingkungan Hidup?
+> Karena sasaran taksonomi adalah lembaga jasa keuangan, dan OJK adalah pengatur serta pengawas bank, perusahaan efek, dan asuransi. Taksonomi tidak mengatur apakah sebuah pabrik boleh beroperasi; itu urusan izin lingkungan. Taksonomi mengatur bagaimana lembaga keuangan menggolongkan dan melaporkan pembiayaannya. Meski begitu, OJK tidak menyusunnya sendirian. Kriteria teknis setiap sektor, misalnya ambang emisi pembangkit, berasal dari kementerian teknis, dan taksonomi Indonesia juga diselaraskan dengan ASEAN Taxonomy. Pembagian kerja ini mirip dengan bursa karbon: kementerian menentukan apa yang dihitung sebagai pengurangan emisi, OJK mengatur bagaimana unitnya diperdagangkan (lihat [[06-PerubahanIklim/BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8]]).
 
 Implikasi hukum taksonomi sangat signifikan. Di EU, lembaga keuangan besar wajib melaporkan proporsi aset yang *taxonomy-aligned*. Investor institusi wajib mengungkapkan bagaimana pertimbangan ESG diintegrasikan dalam keputusan investasi. Ketidakpatuhan dapat mengakibatkan sanksi regulatori dan risiko reputasi.[^52]
 
@@ -343,7 +358,7 @@ Implikasi hukum taksonomi sangat signifikan. Di EU, lembaga keuangan besar wajib
 [^48]: ibid arts 3-9.
 [^49]: Commission Delegated Regulation (EU) 2021/2139 supplementing Regulation (EU) 2020/852 [2021] OJ L442/1, Annex I.
 [^50]: ASEAN Taxonomy Board, *ASEAN Taxonomy for Sustainable Finance: Version 2* (2023) 15-20.
-[^51]: OJK, *Taksonomi Keuangan Berkelanjutan Indonesia* (Edisi 1.0, 2022) 8-12.
+[^51]: OJK, *Taksonomi Hijau Indonesia* (Edisi 1.0, 2022) 8-12; OJK, *Taksonomi untuk Keuangan Berkelanjutan Indonesia* (2024).
 [^52]: Armour J and others, 'ESG Disclosure and Corporate Governance' in Gordon JN and Ringe W-G (eds), *The Oxford Handbook of Corporate Law and Governance* (2nd edn, Oxford University Press 2024) 892.
 
 #### 4.2 *Green Bonds* dan Instrumen Keuangan Berkelanjutan
@@ -404,6 +419,9 @@ Estimasi kebutuhan pendanaan iklim Indonesia sangat signifikan. Dokumen NDC Enha
 
 Di sisi adaptasi, kebutuhan tidak kalah besar. Studi Bappenas memperkirakan kebutuhan investasi adaptasi **USD 40-50 miliar per tahun** untuk membangun ketahanan terhadap dampak iklim—termasuk infrastruktur tahan iklim, sistem peringatan dini, dan adaptasi pertanian.[^63] Dengan 17.000 pulau dan 81.000 km garis pantai, kerentanan Indonesia terhadap kenaikan muka laut, perubahan pola hujan, dan kejadian ekstrem sangat tinggi.
 
+> [!example] Dari ruang kelas: bakau atau beton di pantai utara Jawa
+> Desa-desa di pesisir utara Jawa menghadapi rob yang makin sering. Ada dua jawaban yang biasa diajukan. Yang pertama tanggul beton: cepat dibangun, terlihat nyata, tetapi mahal, perlu dirawat terus, dan dapat memindahkan gelombang serta abrasi ke desa sebelah. Yang kedua sabuk bakau: lebih murah, menahan lumpur, menjadi tempat ikan bertelur, dan sekaligus menyerap karbon, tetapi butuh bertahun-tahun sampai efektif dan menuntut kesepakatan tentang siapa yang menguasai tanah timbul di pantai. Pilihan di antara keduanya bukan semata soal teknik. Ia menentukan sumber uangnya (APBN untuk infrastruktur, atau dana adaptasi dan hibah berbasis ekosistem), siapa yang dilibatkan, dan siapa yang menanggung risiko bila gagal. Karena itu kebutuhan adaptasi yang besar tidak dapat dibaca hanya sebagai angka; di balik setiap angka ada pilihan kebijakan dan persoalan tenurial.
+
 Kesenjangan antara kebutuhan dan ketersediaan pendanaan sangat lebar. APBN hanya dapat menyediakan sekitar 10-15% dari kebutuhan total, menciptakan *financing gap* yang harus diisi oleh sumber internasional dan swasta.[^64] Ini menjadi konteks mengapa berbagai inisiatif pendanaan—JETP, JCM, green bonds—menjadi begitu penting.
 
 [^62]: KLHK, *Indonesia: Enhanced Nationally Determined Contribution* (2022) para 4.
@@ -427,6 +445,9 @@ Indonesia telah membangun arsitektur kelembagaan untuk mengelola dan menyalurkan
 **Badan Pengelola Dana Lingkungan Hidup** (BPDLH) menjadi institusi kunci dalam arsitektur ini. Dibentuk berdasarkan PP 46/2017 dan diperkuat dengan PP 14/2021, BPDLH bertugas menghimpun, mengelola, dan menyalurkan dana lingkungan hidup dan kehutanan—termasuk dana perubahan iklim.[^65] BPDLH mengelola berbagai trust fund termasuk Indonesia Climate Change Trust Fund (ICCTF) dan dana REDD+ yang diterima dari Norway.
 
 Konsep BPDLH sebagai **one-stop shop** untuk pendanaan lingkungan dimaksudkan untuk mengatasi fragmentasi yang selama ini menjadi kelemahan. Sebelumnya, dana iklim tersebar di berbagai kementerian dengan koordinasi minimal. Sentralisasi pengelolaan diharapkan meningkatkan efisiensi dan akuntabilitas.[^66]
+
+![Peta aliran dana iklim: dari negara maju, anggaran negara, dan investor swasta, melalui GCF, GEF, Adaptation Fund, FRLD, kemitraan bilateral seperti JETP, dan BPDLH, ke penerima di Indonesia seperti PT SMI, kementerian, pemerintah daerah, dan organisasi masyarakat](hpi-bab-06-aliran-dana-iklim.svg)
+*Gambar 6.2. Aliran dana iklim ke Indonesia. Setiap panah adalah hubungan hukum tersendiri, dengan syarat akses dan pertanggungjawaban yang berbeda.*
 
 Indonesia juga telah menerapkan **Climate Budget Tagging** (CBT) dalam APBN—sistem untuk mengidentifikasi dan melacak alokasi anggaran yang terkait iklim di seluruh kementerian/lembaga. CBT menjadi alat transparansi dan akuntabilitas sekaligus dasar untuk mengklaim *co-financing* domestik dalam proyek pendanaan internasional.[^67]
 
@@ -456,6 +477,8 @@ Tantangan JETP yang signifikan meliputi:
 
 **Ketiga, keadilan transisi**: PLTU batubara mempekerjakan ribuan pekerja dan menjadi sumber pendapatan daerah. Just transition memerlukan perlindungan sosial dan penciptaan mata pencaharian alternatif—aspek yang belum sepenuhnya dioperasionalisasikan.[^72]
 
+Tantangan keempat datang dari luar. Pada Maret 2025 Amerika Serikat [menarik diri dari seluruh program JETP](https://lestari.kompas.com/read/2025/03/06/155000886/as-resmi-tarik-diri-dari-jetp-indonesia-salah-satu-yang-terdampak), termasuk di Indonesia; komitmennya untuk Indonesia dan Vietnam bersama-sama melebihi USD 3 miliar, sebagian besar berupa pinjaman komersial. Kemitraan berlanjut dengan mitra lain, tetapi peristiwa ini menunjukkan kelemahan hukum JETP: ia adalah pernyataan politik bersama, bukan perjanjian internasional yang mengikat, sehingga komitmen dapat ditarik tanpa akibat hukum. Di kelas, JETP juga disebut sebagai contoh dana besar yang bergerak lambat, karena setiap proyek tetap harus melewati penilaian kelayakan dan negosiasi pinjaman satu per satu.
+
 [^68]: Joint Statement on Just Energy Transition Partnership (G20 Bali, 15 November 2022) para 3.
 [^69]: Indonesia JETP Secretariat, *Comprehensive Investment and Policy Plan* (November 2023) 5-12.
 [^70]: Global Energy Monitor, *Analysis of Indonesia JETP Financing* (2023) 8.
@@ -474,6 +497,25 @@ Tantangan JETP yang signifikan meliputi:
 > 4. **Pipeline proyek**: Kurangnya proyek yang *bankable* dan *shovel-ready* membatasi kemampuan menyerap dana yang tersedia.
 >
 > Mengatasi tantangan-tantangan ini memerlukan investasi dalam capacity building institusional dan reformasi tata kelola pendanaan iklim.
+
+> [!question]- Pertanyaan dari kelas: Kalau dana iklim tersedia, mengapa kebakaran hutan tetap terjadi?
+> Karena uang dan kebakaran bertemu di tempat yang berbeda. Sebagian besar dana hutan bersifat pembayaran berbasis kinerja: uang baru dibayar setelah penurunan deforestasi atau kebakaran diverifikasi, jadi dana itu mengganjar keberhasilan masa lalu, bukan membiayai pemadaman hari ini. Dana yang sudah masuk ke BPDLH pun tidak otomatis sampai ke tapak; ia disalurkan melalui proposal, syarat fidusia, dan laporan, dan di kelas disampaikan bahwa uang di BPDLH relatif mudah masuk tetapi sulit keluar. Yang paling penting, dana tidak menggantikan penegakan hukum. Pembakaran lahan untuk membuka kebun adalah pelanggaran yang harus ditindak melalui hukum lingkungan, kehutanan, dan pidana. Dana iklim dapat membantu pencegahan, misalnya pembasahan gambut dan patroli desa, tetapi hanya bila ada lembaga lokal yang mampu menerimanya dan aturan yang ditegakkan.
+
+### 6. Perkembangan Terkini (per Desember 2026)
+
+Arsitektur pendanaan yang diuraikan di atas mengalami beberapa perubahan penting sepanjang 2026.
+
+**Amerika Serikat keluar dari Persetujuan Paris.** Penarikan diri yang diberitahukan pada 27 Januari 2025 [berlaku efektif 27 Januari 2026](https://treaties.un.org/Pages/ViewDetails.aspx?src=TREATY&mtdsg_no=XXVII-7-d&chapter=27&clang=_en) berdasarkan Pasal 28 ayat (1) dan (2). Negara maju dengan ekonomi terbesar kini berada di luar kewajiban Pasal 9, yang membuat target pendanaan kolektif makin bergantung pada negara maju lainnya.
+
+**NCQG tetap, tanpa uang baru.** Di [COP31 Antalya](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya) (November 2026) tujuan USD 300 miliar per tahun pada 2035 tetap berlaku, tetapi tidak ada janji dana baru, dan program kerja pendanaan iklim diperpanjang sampai 2028. Kesenjangan antara NCQG dan kebutuhan yang dibahas di 1.3 karenanya tidak menyempit.
+
+**Pasal 6.2 diperiksa, tetapi keputusannya lunak.** Menurut [laporan Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya), tinjauan teknis atas laporan nasional Pasal 6.2 menemukan 543 inkonsistensi, 115 di antaranya signifikan, tetapi keputusan COP31 hanya "mencatat" temuan itu. Ini menunjukkan bahwa *corresponding adjustment* baru sekuat pemeriksaan dan pelaporannya.
+
+**Pasal 6.4 mulai menghasilkan kredit.** Kredit pertama mekanisme Pasal 6.4 dilaporkan [disetujui pada 26 Februari 2026](https://unfccc.int/node/655916). Uraian 3.2 di atas telah disesuaikan.
+
+**Rekor GCF.** Dewan GCF [menyetujui USD 1,97 miliar](https://www.greenclimate.fund/about/news-and-updates/gcf-financing-tops-usd-3-billion-consecutive-record-year-reforms-continue-deliver) untuk 21 proyek pada rapat Oktober 2026, sehingga total persetujuan tahun itu mencapai USD 3,3 miliar, sekaligus menyetujui kebijakan kontribusi untuk periode pengisian berikutnya.
+
+**Dana hutan tropis.** *Tropical Forest Forever Facility* (TFFF), dana berbasis hasil untuk negara yang menjaga hutan tropisnya, menurut [Carbon Brief](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya) telah menghimpun USD 8,2 miliar per COP31, masih kurang dari target. Bagi Indonesia sebagai negara berhutan tropis, mekanisme ini layak dipantau sebagai sumber pembayaran berbasis kinerja di luar pasar karbon.
 
 ---
 
@@ -560,6 +602,10 @@ Kerjakan latihan berikut untuk memperdalam pemahaman Anda:
 
 5. Cari informasi tentang satu proyek yang didanai GCF di Indonesia dan evaluasi dampaknya!
 
+6. Indonesia mengotorisasi penjualan 1 juta ton pengurangan emisi kepada negara X berdasarkan Pasal 6.2. Pengembang proyek kemudian juga menawarkan unit yang sama kepada perusahaan Y untuk klaim netral karbon. Jelaskan dua bentuk *double counting* yang mungkin terjadi dan instrumen hukum yang mencegah masing-masing!
+
+7. Sebuah kelompok nelayan di pesisir utara Jawa ingin menanam sabuk bakau untuk menahan rob. Petakan jalur pendanaan yang mungkin mereka tempuh (misalnya GEF Small Grants Programme, BPDLH, atau anggaran daerah), dan syarat hukum yang harus mereka penuhi, termasuk soal penguasaan lahan pesisir!
+
 ---
 
 ### 3. Tes Formatif
@@ -614,7 +660,7 @@ Jawablah pertanyaan-pertanyaan berikut untuk mengukur pemahaman Anda:
 
 ### 4. Umpan Balik dan Tindak Lanjut
 
-Cocokkan jawaban Anda dengan **Kunci Jawaban** di [[Buku-Ajar-Hukum-06-PerubahanIklim-Back-Matter-Lampiran_Lampiran-04-Kunci-Jawaban|Lampiran 4]].
+Cocokkan jawaban Anda dengan **Kunci Jawaban** di Lampiran 4.
 
 **Kunci Jawaban Singkat:** 1-a, 2-c, 3-b, 4-b, 5-a, 6-S, 7-S, 8-B, 9-B, 10-S
 
@@ -626,7 +672,7 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 
 | Tingkat Penguasaan | Kategori | Tindak Lanjut |
 |--------------------|----------|---------------|
-| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[Buku-Ajar-Hukum-06-PerubahanIklim-07-Kerangka-Hukum-Indonesia_BAB-07|BAB 7]] |
+| **90 - 100%** | Baik Sekali | Selamat! Anda dapat melanjutkan ke [[BAB 7 -- Kerangka Hukum Iklim Indonesia --|BAB 7]] |
 | **80 - 89%** | Baik | Anda dapat melanjutkan, namun pelajari kembali bagian yang masih ragu |
 | **70 - 79%** | Cukup | **Ulangi** materi bab ini, terutama bagian yang belum dikuasai |
 | **< 70%** | Kurang | **Wajib mengulangi** seluruh materi bab ini sebelum melanjutkan |
@@ -649,31 +695,37 @@ $$Tingkat\ Penguasaan = \frac{Jumlah\ Jawaban\ Benar}{10} \times 100\%$$
 ### 6. Daftar Pustaka Bab
 
 **Sumber Primer:**
-- Paris Agreement, Pasal 6 dan 9. [[01-Traktat_Paris_Agreement_2015]]
+- Paris Agreement, Pasal 6 dan 9. [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement)
 - COP decisions on climate finance and Article 6.
 
 **Sumber Sekunder:**
-- Doelle, M. & Seck, S. (Eds.). (2021). *Research Handbook on Climate Change Law and Loss & Damage*. Edward Elgar. [[04-Akademik-Buku_Doelle_2021_LossDamage]]
-- Smits, R. (Ed.). (2024). *Sustainable Finance and Climate Change: Law and Regulation*. Edward Elgar. [[04-Akademik-Buku_Smits_2024_SustainableFinance]]
+- Doelle, M. & Seck, S. (Eds.). (2021). *Research Handbook on Climate Change Law and Loss & Damage*. Edward Elgar.
+- Smits, R. (Ed.). (2024). *Sustainable Finance and Climate Change: Law and Regulation*. Edward Elgar.
 
 **Sumber Pendukung:**
 - OECD. (2023). *Climate Finance Provided and Mobilised by Developed Countries*.
-- OJK. (2022). *Taksonomi Keuangan Berkelanjutan Indonesia*.
+- OJK. (2022). *Taksonomi Hijau Indonesia* Edisi 1.0.
+- OJK. (2024). *Taksonomi untuk Keuangan Berkelanjutan Indonesia*.
+
+**Bacaan lanjutan pilihan pengajar**
+
+- Jillian Ambrose, '[Cop29 could change the financial climate for the world's wealthy polluters](https://www.theguardian.com/environment/2024/nov/10/cop29-summit-financial-agenda-wealthy-polluters)' (*The Guardian*, 10 November 2024). Latar perundingan NCQG yang ringkas: mengapa target USD 100 miliar dianggap gagal dan siapa yang semestinya membayar.
+- Smith School of Enterprise and the Environment, '[Carbon offsets have failed for 25 years, and most should be phased out](https://www.smithschool.ox.ac.uk/news/carbon-offsets-have-failed-25-years-and-most-should-be-phased-out-research-0)' (Universitas Oxford, 2025). Argumen tandingan terhadap optimisme Pasal 6: masalah additionality, permanensi, kebocoran, dan penghitungan ganda.
+- UNEP, *[Adaptation Gap Report 2023](https://www.unep.org/resources/adaptation-gap-report-2023)*. Data kesenjangan pendanaan adaptasi yang menjadi dasar perdebatan tentang porsi adaptasi dalam pendanaan iklim.
 
 ---
 
 ### 7. Tautan Terkait
 
-**Sumber dalam Vault:**
-- [[01-Traktat_Paris_Agreement_2015]] - Pasal 6 dan 9
-- [[04-Akademik-Buku_Doelle_2021_LossDamage]] - Handbook L&D dan pendanaan
-- [[04-Akademik-Buku_Smits_2024_SustainableFinance]] - Sustainable finance
-- [[03-Peraturan-Indonesia_Perpres_98_2021_NEK]] - Kerangka hukum karbon Indonesia
+**Sumber terkait:**
+- [Persetujuan Paris 2015](https://unfccc.int/process-and-meetings/the-paris-agreement) - Pasal 6 dan 9
+- [[06-PerubahanIklim/BAB 8 -- Nilai Ekonomi Karbon dan Bursa Karbon --|BAB 8: Nilai Ekonomi Karbon dan Bursa Karbon]] - kerangka hukum karbon Indonesia (Perpres 110/2025, pengganti Perpres 98/2021 yang telah dicabut)
+- [[06-PerubahanIklim/BAB 15 -- Loss and Damage dalam Hukum Iklim --|BAB 15: Loss and Damage dalam Hukum Iklim]] - pendanaan kerugian dan kerusakan
 
 **Navigasi Buku:**
-- ← [[Buku-Ajar-Hukum-06-PerubahanIklim-05-Hukum-Adaptasi_BAB-05|BAB 5: Hukum Adaptasi Perubahan Iklim]]
-- → [[Buku-Ajar-Hukum-06-PerubahanIklim-07-Kerangka-Hukum-Indonesia_BAB-07|BAB 7: Kerangka Hukum Iklim Indonesia]]
-- ↑ [[Buku-Ajar-Hukum-06-PerubahanIklim-00-Front-Matter_09-Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
+- ← [[BAB 5 -- Hukum Adaptasi Perubahan Iklim --|BAB 5: Hukum Adaptasi Perubahan Iklim]]
+- → [[BAB 7 -- Kerangka Hukum Iklim Indonesia --|BAB 7: Kerangka Hukum Iklim Indonesia]]
+- ↑ [[06-PerubahanIklim/Tinjauan-Mata-Kuliah|Kembali ke Tinjauan Mata Kuliah]]
 
 ---
 
